@@ -55,21 +55,7 @@ class ExhibitorComponent extends Component
                 'max:255',
                 'not_regex:/@(mailinator|tempmail|10minutemail|guerrillamail|yopmail|sharklasers)\./i',
             ],
-            'category' => ['required', 'string', Rule::in([
-                'Luxury Gift Hampers & Trousseau Packaging',
-                'Silverware, Brassware & Heritage Artifacts',
-                'Artisanal Mithai, Chocolates & Dry-Fruit Chests',
-                'Perfumes, Candles & Luxury Wellness Favors',
-                'Bespoke Invitations, Keepsakes & Return Favors',
-                'Corporate & Hospitality Gifting Manufacturer',
-            ])],
-            'booth_size' => ['required', 'string', Rule::in([
-                'Turnkey Booth (Starting ₹65,000)',
-                '15 sqm Two-Side Open Showcase Booth',
-                '24 sqm Corner Hamper Gallery',
-                '36 sqm Founding Partner + 9 sqm Free Next Year',
-                'Send Floorplan & Brochure First',
-            ])],
+            
             'notes' => ['nullable', 'string', 'max:1000', 'not_regex:/(https?:\/\/|www\.)/i'],
         ];
     }
