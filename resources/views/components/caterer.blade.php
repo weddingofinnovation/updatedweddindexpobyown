@@ -16,7 +16,7 @@
             <div class="max-w-2xl space-y-4">
 
                 <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">
-                    Welcome to a new Gastronomic experience at Wedding India Expo!
+                    Welcome to a new 100 Cr Shaadi Food Experience at Wedding India Expo!
                 </h2>
 
                 <p class="text-gray-200 text-base sm:text-lg leading-relaxed">
