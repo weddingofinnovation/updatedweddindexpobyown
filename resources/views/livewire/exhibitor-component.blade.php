@@ -3038,75 +3038,74 @@
                     </div>
 
                     <div>
+                        <form wire:submit.prevent="subBmitweddinggiftexpo('customize-india-expo')" class="mt-8 space-y-6">
+                            
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Contact Person Name *</label>
+                                    <input type="text" name="name" wire:model.lazy="name" placeholder="Enter your full name" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                    @error('name') <span class="text-xs text-red-600 mt-1">{{ $message }}</span> @enderror
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Studio / Brand / Company Name *</label>
+                                    <input type="text" name="company" wire:model.lazy="company" placeholder="Your gifting, invitation, or production brand" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                    @error('company') <span class="text-xs text-red-600 mt-1">{{ $message }}</span> @enderror
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Phone / WhatsApp *</label>
+                                    <input type="tel" name="phone" wire:model.lazy="phone" placeholder="+91 999-185-6776" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                    @error('phone') <span class="text-xs text-red-600 mt-1">{{ $message }}</span> @enderror
+                                </div>
+                            </div>
 
-                    <form wire:submit.prevent="subBmitweddinggiftexpo('customize-india-expo')" class="mt-8 space-y-6">
-                        
-                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                            <div>
-                                <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Contact Person Name *</label>
-                                <input type="text" name="name" wire:model.lazy="name" placeholder="Enter your full name" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
-                                @error('name') <span class="text-xs text-red-600 mt-1">{{ $message }}</span> @enderror
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Business Email *</label>
+                                    <input type="email" name="email" wire:model.lazy="email" placeholder="you@brand.com" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                    @error('email') <span class="text-xs text-red-600 mt-1">{{ $message }}</span> @enderror
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Customization Category *</label>
+                                    <select name="category" wire:model.lazy="category" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm font-medium focus:outline-none focus:border-[#FF5500]">
+                                        <option value="Luxury Wedding Invitations & Stationery">Luxury Wedding Invitations & Stationery</option>
+                                        <option value="Trousseau Trunks, Velvet Boxes & Rigid Packaging">Trousseau Trunks, Velvet Boxes & Rigid Packaging</option>
+                                        <option value="Artisanal Favors, Perfumes, Candles & Hampers">Artisanal Favors, Perfumes, Candles & Hampers</option>
+                                        <option value="Custom Decor Props, Brassware & Set Fabrication">Custom Decor Props, Brassware & Set Fabrication</option>
+                                        <option value="Monogrammed Merchandise & Live Event Artists">Monogrammed Merchandise & Live Event Artists</option>
+                                        <option value="Corporate & Hotel Amenity Gifting Manufacturer">Corporate & Hotel Amenity Gifting Manufacturer</option>
+                                    </select>
+                                    @error('category') <span class="text-xs text-red-600 mt-1">{{ $message }}</span> @enderror
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Preferred Space Option *</label>
+                                    <select name="booth_size" wire:model.lazy="booth_size" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm font-medium focus:outline-none focus:border-[#FF5500]">
+                                        <option value="Turnkey Booth (Starting ₹65,000)">Turnkey Booth (Starting ₹65,000)</option>
+                                        <option value="15 sqm Two-Side Open Showcase Booth">15 sqm Two-Side Open Showcase Booth</option>
+                                        <option value="24 sqm Corner Bespoke Pavilion">24 sqm Corner Bespoke Pavilion</option>
+                                        <option value="36 sqm Founding Partner + 9 sqm Free Next Year">36 sqm Founding Partner + 9 sqm Free Next Year</option>
+                                        <option value="Send Floorplan & Brochure First">Send Floorplan & Brochure First</option>
+                                    </select>
+                                    @error('booth_size') <span class="text-xs text-red-600 mt-1">{{ $message }}</span> @enderror
+                                </div>
                             </div>
-                            <div>
-                                <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Studio / Brand / Company Name *</label>
-                                <input type="text" name="company" wire:model.lazy="company" placeholder="Your gifting, invitation, or production brand" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
-                                @error('company') <span class="text-xs text-red-600 mt-1">{{ $message }}</span> @enderror
-                            </div>
-                            <div>
-                                <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Phone / WhatsApp *</label>
-                                <input type="tel" name="phone" wire:model.lazy="phone" placeholder="+91 999-185-6776" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
-                                @error('phone') <span class="text-xs text-red-600 mt-1">{{ $message }}</span> @enderror
-                            </div>
-                        </div>
 
-                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
                             <div>
-                                <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Business Email *</label>
-                                <input type="email" name="email" wire:model.lazy="email" placeholder="you@brand.com" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
-                                @error('email') <span class="text-xs text-red-600 mt-1">{{ $message }}</span> @enderror
+                                <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">
+                                    City, Product Lineup Or Official Gift Partner Interest
+                                </label>
+                                <textarea rows="3" name="notes" wire:model.lazy="notes" placeholder="Share your city, signature bespoke products, and whether you're interested in supplying official VIP/Speaker welcome hampers..." class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]"></textarea>
+                                @error('notes') <span class="text-xs text-red-600 mt-1">{{ $message }}</span> @enderror
                             </div>
-                            <div>
-                                <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Customization Category *</label>
-                                <select name="category" wire:model.lazy="category" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm font-medium focus:outline-none focus:border-[#FF5500]">
-                                    <option value="Luxury Wedding Invitations & Stationery">Luxury Wedding Invitations & Stationery</option>
-                                    <option value="Trousseau Trunks, Velvet Boxes & Rigid Packaging">Trousseau Trunks, Velvet Boxes & Rigid Packaging</option>
-                                    <option value="Artisanal Favors, Perfumes, Candles & Hampers">Artisanal Favors, Perfumes, Candles & Hampers</option>
-                                    <option value="Custom Decor Props, Brassware & Set Fabrication">Custom Decor Props, Brassware & Set Fabrication</option>
-                                    <option value="Monogrammed Merchandise & Live Event Artists">Monogrammed Merchandise & Live Event Artists</option>
-                                    <option value="Corporate & Hotel Amenity Gifting Manufacturer">Corporate & Hotel Amenity Gifting Manufacturer</option>
-                                </select>
-                                @error('category') <span class="text-xs text-red-600 mt-1">{{ $message }}</span> @enderror
-                            </div>
-                            <div>
-                                <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Preferred Space Option *</label>
-                                <select name="booth_size" wire:model.lazy="booth_size" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm font-medium focus:outline-none focus:border-[#FF5500]">
-                                    <option value="Turnkey Booth (Starting ₹65,000)">Turnkey Booth (Starting ₹65,000)</option>
-                                    <option value="15 sqm Two-Side Open Showcase Booth">15 sqm Two-Side Open Showcase Booth</option>
-                                    <option value="24 sqm Corner Bespoke Pavilion">24 sqm Corner Bespoke Pavilion</option>
-                                    <option value="36 sqm Founding Partner + 9 sqm Free Next Year">36 sqm Founding Partner + 9 sqm Free Next Year</option>
-                                    <option value="Send Floorplan & Brochure First">Send Floorplan & Brochure First</option>
-                                </select>
-                                @error('booth_size') <span class="text-xs text-red-600 mt-1">{{ $message }}</span> @enderror
-                            </div>
-                        </div>
 
-                        <div>
-                            <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">
-                                City, Product Lineup Or Official Gift Partner Interest
-                            </label>
-                            <textarea rows="3" name="notes" wire:model.lazy="notes" placeholder="Share your city, signature bespoke products, and whether you're interested in supplying official VIP/Speaker welcome hampers..." class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]"></textarea>
-                            @error('notes') <span class="text-xs text-red-600 mt-1">{{ $message }}</span> @enderror
-                        </div>
-
-                        <div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-black/10">
-                            <span class="text-xs text-neutral-600">
-                                05 – 07 March 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
-                            </span>
-                            <button type="submit" class="inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer">
-                                <span>Request Stall Availability & Floorplan →</span>
-                            </button>
-                        </div>
-                    </form>
+                            <div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-black/10">
+                                <span class="text-xs text-neutral-600">
+                                    05 – 07 March 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
+                                </span>
+                                <button type="submit" class="inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer">
+                                    <span>Request Stall Availability & Floorplan →</span>
+                                </button>
+                            </div>
+                        </form>
                     </div>
                     
                 </div>
@@ -3476,79 +3475,103 @@
                         </span>
                     </div>
                     <div>
-                        <form wire:submit.prevent="subBmitweddinggiftexpo('wedding-gift-expo')" class="mt-8 space-y-6">
-                            
-                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                                <div>
-                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">check | Contact Person Name *</label>
-                                    <input type="text" name="name" wire:model.lazy="name" placeholder="Enter your full name" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
-                                    @error ('name') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
-                                </div>
-                                
-                                <div>
-                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Gifting Brand / Studio Name *</label>
-                                    <input type="text" name="company" wire:model.lazy="company" placeholder="Your gifting, hamper, or silverware brand" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
-                                    @error ('company') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
-                                </div>
-                                
-                                <div>
-                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Phone / WhatsApp *</label>
-                                    <input type="tel" name="phone" wire:model.lazy="phone" placeholder="+91 999-185-6776" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
-                                    @error ('phone') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
-                                </div>
-                                
-                                <div>
-                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Business Email *</label>
-                                    <input type="email" name="email" wire:model.lazy="email" placeholder="you@brand.com" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
-                                    @error ('email') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
-                                </div>
-                                
-                                <div>
-                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Gifting / Product Category *</label>
-                                    <select name="category" wire:model.lazy="category" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm font-medium focus:outline-none focus:border-[#FF5500]">
-                                        <option value="Luxury Gift Hampers & Trousseau Packaging">Luxury Gift Hampers & Trousseau Packaging</option>
-                                        <option value="Silverware, Brassware & Heritage Artifacts">Silverware, Brassware & Heritage Artifacts</option>
-                                        <option value="Artisanal Mithai, Chocolates & Dry-Fruit Chests">Artisanal Mithai, Chocolates & Dry-Fruit Chests</option>
-                                        <option value="Perfumes, Candles & Luxury Wellness Favors">Perfumes, Candles & Luxury Wellness Favors</option>
-                                        <option value="Bespoke Invitations, Keepsakes & Return Favors">Bespoke Invitations, Keepsakes & Return Favors</option>
-                                        <option value="Corporate & Hospitality Gifting Manufacturer">Corporate & Hospitality Gifting Manufacturer</option>
-                                    </select>
-                                    @error ('category') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
-                                </div>
-                                
-                                <div>
-                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Preferred Space Option *</label>
-                                    <select name="booth_size" wire:model.lazy="booth_size" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm font-medium focus:outline-none focus:border-[#FF5500]">
-                                        <option value="Turnkey Booth (Starting ₹65,000)">Turnkey Booth (Starting ₹65,000)</option>
-                                        <option value="15 sqm Two-Side Open Showcase Booth">15 sqm Two-Side Open Showcase Booth</option>
-                                        <option value="24 sqm Corner Hamper Gallery">24 sqm Corner Hamper Gallery</option>
-                                        <option value="36 sqm Founding Partner + 9 sqm Free Next Year">36 sqm Founding Partner + 9 sqm Free Next Year</option>
-                                        <option value="Send Floorplan & Brochure First">Send Floorplan & Brochure First</option>
-                                    </select>
-                                @error ('booth_size') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
-                                </div>
-                                
-                            </div>
-
-                        
-
-                            <div>
-                                <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">
-                                    City, Product Range Or Official VIP Hamper Partner Interest
-                                </label>
-                                <textarea rows="3" name="notes" wire:model.lazy="notes" placeholder="Share your city, signature gift collections, minimum order quantities, or interest in sponsoring official VIP/Speaker welcome hampers..." class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]"></textarea>
-                                @error ('notes') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
-                            </div>
-
-                            <div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-black/10">
-                                <span class="text-xs text-neutral-600">
-                                    05 – 07 March 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
+                        @if ($submitted)
+                            <div class="mt-8 border-t-4 border-[#FF5500] bg-neutral-100 p-6 sm:p-8">
+                                <span class="text-xs font-bold uppercase tracking-widest text-[#FF5500]">
+                                    Inquiry Confirmed • Wedding India Expo 2027
                                 </span>
-                                <button type="submit"  class="inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer">
-                                    <span>Request Stall Availability & Floorplan →</span>
+                                <h3 class="text-xl sm:text-2xl font-bold text-[#0A0A0A] mt-2">
+                                    Thank You — Your Stall & Floorplan Request Is In
+                                </h3>
+                                <p class="text-sm text-neutral-700 mt-2">
+                                    Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>05 – 07 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
+                                </p>
+                                <p class="text-xs text-neutral-600 mt-3">
+                                    Need immediate assistance? Call or WhatsApp <strong>999-185-6776</strong> or email <strong>team@weddingindiaexpo.com</strong>.
+                                </p>
+                                <button
+                                    type="button"
+                                    wire:click="$set('submitted', false)"
+                                    class="mt-6 inline-flex items-center justify-center bg-[#111111] hover:bg-[#FF5500] text-white px-6 py-3 text-xs font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer"
+                                >
+                                    Submit Another Inquiry
                                 </button>
                             </div>
-                        </form>
+                        @else
+                            <form wire:submit.prevent="subBmitweddinggiftexpo('wedding-gift-expo')" class="mt-8 space-y-6">
+                                
+                                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">check | Contact Person Name *</label>
+                                        <input type="text" name="name" wire:model.lazy="name" placeholder="Enter your full name" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                        @error ('name') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
+                                    </div>
+                                    
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Gifting Brand / Studio Name *</label>
+                                        <input type="text" name="company" wire:model.lazy="company" placeholder="Your gifting, hamper, or silverware brand" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                        @error ('company') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
+                                    </div>
+                                    
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Phone / WhatsApp *</label>
+                                        <input type="tel" name="phone" wire:model.lazy="phone" placeholder="+91 999-185-6776" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                        @error ('phone') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
+                                    </div>
+                                    
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Business Email *</label>
+                                        <input type="email" name="email" wire:model.lazy="email" placeholder="you@brand.com" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                        @error ('email') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
+                                    </div>
+                                    
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Gifting / Product Category *</label>
+                                        <select name="category" wire:model.lazy="category" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm font-medium focus:outline-none focus:border-[#FF5500]">
+                                            <option value="Luxury Gift Hampers & Trousseau Packaging">Luxury Gift Hampers & Trousseau Packaging</option>
+                                            <option value="Silverware, Brassware & Heritage Artifacts">Silverware, Brassware & Heritage Artifacts</option>
+                                            <option value="Artisanal Mithai, Chocolates & Dry-Fruit Chests">Artisanal Mithai, Chocolates & Dry-Fruit Chests</option>
+                                            <option value="Perfumes, Candles & Luxury Wellness Favors">Perfumes, Candles & Luxury Wellness Favors</option>
+                                            <option value="Bespoke Invitations, Keepsakes & Return Favors">Bespoke Invitations, Keepsakes & Return Favors</option>
+                                            <option value="Corporate & Hospitality Gifting Manufacturer">Corporate & Hospitality Gifting Manufacturer</option>
+                                        </select>
+                                        @error ('category') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
+                                    </div>
+                                    
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Preferred Space Option *</label>
+                                        <select name="booth_size" wire:model.lazy="booth_size" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm font-medium focus:outline-none focus:border-[#FF5500]">
+                                            <option value="Turnkey Booth (Starting ₹65,000)">Turnkey Booth (Starting ₹65,000)</option>
+                                            <option value="15 sqm Two-Side Open Showcase Booth">15 sqm Two-Side Open Showcase Booth</option>
+                                            <option value="24 sqm Corner Hamper Gallery">24 sqm Corner Hamper Gallery</option>
+                                            <option value="36 sqm Founding Partner + 9 sqm Free Next Year">36 sqm Founding Partner + 9 sqm Free Next Year</option>
+                                            <option value="Send Floorplan & Brochure First">Send Floorplan & Brochure First</option>
+                                        </select>
+                                    @error ('booth_size') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
+                                    </div>
+                                    
+                                </div>
+
+                            
+
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">
+                                        City, Product Range Or Official VIP Hamper Partner Interest
+                                    </label>
+                                    <textarea rows="3" name="notes" wire:model.lazy="notes" placeholder="Share your city, signature gift collections, minimum order quantities, or interest in sponsoring official VIP/Speaker welcome hampers..." class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]"></textarea>
+                                    @error ('notes') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
+                                </div>
+
+                                <div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-black/10">
+                                    <span class="text-xs text-neutral-600">
+                                        05 – 07 March 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
+                                    </span>
+                                    <button type="submit"  class="inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer">
+                                        <span>Request Stall Availability & Floorplan →</span>
+                                    </button>
+                                </div>
+                            </form>
+                        @endif
                     </div>
                 </div>
             </div>

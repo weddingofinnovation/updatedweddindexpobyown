@@ -112,11 +112,11 @@ class ExhibitorComponent extends Component
         //     ->cc($getdetails->email)
         //     ->send(new GiftingInquiryMail($getdetails->toArray()));
 
-        // $this->reset(['name', 'company', 'phone', 'email', 'notes']);
-        // $this->country_code = '+91';
-        // $this->category = 'Luxury Gift Hampers & Trousseau Packaging';
-        // $this->booth_size = 'Turnkey Booth (Starting ₹65,000)';
-        // $this->submitted = true;
+        $this->reset(['name', 'company', 'phone', 'email', 'notes']);
+        $this->country_code = '+91';
+        $this->category = 'Luxury Gift Hampers & Trousseau Packaging';
+        $this->booth_size = 'Turnkey Booth (Starting ₹65,000)';
+        $this->submitted = true;
     }
 
     public function render()
