@@ -515,41 +515,39 @@
 
         </section>
 
-        <x-promoteyourbrand />
-
         <!-- 4. Low-Friction Interactive "Let's Explore Together" Inquiry Form -->
-    <div id="connect-brand-desk" class="p-8 sm:p-12 lg:p-16">
-        <div class="grid grid-cols-1 lg:grid-cols-12 bg-white text-[#0A0A0A] border-t-4 border-[#FF5500]">
-            
-            <!-- Left 5 Columns: Warm Invitation & Direct Helpline -->
-            <div class="lg:col-span-5 p-8 sm:p-12 bg-neutral-100 border-b lg:border-b-0 lg:border-r border-black/10 flex flex-col justify-between">
-                <div>
-                    <span class="inline-block bg-[#FF5500] text-white text-[10px] font-bold uppercase tracking-widest px-3.5 py-1 rounded-full">
-                        NO-OBLIGATION CONSULTATION
-                    </span>
-                    <h3 class="text-2xl sm:text-4xl font-bold tracking-tight mt-4 leading-tight">
-                        Thinking About Promoting Your Business? Let’s Talk.
-                    </h3>
-                    <p class="text-sm text-neutral-700 mt-4 leading-relaxed">
-                        Not sure which booth size, tasting pod, roadshow, or membership fits your budget? Share a few details—our exhibition advisors will send customized options and ROI ideas for your category.
-                    </p>
+        <div id="connect-brand-desk" class="p-8 sm:p-12 lg:p-16">
+            <div class="grid grid-cols-1 lg:grid-cols-12 bg-white text-[#0A0A0A] border-t-4 border-[#FF5500]">
+                
+                <!-- Left 5 Columns: Warm Invitation & Direct Helpline -->
+                <div class="lg:col-span-5 p-8 sm:p-12 bg-neutral-100 border-b lg:border-b-0 lg:border-r border-black/10 flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block bg-[#FF5500] text-white text-[10px] font-bold uppercase tracking-widest px-3.5 py-1 rounded-full">
+                            NO-OBLIGATION CONSULTATION
+                        </span>
+                        <h3 class="text-2xl sm:text-4xl font-bold tracking-tight mt-4 leading-tight">
+                            Thinking About Promoting Your Business? Let’s Talk.
+                        </h3>
+                        <p class="text-sm text-neutral-700 mt-4 leading-relaxed">
+                            Not sure which booth size, tasting pod, roadshow, or membership fits your budget? Share a few details—our exhibition advisors will send customized options and ROI ideas for your category.
+                        </p>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-black/10 space-y-3">
+                        <div>
+                            <span class="block text-[10px] font-bold uppercase tracking-widest text-neutral-500">Exhibition Help Center</span>
+                            <p class="text-xl font-bold text-[#0A0A0A]">999-185-6776</p>
+                        </div>
+                        <div>
+                            <span class="block text-[10px] font-bold uppercase tracking-widest text-neutral-500">Official Desk</span>
+                            <p class="text-sm font-semibold text-neutral-800">team@weddingindiaexpo.com</p>
+                        </div>
+                    </div>
                 </div>
 
-                <div class="mt-8 pt-6 border-t border-black/10 space-y-3">
-                    <div>
-                        <span class="block text-[10px] font-bold uppercase tracking-widest text-neutral-500">Exhibition Help Center</span>
-                        <p class="text-xl font-bold text-[#0A0A0A]">999-185-6776</p>
-                    </div>
-                    <div>
-                        <span class="block text-[10px] font-bold uppercase tracking-widest text-neutral-500">Official Desk</span>
-                        <p class="text-sm font-semibold text-neutral-800">team@weddingindiaexpo.com</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Right 7 Columns: Quick Connect Form -->
-            <div class="lg:col-span-7 p-8 sm:p-12">
-                @if ($submitted)
+                <!-- Right 7 Columns: Quick Connect Form -->
+                <div class="lg:col-span-7 p-8 sm:p-12">
+                    @if ($submitted)
                             <div class="mt-8 border-t-4 border-[#FF5500] bg-neutral-100 p-6 sm:p-8">
                                 <span class="text-xs font-bold uppercase tracking-widest text-[#FF5500]">
                                     Inquiry Confirmed • Wedding India Expo 2027
@@ -623,12 +621,13 @@
                                     </button>
                                 </div>
                             </form>
-                @endif
+                    @endif
+                </div>
+
             </div>
-
         </div>
-    </div>
 
+        <x-promoteyourbrand />
         <section id="register-talk-show" class="w-full max-w-[1280px] mx-auto bg-[#111111] text-white border-t border-white/15">
 
             <!-- 1. Editorial Intro & Event Details Grid -->
