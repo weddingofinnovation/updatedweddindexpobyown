@@ -743,21 +743,25 @@
                                     <div>
                                         <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Your Name *</label>
                                         <input type="text" wire:model.lazy="name" placeholder="Enter your full name" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                    @error('name') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
                                     </div>
                                     <div>
                                         <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Brand / Company Name *</label>
                                         <input type="text" wire:model.lazy="company" placeholder="Your business name" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                    @error('company') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
                                     </div>
                                 </div>
 
                                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                                     <div>
                                         <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">WhatsApp / Phone *</label>
-                                        <input type="tel" wire:model.lazy="phone" placeholder="+91 999-185-6776" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                        <input type="tel" wire:model.lazy="phone" placeholder="+91 123-000-0776" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                    @error('phone') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
                                     </div>
                                     <div>
                                         <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">City & State *</label>
                                         <input type="text" wire:model.lazy="city" placeholder="e.g., New Delhi / Jaipur / Mumbai" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                    @error('city') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
                                     </div>
                                 </div>
 
@@ -770,11 +774,13 @@
                                         <option value="brand-sponsorship">Brand Sponsorship / Wedding India TV Feature</option>
                                         <option value="explore">Just Exploring — Send Me Brochure & Tariff</option>
                                     </select>
+                                    @error('category') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
                                 </div>
 
                                 <div>
                                     <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Tell Us Briefly About Your Products Or Services</label>
                                     <textarea wire:model.lazy="notes" rows="3" placeholder="Share your category, target buyers, or any questions you have..." class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]"></textarea>
+                                    @error('notes') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
                                 </div>
 
                                 <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
