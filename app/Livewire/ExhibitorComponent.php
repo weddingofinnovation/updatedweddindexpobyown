@@ -105,11 +105,14 @@ class ExhibitorComponent extends Component
         }
     }
 
-    public function subBmitweddinggiftexpo()
+    public function subBmitweddinggiftexpo(?string $format = null)
     {
         $this->validate();
 
+        $resolvedFormat = $format ?: ($this->board ?? 'wedding-gift-expo');
+
         $getdetails = new Lead();
+        $getdetails->formato = $resolvedFormat;
         $getdetails->name = trim($this->name);
         $getdetails->company_name = trim($this->company);
         $getdetails->phone = $this->formatInternationalPhone();
