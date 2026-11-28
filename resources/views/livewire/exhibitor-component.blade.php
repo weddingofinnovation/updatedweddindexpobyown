@@ -759,9 +759,9 @@
                                     @error('phone') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
                                     </div>
                                     <div>
-                                        <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">City & State *</label>
-                                        <input type="text" wire:model.lazy="city" placeholder="e.g., New Delhi / Jaipur / Mumbai" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
-                                    @error('city') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
+                                        <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">email *</label>
+                                        <input type="text" wire:model.lazy="email" placeholder="share your email" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                    @error('email') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
                                     </div>
                                 </div>
 
