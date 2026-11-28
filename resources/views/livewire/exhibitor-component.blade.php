@@ -1017,31 +1017,56 @@
                         </span>
                     </div>
 
-                    <form method="POST" action="#" class="mt-8 space-y-6">
-                        @csrf
+                    <div>
+                        @if ($submitted)
+                            <div class="mt-8 border-t-4 border-[#FF5500] bg-neutral-100 p-6 sm:p-8">
+                                <span class="text-xs font-bold uppercase tracking-widest text-[#FF5500]">
+                                    Inquiry Confirmed • Wedding India Expo 2027
+                                </span>
+                                <h3 class="text-xl sm:text-2xl font-bold text-[#0A0A0A] mt-2">
+                                    Thank You — Your Stall & Floorplan Request Is In
+                                </h3>
+                                <p class="text-sm text-neutral-700 mt-2">
+                                    Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>05 – 07 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
+                                </p>
+                                <p class="text-xs text-neutral-600 mt-3">
+                                    Need immediate assistance? Call or WhatsApp <strong>999-185-6776</strong> or email <strong>team@weddingindiaexpo.com</strong>.
+                                </p>
+                                <button
+                                    type="button"
+                                    wire:click="$set('submitted', false)"
+                                    class="mt-6 inline-flex items-center justify-center bg-[#111111] hover:bg-[#FF5500] text-white px-6 py-3 text-xs font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer"
+                                >
+                                    Submit Another Inquiry
+                                </button>
+                            </div>
+                        @else
+                        
+                         <form wire:submit.prevent="subBmitweddinggiftexpo('download-brochure')" class="mt-8 space-y-6">
+                        
                         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                             <div>
                                 <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Full Name *</label>
-                                <input type="text" name="name" placeholder="Enter your full name" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                <input type="text" name="name" wire:model.lazy="name" placeholder="Enter your full name" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
                             </div>
                             <div>
                                 <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Company / Brand Name *</label>
-                                <input type="text" name="company" placeholder="Your brand or organization" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                <input type="text" name="company" wire:model.lazy="company" placeholder="Your brand or organization" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
                             </div>
                             <div>
                                 <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Phone / WhatsApp *</label>
-                                <input type="tel" name="phone" placeholder="+91 999-185-6776" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                <input type="tel" name="phone" wire:model.lazy="phone" placeholder="+91 999-185-6776" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
                             </div>
                         </div>
 
                         <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
                             <div>
                                 <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Business Email *</label>
-                                <input type="email" name="email" placeholder="you@company.com" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                <input type="email" name="email" wire:model.lazy="email" placeholder="you@company.com" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
                             </div>
                             <div>
                                 <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Business Category *</label>
-                                <select name="category" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm font-medium focus:outline-none focus:border-[#FF5500]">
+                                <select name="category" wire:model.lazy="category" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm font-medium focus:outline-none focus:border-[#FF5500]">
                                     <option value="Hotels, Resorts & Destination Venues">Hotels, Resorts & Destination Venues</option>
                                     <option value="Bridal Sarees, Couture & Jewelry">Bridal Sarees, Couture & Jewelry</option>
                                     <option value="Wedding Caterers, Chefs & Bar/Mixology">Wedding Caterers, Chefs & Bar/Mixology</option>
@@ -1053,7 +1078,7 @@
                             </div>
                             <div>
                                 <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Preferred Booth Size</label>
-                                <select name="booth_size" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm font-medium focus:outline-none focus:border-[#FF5500]">
+                                <select name="booth_size" wire:model.lazy="booth_size" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm font-medium focus:outline-none focus:border-[#FF5500]">
                                     <option value="Standard Turnkey Booth (From ₹65,000)">Standard Turnkey Booth (From ₹65,000)</option>
                                     <option value="15 sqm Two-Side Open Booth">15 sqm Two-Side Open Booth</option>
                                     <option value="24 sqm Corner / Pavilion Space">24 sqm Corner / Pavilion Space</option>
@@ -1075,6 +1100,10 @@
                             </button>
                         </div>
                     </form>
+                        @endif
+                    </div>
+                    
+
                 </div>
             </div>
 
