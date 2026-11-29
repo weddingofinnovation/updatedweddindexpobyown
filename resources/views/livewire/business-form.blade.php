@@ -71,19 +71,19 @@
 
                                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                                     <div>
-                                        <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">WhatsApp / Phone *</label>
+                                        <label class="m-0 block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">WhatsApp / Phone *</label>
                                         <input type="tel" wire:model.lazy="phone" placeholder="+91 123-000-0776" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
                                     @error('phone') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
                                     </div>
                                     <div>
-                                        <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">email *</label>
+                                        <label class="m-0 block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">email *</label>
                                         <input type="text" wire:model.lazy="email" placeholder="share your email" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
                                     @error('email') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
                                     </div>
                                 </div>
 
                                 <div>
-                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">What Would You Like To Promote? *</label>
+                                    <label class="m-0 block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">What Would You Like To Promote? *</label>
                                     <select wire:model.lazy="category" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm font-medium focus:outline-none focus:border-[#FF5500]">
                                         <option value="stall">Book An Exhibition Stall (Products / Couture / Venues — From ₹65,000)</option>
                                         <option value="catering-bar">Culinary Tasting Pod / Catering & Bar Showcase</option>
@@ -95,7 +95,7 @@
                                 </div>
 
                                 <div>
-                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Tell Us Briefly About Your Products Or Services</label>
+                                    <label class="m-0 block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Tell Us Briefly About Your Products Or Services</label>
                                     <textarea wire:model.lazy="notes" rows="3" placeholder="Share your category, target buyers, or any questions you have..." class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]"></textarea>
                                     @error('notes') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
                                 </div>
