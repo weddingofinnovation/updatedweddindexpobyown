@@ -40,6 +40,10 @@
                         Speakers
                     </a>
                 
+                    <!-- show-details -->
+                    <a href="{{ route('dashboard.service',['board'=>'show-details']) }}" class="flex items-center gap-3 px-3 py-3 rounded-xl transition
+                       {{ $board == 'show-details' ? 'bg-indigo-600 text-white shadow' : 'text-gray-700 hover:bg-indigo-50 hover:text-indigo-600' }}">Show Details</a>
+
                     <!-- Exhibitors -->
                     <a href="{{ route('dashboard.service', ['board' => 'exhibitors']) }}"
                        class="flex items-center gap-3 px-3 py-2 rounded-xl transition
