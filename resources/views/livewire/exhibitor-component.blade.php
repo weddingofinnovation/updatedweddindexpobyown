@@ -1137,7 +1137,7 @@
                                     {{ $showdetails->start_date->format('d F Y') }}
                                 @endif
                             @else
-                                05 – 07 MARCH 2027
+                                05 – 07 MARCH 2027 test
                             @endif
 
                             @if (!empty($showdetails?->venue_name))
