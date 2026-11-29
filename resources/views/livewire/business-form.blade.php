@@ -86,7 +86,7 @@
                         <span class="text-[11px] font-semibold text-neutral-500">Takes 15 seconds</span>
                     </div>
 
-                    <form wire:submit.prevent="saveStepOne('advertising-sponsorship')" class="space-y-4 sm:space-y-5">
+                    <form wire:submit.prevent="saveStepOne('first-step-inquiry')" class="space-y-4 sm:space-y-5">
                         <div>
                             <label class="!m-0 !mb-1.5 block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-neutral-700">Your Name *</label>
                             <input
@@ -159,7 +159,7 @@
                         </button>
                     </div>
 
-                    <form wire:submit.prevent="saveStepTwo" class="space-y-4 sm:space-y-5">
+                    <form wire:submit.prevent="saveStepTwo('businessinquiry')" class="space-y-4 sm:space-y-5">
                         <div>
                             <label class="!m-0 !mb-2.5 block text-xs sm:text-sm font-bold uppercase tracking-wider text-[#0A0A0A]">
                                 Hi {{ $name }}, would you like to Exhibit or Visit? *
