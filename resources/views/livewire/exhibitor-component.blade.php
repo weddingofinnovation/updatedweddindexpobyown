@@ -1137,12 +1137,12 @@
                                     {{ $showdetails->start_date->format('d F Y') }}
                                 @endif
                             @else
-                                05 – 07 MARCH 2027 test
+                                05 – 07 MARCH 2027
+                            @endif
+                            @if (!empty($showdetails?->venue_name))
+                                • {{ collect([$showdetails->venue_name, $showdetails->city, $showdetails->country])->filter()->implode(', ') }}
                             @endif
 
-                            @if (!empty($showdetails?->venue_name))
-                                • {{ $showdetails->venue_name }} @if(!empty($showdetails?->city)), {{ $showdetails->city }},{{$showdetails->country}}@endif
-                            @endif
                         </span>
                     </div>
 
