@@ -77,6 +77,150 @@
                         </button>
                     </div>
 
+                        @if ($social_submitted)
+                            <!-- Connected & Unlocked Confirmation -->
+                            <div class="bg-white border-l-4 border-[#9E1B1B] p-4 sm:p-5 space-y-2.5">
+                                <span class="text-[10px] font-black uppercase tracking-widest text-[#9E1B1B]">
+                                    Connected &amp; Unlocked • Wedding India Expo 2027
+                                </span>
+                                <h4 class="text-base sm:text-lg font-bold text-[#0A0A0A]">
+                                    10 B2B Meetings &amp; 2-Year Expertise Listing Registered!
+                                </h4>
+                                <p class="text-xs sm:text-sm text-neutral-700 leading-relaxed">
+                                    We have saved your <strong>{{ ucfirst($social_platform) }}</strong> profile (<strong>{{ $social_link }}</strong>). Share your post about <strong>Wedding India Expo 2027</strong> tagging <strong>@weddingindiaexpo</strong> (<code>#WeddingIndiaExpo2027</code>) to activate your <strong>10 B2B Meetings</strong> and <strong>2-Year Expertise Listing</strong>.
+                                </p>
+                                <div class="pt-2 flex flex-wrap gap-2">
+                                    <a
+                                        href="https://www.instagram.com/"
+                                        target="_blank"
+                                        rel="noopener"
+                                        class="inline-flex items-center justify-center bg-[#9E1B1B] hover:bg-black text-white px-4 py-2 text-xs font-bold uppercase tracking-wider transition-colors"
+                                    >
+                                        Share on Instagram &amp; Connect ↗
+                                    </a>
+                                    <a
+                                        href="https://www.linkedin.com/sharing/share-offsite/?url={{ urlencode('https://weddingindiaexpo.com') }}"
+                                        target="_blank"
+                                        rel="noopener"
+                                        class="inline-flex items-center justify-center bg-[#111111] hover:bg-[#FF5500] text-white px-4 py-2 text-xs font-bold uppercase tracking-wider transition-colors"
+                                    >
+                                        Share on LinkedIn &amp; Connect ↗
+                                    </a>
+                                </div>
+                            </div>
+                        @else
+                            <!-- Share Instagram/LinkedIn + Post About WIE 2027 -> 10 B2B Meetings | Expertise Listing Next 2 Years | Connect -->
+                            <form wire:submit.prevent="saveSocialConnect" class="bg-white border border-black/15 p-4 sm:p-6 space-y-4">
+                                <div>
+                                    <span class="inline-block bg-[#FF5500] text-white text-[9px] font-black uppercase tracking-widest px-2.5 py-0.5">
+                                        10 B2B MEETINGS | EXPERTISE LISTING (NEXT 2 YEARS) | CONNECT
+                                    </span>
+                                    <h4 class="text-base sm:text-lg font-bold text-[#0A0A0A] mt-1.5 leading-snug">
+                                        Share Your Instagram or LinkedIn &amp; Post About Wedding India Expo
+                                    </h4>
+                                    <p class="text-xs text-neutral-600 mt-1 leading-relaxed">
+                                        Share your profile link and post about <strong>Wedding India Expo 2027</strong> (<code>#WeddingIndiaExpo2027</code>) to get <strong>10 B2B Meetings</strong> and <strong>list your expertise with us for the next 2 years</strong>.
+                                    </p>
+                                </div>
+
+                                <!-- Platform Toggle: Instagram or LinkedIn -->
+                                <div class="grid grid-cols-2 gap-2.5">
+                                    <button
+                                        type="button"
+                                        wire:click="$set('social_platform', 'instagram')"
+                                        class="py-2.5 px-3 border-2 text-xs font-black uppercase tracking-wider transition-all cursor-pointer {{ $social_platform === 'instagram' ? 'border-[#FF5500] bg-[#FF5500]/5 text-[#0A0A0A]' : 'border-black/15 bg-neutral-50 text-neutral-600' }}"
+                                    >
+                                        Instagram Link
+                                    </button>
+                                    <button
+                                        type="button"
+                                        wire:click="$set('social_platform', 'linkedin')"
+                                        class="py-2.5 px-3 border-2 text-xs font-black uppercase tracking-wider transition-all cursor-pointer {{ $social_platform === 'linkedin' ? 'border-[#FF5500] bg-[#FF5500]/5 text-[#0A0A0A]' : 'border-black/15 bg-neutral-50 text-neutral-600' }}"
+                                    >
+                                        LinkedIn Link
+                                    </button>
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                                    <div>
+                                        <label class="!m-0 !mb-1 block text-[11px] font-bold uppercase tracking-wider text-neutral-700">
+                                            {{ $social_platform === 'instagram' ? 'Instagram Profile / @Handle *' : 'LinkedIn Profile Link *' }}
+                                        </label>
+                                        <input
+                                            type="text"
+                                            wire:model.lazy="social_link"
+                                            placeholder="{{ $social_platform === 'instagram' ? 'instagram.com/yourhandle or @yourhandle' : 'linkedin.com/in/yourprofile' }}"
+                                            class="w-full bg-neutral-100 border border-black/15 px-3 py-2.5 text-base sm:text-sm text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]"
+                                            required
+                                        />
+                                        @error('social_link') <span class="text-red-600 text-xs mt-1 block">{{ $message }}</span> @enderror
+                                    </div>
+
+                                    <div>
+                                        <label class="!m-0 !mb-1 block text-[11px] font-bold uppercase tracking-wider text-neutral-700">
+                                            Your Expertise (Next 2 Years Listing)
+                                        </label>
+                                        <input
+                                            type="text"
+                                            wire:model.lazy="expertise_area"
+                                            placeholder="e.g. Destination Weddings, Bridal Couture, Catering"
+                                            class="w-full bg-neutral-100 border border-black/15 px-3 py-2.5 text-base sm:text-sm text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]"
+                                        />
+                                    </div>
+                                </div>
+
+                                <!-- Benefit Choice -->
+                                <div>
+                                    <label class="!m-0 !mb-1.5 block text-[11px] font-bold uppercase tracking-wider text-neutral-700">
+                                        What Would You Like to Unlock? *
+                                    </label>
+                                    <select wire:model.live="selected_benefit" class="w-full bg-neutral-100 border border-black/15 px-3 py-2.5 text-base sm:text-xs font-semibold text-[#0A0A0A] focus:outline-none focus:border-[#FF5500]">
+                                        <option value="10-b2b-meetings-and-2yr-expertise">10 B2B Meetings + Expertise Listing (Next 2 Years)</option>
+                                        <option value="10-b2b-meetings">10 B2B Meetings</option>
+                                        <option value="2yr-expertise-listing">Listing Your Expertise With Us (Next 2 Years)</option>
+                                    </select>
+                                </div>
+
+                                <!-- Share Post Confirmation Checkbox -->
+                                <div class="bg-neutral-100 border border-black/10 p-3">
+                                    <label class="!m-0 flex items-start gap-2.5 cursor-pointer">
+                                        <input
+                                            type="checkbox"
+                                            wire:model.live="shared_post_confirmed"
+                                            class="mt-0.5 shrink-0"
+                                            required
+                                        />
+                                        <span class="text-xs font-semibold text-[#0A0A0A] leading-snug">
+                                            I will share a post about <strong>Wedding India Expo 2027</strong> on {{ ucfirst($social_platform) }} tagging <strong>@weddingindiaexpo</strong> and connect with the team.
+                                        </span>
+                                    </label>
+                                    @error('shared_post_confirmed') <span class="text-red-600 text-xs mt-1 block">{{ $message }}</span> @enderror
+                                </div>
+
+                                <!-- Submit & Direct Connect -->
+                                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1">
+                                    <div class="flex items-center gap-3 text-xs font-bold">
+                                        <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="text-[#9E1B1B] hover:underline">
+                                            Instagram ↗
+                                        </a>
+                                        <span class="text-neutral-300">|</span>
+                                        <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ urlencode('https://weddingindiaexpo.com') }}" target="_blank" rel="noopener" class="text-[#0A0A0A] hover:underline">
+                                            LinkedIn ↗
+                                        </a>
+                                    </div>
+
+                                    <button
+                                        type="submit"
+                                        wire:loading.attr="disabled"
+                                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#111111] hover:bg-[#FF5500] text-white px-6 py-3.5 text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+                                    >
+                                        <span wire:loading.remove wire:target="saveSocialConnect">Connect &amp; Claim Benefits</span>
+                                        <span wire:loading wire:target="saveSocialConnect">Saving...</span>
+                                    </button>
+                                </div>
+                            </form>
+                        @endif
+
                 @elseif ($step === 1)
                     <!-- STEP 1: Name, Phone, Email -->
                     <div class="mb-4 sm:mb-6 flex items-center justify-between border-b border-black/10 pb-3">
