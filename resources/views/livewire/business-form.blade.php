@@ -58,12 +58,12 @@
                             <form wire:submit.prevent="subBmitweddinggiftexpo('advertising-sponsorship')" class="space-y-5">
                                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                                     <div>
-                                        <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Your Name *</label>
+                                        <label class="m-0 block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Your Name *</label>
                                         <input type="text" wire:model.lazy="name" placeholder="Enter your full name" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
                                     @error('name') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
                                     </div>
                                     <div>
-                                        <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Brand / Company Name *</label>
+                                        <label class="m-0 block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Brand / Company Name *</label>
                                         <input type="text" wire:model.lazy="company" placeholder="Your business name" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
                                     @error('company') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
                                     </div>
