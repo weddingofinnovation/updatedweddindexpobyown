@@ -1125,7 +1125,8 @@
                             SAREE INDIA EXPO 2027 • CO-LOCATED WITH WEDDING INDIA EXPO
                         </span>
                         <span class="text-xs font-semibold uppercase tracking-widest text-neutral-400 lg:text-[#0A0A0A]">
-                            {{ $showdetails?->start_date?->format('d M Y') }} – {{ $showdetails?->end_date?->format('d M Y') }} • {{ $showdetails?->venue_name }}@if(!empty($showdetails?->city)), {{ $showdetails?->city }}                           @if (!empty($showdetails?->start_date))
+                             
+                           @if (!empty($showdetails?->start_date))
                                 @if (!empty($showdetails?->end_date) && $showdetails->start_date->ne($showdetails->end_date))
                                     @if ($showdetails->start_date->isSameMonth($showdetails->end_date) && $showdetails->start_date->isSameYear($showdetails->end_date))
                                         {{ $showdetails->start_date->format('d') }} – {{ $showdetails->end_date->format('d F Y') }}
