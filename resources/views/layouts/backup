@@ -474,3 +474,12 @@
     </div>
 </div>
 
+
+<div class="lg:hidden mb-5 pb-4 border-b border-black/10">
+                    <span class="inline-block bg-[#FF5500] text-white text-[10px] font-bold uppercase tracking-widest px-2.5 py-0.5">
+                        EXHIBITOR & SPONSOR DESK
+                    </span>
+                    <h2 class="text-xl font-bold tracking-tight text-[#0A0A0A] mt-2 leading-snug">
+                        Request Brochure, Tariff & Call Back
+                    </h2>
+                </div>
