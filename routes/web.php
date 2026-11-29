@@ -5,6 +5,10 @@ use Illuminate\Support\Facades\Route;
 use App\Livewire\BusinessForm;
 use App\Livewire\ExpoForm;
 use App\Livewire\AboutComponent;
+
+//Admin
+use App\Livewire\AdminDetailsComponent;
+
 use App\Livewire\BlogComponent;
 use App\Livewire\DashboardComponent;
 
@@ -107,6 +111,8 @@ Route::middleware(['auth'])->group(function () {
 
     Route::get('/crm/{board}/image', CrmImageComponent::class)
         ->name('dashboard.image');
+
+    Route::get('/admin/events/{board?}', AdminDetailsComponent::class)->name('admin.events');
 });
 
 Route::post('/logout', function () {

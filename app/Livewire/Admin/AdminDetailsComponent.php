@@ -35,8 +35,6 @@ class AdminDetailsComponent extends Component
     public bool $saved = false;
 
     
-   
-
     protected function formatInternationalPhone(): string
     {
         $rawPhone = preg_replace('/[^\d+]/', '', trim($this->contact_phone));
