@@ -7,7 +7,7 @@
             <div class="lg:hidden bg-neutral-100 px-4 py-4 border-b border-black/10">
                 <div class="flex items-center justify-between gap-2">
                     <span class="inline-block bg-[#FF5500] text-white text-[9px] font-bold uppercase tracking-widest px-2.5 py-0.5">
-                        NO-OBLIGATION CONSULTATION
+                        STEP {{ $submitted ? 'DONE' : $step . ' OF 2' }} • WIE 2027
                     </span>
                     <a href="tel:+919991856776" class="text-[11px] font-bold text-[#0A0A0A] underline">
                         Call: 999-185-6776
@@ -17,11 +17,11 @@
                     Thinking About Promoting Your Business? Let’s Talk.
                 </h1>
                 <p class="text-xs text-neutral-600 mt-1 leading-relaxed">
-                    Share your details for custom booth sizes, tasting pods &amp; Founding Partner rates.
+                    Enter your contact details below—then tell us if you'd like to exhibit or visit.
                 </p>
             </div>
 
-            <!-- Left 5 Columns: Exact Desktop Version (Hidden on Mobile to Prevent Extra Scroll) -->
+            <!-- Left 5 Columns: Exact Desktop Version -->
             <div class="hidden lg:flex lg:col-span-5 p-8 sm:p-12 bg-neutral-100 border-b lg:border-b-0 lg:border-r border-black/10 flex-col justify-between">
                 <div>
                     <span class="inline-block bg-[#FF5500] text-white text-[10px] font-bold uppercase tracking-widest px-3.5 py-1 rounded-full">
@@ -47,74 +47,87 @@
                 </div>
             </div>
 
-            <!-- Right 7 Columns: Quick Connect Form (Immediately Visible on Mobile & Desktop) -->
-            <div class="lg:col-span-7 p-4 sm:p-8 lg:p-12">
+            <!-- Right 7 Columns: 2-Step Quick Connect Form -->
+            <div class="lg:col-span-7 p-4 sm:p-8 lg:p-12 flex flex-col justify-center">
                 @if ($submitted)
-                    <div class="mt-2 lg:mt-8 border-t-4 border-[#FF5500] bg-neutral-100 p-5 sm:p-8">
+                    <!-- Final Confirmation -->
+                    <div class="border-t-4 border-[#FF5500] bg-neutral-100 p-5 sm:p-8">
                         <span class="text-xs font-bold uppercase tracking-widest text-[#FF5500]">
-                            Inquiry Confirmed • Wedding India Expo 2027
+                            {{ $intent === 'exhibit' ? 'Exhibitor Desk' : 'Visitor Pass Desk' }} • Wedding India Expo 2027
                         </span>
                         <h3 class="text-lg sm:text-2xl font-bold text-[#0A0A0A] mt-2">
-                            Thank You — Your Stall &amp; Floorplan Request Is In
+                            Thank You, {{ $name }} — Your Request Is Confirmed
                         </h3>
                         <p class="text-xs sm:text-sm text-neutral-700 mt-2 leading-relaxed">
-                            Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>05 – 07 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
+                            @if ($intent === 'exhibit')
+                                Our exhibitor advisor has received your inquiry and will share stall layouts, brochure tariffs, and Founding Partner options for <strong>05 – 07 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
+                            @else
+                                Our visitor desk has logged your registration interest for <strong>05 – 07 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong> and will send pass &amp; Hosted Buyer details shortly.
+                            @endif
                         </p>
                         <p class="text-xs text-neutral-600 mt-3">
                             Need immediate assistance? Call or WhatsApp <a href="tel:+919991856776" class="font-bold text-black underline">999-185-6776</a> or email <a href="mailto:team@weddingindiaexpo.com" class="font-bold text-black underline">team@weddingindiaexpo.com</a>.
                         </p>
                         <button
                             type="button"
-                            wire:click="$set('submitted', false)"
+                            wire:click="resetForm"
                             class="mt-5 w-full sm:w-auto inline-flex items-center justify-center bg-[#111111] hover:bg-[#FF5500] text-white px-6 py-3.5 text-xs font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer"
                         >
                             Submit Another Inquiry
                         </button>
                     </div>
-                @else
-                    <form wire:submit.prevent="subBmitweddinggiftexpo('advertising-sponsorship')" class="space-y-3.5 sm:space-y-5">
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-5">
-                            <div>
-                                <label class="!m-0 !mb-1.5 block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-neutral-700">Your Name *</label>
-                                <input type="text" wire:model.lazy="name" autocomplete="name" placeholder="Enter your full name" class="w-full bg-neutral-100 border border-black/15 px-3.5 py-2.5 sm:py-3 text-base sm:text-sm text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]" required />
-                                @error('name') <span class="text-red-500 text-xs mt-1 block">{{ $message }}</span> @enderror
-                            </div>
-                            <div>
-                                <label class="!m-0 !mb-1.5 block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-neutral-700">Brand / Company Name *</label>
-                                <input type="text" wire:model.lazy="company" autocomplete="organization" placeholder="Your business name" class="w-full bg-neutral-100 border border-black/15 px-3.5 py-2.5 sm:py-3 text-base sm:text-sm text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]" required />
-                                @error('company') <span class="text-red-500 text-xs mt-1 block">{{ $message }}</span> @enderror
-                            </div>
+
+                @elseif ($step === 1)
+                    <!-- STEP 1: Name, Phone, Email -->
+                    <div class="mb-4 sm:mb-6 flex items-center justify-between border-b border-black/10 pb-3">
+                        <span class="text-xs font-bold uppercase tracking-widest text-[#0A0A0A]">
+                            Step 1 of 2 • Your Contact Details
+                        </span>
+                        <span class="text-[11px] font-semibold text-neutral-500">Takes 15 seconds</span>
+                    </div>
+
+                    <form wire:submit.prevent="saveStepOne('advertising-sponsorship')" class="space-y-4 sm:space-y-5">
+                        <div>
+                            <label class="!m-0 !mb-1.5 block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-neutral-700">Your Name *</label>
+                            <input
+                                type="text"
+                                wire:model.lazy="name"
+                                autocomplete="name"
+                                placeholder="Enter your full name"
+                                class="w-full bg-neutral-100 border border-black/15 px-3.5 py-3 text-base sm:text-sm text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]"
+                                required
+                            />
+                            @error('name') <span class="text-red-600 text-xs mt-1 block">{{ $message }}</span> @enderror
                         </div>
 
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
                             <div>
                                 <label class="!m-0 !mb-1.5 block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-neutral-700">WhatsApp / Phone *</label>
-                                <input type="tel" inputmode="tel" wire:model.lazy="phone" autocomplete="tel" placeholder="+91 99918 56776" class="w-full bg-neutral-100 border border-black/15 px-3.5 py-2.5 sm:py-3 text-base sm:text-sm text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]" required />
-                                @error('phone') <span class="text-red-500 text-xs mt-1 block">{{ $message }}</span> @enderror
+                                <input
+                                    type="tel"
+                                    inputmode="tel"
+                                    wire:model.lazy="phone"
+                                    autocomplete="tel"
+                                    placeholder="+91 99918 56776"
+                                    class="w-full bg-neutral-100 border border-black/15 px-3.5 py-3 text-base sm:text-sm text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]"
+                                    required
+                                />
+                                @error('phone') <span class="text-red-600 text-xs mt-1 block">{{ $message }}</span> @enderror
                             </div>
+
                             <div>
                                 <label class="!m-0 !mb-1.5 block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-neutral-700">Email *</label>
-                                <input type="email" inputmode="email" wire:model.lazy="email" autocomplete="email" placeholder="you@company.com" class="w-full bg-neutral-100 border border-black/15 px-3.5 py-2.5 sm:py-3 text-base sm:text-sm text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]" required />
-                                @error('email') <span class="text-red-500 text-xs mt-1 block">{{ $message }}</span> @enderror
+                                <input
+                                    type="email"
+                                    inputmode="email"
+                                    wire:model.lazy="email"
+                                    autocomplete="email"
+                                    placeholder="you@company.com"
+                                    class="w-full bg-neutral-100 border border-black/15 px-3.5 py-3 text-base sm:text-sm text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]"
+                                    required
+                                />
+                                @error('email') <span class="text-red-600 text-xs mt-1 block">{{ $message }}</span> @enderror
                             </div>
-                        </div>
-
-                        <div>
-                            <label class="!m-0 !mb-1.5 block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-neutral-700">What Would You Like To Promote? *</label>
-                            <select wire:model.lazy="category" class="w-full bg-neutral-100 border border-black/15 px-3.5 py-2.5 sm:py-3 text-base sm:text-sm font-medium text-[#0A0A0A] focus:outline-none focus:border-[#FF5500]">
-                                <option value="stall">Book An Exhibition Stall (Products / Couture / Venues — From ₹65,000)</option>
-                                <option value="catering-bar">Culinary Tasting Pod / Catering &amp; Bar Showcase</option>
-                                <option value="founding-member">Founding Member Network &amp; Roadshows (₹3,500/Year)</option>
-                                <option value="brand-sponsorship">Brand Sponsorship / Wedding India TV Feature</option>
-                                <option value="explore">Just Exploring — Send Me Brochure &amp; Tariff</option>
-                            </select>
-                            @error('category') <span class="text-red-500 text-xs mt-1 block">{{ $message }}</span> @enderror
-                        </div>
-
-                        <div>
-                            <label class="!m-0 !mb-1.5 block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-neutral-700">Tell Us Briefly About Your Products Or Services</label>
-                            <textarea wire:model.lazy="notes" rows="2" placeholder="Share your category, target buyers, or any questions you have..." class="w-full bg-neutral-100 border border-black/15 px-3.5 py-2.5 sm:py-3 text-base sm:text-sm text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]"></textarea>
-                            @error('notes') <span class="text-red-500 text-xs mt-1 block">{{ $message }}</span> @enderror
                         </div>
 
                         <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -126,25 +139,138 @@
                                 wire:loading.attr="disabled"
                                 class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] disabled:opacity-60 text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer"
                             >
-                                <span wire:loading.remove wire:target="subBmitweddinggiftexpo">Request Brochure &amp; Call Back</span>
-                                <span wire:loading wire:target="subBmitweddinggiftexpo">Submitting...</span>
+                                <span wire:loading.remove wire:target="saveStepOne">Continue</span>
+                                <span wire:loading wire:target="saveStepOne">Saving...</span>
+                                <svg class="w-4 h-4 text-[#FF5500] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
+
+                @elseif ($step === 2)
+                    <!-- STEP 2: Would You Like To Exhibit or Visit? -->
+                    <div class="mb-4 sm:mb-6 flex items-center justify-between border-b border-black/10 pb-3">
+                        <span class="text-xs font-bold uppercase tracking-widest text-[#FF5500]">
+                            Step 2 of 2 • How Would You Like to Join?
+                        </span>
+                        <button type="button" wire:click="$set('step', 1)" class="text-xs font-bold text-neutral-600 hover:text-black underline cursor-pointer">
+                            ← Edit Contact
+                        </button>
+                    </div>
+
+                    <form wire:submit.prevent="saveStepTwo" class="space-y-4 sm:space-y-5">
+                        <div>
+                            <label class="!m-0 !mb-2.5 block text-xs sm:text-sm font-bold uppercase tracking-wider text-[#0A0A0A]">
+                                Hi {{ $name }}, would you like to Exhibit or Visit? *
+                            </label>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                                <!-- Option A: Exhibit -->
+                                <button
+                                    type="button"
+                                    wire:click="selectIntent('exhibit')"
+                                    class="text-left p-4 border-2 transition-all cursor-pointer {{ $intent === 'exhibit' ? 'border-[#FF5500] bg-[#FF5500]/5' : 'border-black/15 bg-neutral-100 hover:border-black' }}"
+                                >
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-xs font-black uppercase tracking-wider text-[#FF5500]">Exhibitor / Sponsor</span>
+                                        <span class="w-4 h-4 border border-black/40 flex items-center justify-center {{ $intent === 'exhibit' ? 'bg-[#FF5500] border-[#FF5500]' : 'bg-white' }}">
+                                            @if($intent === 'exhibit')
+                                                <span class="w-2 h-2 bg-white"></span>
+                                            @endif
+                                        </span>
+                                    </div>
+                                    <p class="text-base font-bold text-[#0A0A0A] mt-1">I Want to Exhibit</p>
+                                    <p class="text-xs text-neutral-600 mt-1">Book a stall, tasting pod, sponsorship, or request rate card.</p>
+                                </button>
+
+                                <!-- Option B: Visit -->
+                                <button
+                                    type="button"
+                                    wire:click="selectIntent('visit')"
+                                    class="text-left p-4 border-2 transition-all cursor-pointer {{ $intent === 'visit' ? 'border-[#FF5500] bg-[#FF5500]/5' : 'border-black/15 bg-neutral-100 hover:border-black' }}"
+                                >
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-xs font-black uppercase tracking-wider text-[#0A0A0A]">Trade Buyer / Planner</span>
+                                        <span class="w-4 h-4 border border-black/40 flex items-center justify-center {{ $intent === 'visit' ? 'bg-[#FF5500] border-[#FF5500]' : 'bg-white' }}">
+                                            @if($intent === 'visit')
+                                                <span class="w-2 h-2 bg-white"></span>
+                                            @endif
+                                        </span>
+                                    </div>
+                                    <p class="text-base font-bold text-[#0A0A0A] mt-1">I Want to Visit</p>
+                                    <p class="text-xs text-neutral-600 mt-1">Attend the expo, source suppliers, or join Hosted Buyer meetings.</p>
+                                </button>
+                            </div>
+                            @error('intent') <span class="text-red-600 text-xs mt-1.5 block">Please select either Exhibit or Visit.</span> @enderror
+                        </div>
+
+                        @if ($intent)
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+                                <div>
+                                    <label class="!m-0 !mb-1.5 block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-neutral-700">
+                                        Brand / Company Name
+                                    </label>
+                                    <input
+                                        type="text"
+                                        wire:model.lazy="company"
+                                        placeholder="Your company or agency name"
+                                        class="w-full bg-neutral-100 border border-black/15 px-3.5 py-2.5 text-base sm:text-sm text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]"
+                                    />
+                                </div>
+
+                                <div>
+                                    <label class="!m-0 !mb-1.5 block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-neutral-700">
+                                        {{ $intent === 'exhibit' ? 'Exhibitor Option' : 'Visitor Pass Type' }}
+                                    </label>
+                                    @if ($intent === 'exhibit')
+                                        <select wire:model.lazy="category" class="w-full bg-neutral-100 border border-black/15 px-3.5 py-2.5 text-base sm:text-sm font-medium text-[#0A0A0A] focus:outline-none focus:border-[#FF5500]">
+                                            <option value="stall">Exhibition Stall (From ₹65,000)</option>
+                                            <option value="catering-bar">Culinary Tasting Pod / Catering &amp; Bar</option>
+                                            <option value="founding-member">Founding Partner / Roadshows</option>
+                                            <option value="brand-sponsorship">Brand Sponsorship / Wedding India TV</option>
+                                            <option value="explore">Send Brochure &amp; Floorplan</option>
+                                        </select>
+                                    @else
+                                        <select wire:model.lazy="category" class="w-full bg-neutral-100 border border-black/15 px-3.5 py-2.5 text-base sm:text-sm font-medium text-[#0A0A0A] focus:outline-none focus:border-[#FF5500]">
+                                            <option value="visitor-pass">Trade Visitor Pass (₹1,500)</option>
+                                            <option value="food-zone-pass">Food &amp; Tasting Zone Pass (₹2,500)</option>
+                                            <option value="hosted-buyer">Hosted Buyer / 10 B2B Meetings</option>
+                                            <option value="planner-privilege">Wedding Planner &amp; Designer Privilege</option>
+                                        </select>
+                                    @endif
+                                </div>
+                            </div>
+                        @endif
+
+                        <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <span class="text-[11px] sm:text-xs text-neutral-500">
+                                Saved: {{ $phone }} • {{ $email }}
+                            </span>
+                            <button
+                                type="submit"
+                                wire:loading.attr="disabled"
+                                class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] disabled:opacity-60 text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer"
+                            >
+                                <span wire:loading.remove wire:target="saveStepTwo">Complete Request</span>
+                                <span wire:loading wire:target="saveStepTwo">Completing...</span>
                                 <svg class="w-4 h-4 text-[#FF5500] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M17 7L7 17M17 17H7V7"/>
                                 </svg>
                             </button>
                         </div>
-
-                        <!-- Mobile-Only Direct Helpline Footer Below Form -->
-                        <div class="lg:hidden mt-4 pt-4 border-t border-black/10 flex items-center justify-between text-xs text-neutral-600">
-                            <a href="tel:+919991856776" class="font-bold text-[#0A0A0A] hover:text-[#FF5500]">
-                                📞 +91 999-185-6776
-                            </a>
-                            <a href="mailto:team@weddingindiaexpo.com" class="font-semibold text-neutral-700 hover:text-[#FF5500]">
-                                ✉️ team@weddingindiaexpo.com
-                            </a>
-                        </div>
                     </form>
                 @endif
+
+                <!-- Mobile-Only Direct Helpline Footer Below Form -->
+                <div class="lg:hidden mt-5 pt-4 border-t border-black/10 flex items-center justify-between text-xs text-neutral-600">
+                    <a href="tel:+919991856776" class="font-bold text-[#0A0A0A] hover:text-[#FF5500]">
+                        📞 +91 999-185-6776
+                    </a>
+                    <a href="mailto:team@weddingindiaexpo.com" class="font-semibold text-neutral-700 hover:text-[#FF5500]">
+                        ✉️ team@weddingindiaexpo.com
+                    </a>
+                </div>
             </div>
 
         </div>
