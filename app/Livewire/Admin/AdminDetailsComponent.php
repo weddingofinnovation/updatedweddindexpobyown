@@ -31,9 +31,10 @@ class AdminDetailsComponent extends Component
 
     public string $description = '';
     public bool $is_featured = false;
-    public string $status = 'published';
+    public $status = 'published';
     public bool $saved = false;
 
+    
     public function mount($board)
     {
       $this->board = $board;
