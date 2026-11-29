@@ -122,7 +122,7 @@ class ExhibitorComponent extends Component
 
     public function render()
     {
-        $showdetails = Event::where('title', 'wedding-india-expo-2027')->first();
+        $showdetails = Event::where('id', '1')->first();
 
         return view('livewire.exhibitor-component',['showdetails' => $showdetails])->layout('layouts.front');
     }
