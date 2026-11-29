@@ -2054,7 +2054,7 @@
                                         @endif
 
                                         @if (!empty($showdetails?->venue_name))
-                                            • {{ $showdetails->venue_name }} @if(!empty($showdetails?->city)), {{ $showdetails->city }},{{$showdetails->country}}@endif
+                                            • {{ $showdetails->venue_name }} @if(!empty($showdetails?->city)), {{ $showdetails->city }}, {{$showdetails->country}}@endif
                                         @endif
                                     </span>
                                     <button type="submit" class="inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer">
