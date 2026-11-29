@@ -3199,7 +3199,8 @@
                 </div>
             </div>
         @elseif($board == 'show-details')
-         <livewire:admin.admin-details-component />
+            @include('livewire.admin.admin-details-component')
+         
     @else
      
     @endif

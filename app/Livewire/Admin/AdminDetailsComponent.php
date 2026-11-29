@@ -31,7 +31,7 @@ class AdminDetailsComponent extends Component
 
     public string $description = '';
     public bool $is_featured = false;
-    public $status = 'published';
+    public string $status = 'published';
     public bool $saved = false;
 
     
