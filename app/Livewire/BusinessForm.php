@@ -2,54 +2,35 @@
 
 namespace App\Livewire;
 
-use Livewire\Component;
 use App\Models\Lead;
-use App\Models\User;
-use Illuminate\Support\Facades\Auth;
-use Illuminate\Support\Facades\Hash;
-use Illuminate\Support\Facades\Mail;
+use Illuminate\Validation\Rule;
+use Livewire\Component;
 
 class BusinessForm extends Component
 {
-    public $phone;
-    public $email;
-    public $name;
+    public $board = null;
+    public int $step = 1;
+    public ?int $leadId = null;
 
-    public $board;
-   
-    public $company;
-    public $country_code = '+91';
-    
-    public $category = 'Luxury Gift Hampers & Trousseau Packaging';
-    public $booth_size = 'Turnkey Booth (Starting ₹65,000)';
-    public $notes;
+    // Contact & Lead Fields
+    public string $name = '';
+    public string $country_code = '+91';
+    public string $phone = '';
+    public string $email = '';
+
+    // Step 2 / Exhibition Fields
+    public string $intent = ''; // 'exhibit' or 'visit'
+    public string $company = '';
+    public string $category = 'stall';
+    public string $booth_size = 'Turnkey Booth (Starting ₹65,000)';
+    public ?string $notes = null;
+
     public bool $submitted = false;
 
-    protected $rules = [
-        'phone' => 'required|digits_between:10,15',
-        'email' => 'required|email',
-        'name'  => 'required|string|max:255',
-    ];
-
-    public function submit()
+    public function mount($board = null): void
     {
-        $this->validate();
-
-        // Save data
-        Lead::create([
-            'phone' => $this->phone,
-            'email' => $this->email,
-            'name'  => $this->name,
-        ]);
-
-
-     // Clear form
-        $this->reset(['phone', 'email', 'name']);
-
-        // Success message
-        session()->flash('success', 'Thank you! Your enquiry has been submitted successfully. Our team will contact you shortly to discuss your participation in Wedding India Expo 2027..');
+        $this->board = $board;
     }
-    
 
     protected function rules(): array
     {
@@ -80,7 +61,6 @@ class BusinessForm extends Component
                 'max:255',
                 'not_regex:/@(mailinator|tempmail|10minutemail|guerrillamail|yopmail|sharklasers)\./i',
             ],
-            
             'notes' => ['nullable', 'string', 'max:1000', 'not_regex:/(https?:\/\/|www\.)/i'],
         ];
     }
@@ -116,7 +96,61 @@ class BusinessForm extends Component
         }
     }
 
-    public function subBmitweddinggiftexpo(?string $format = null)
+    // 2-Step Flow: Step 1 (Name, Phone, Email)
+    public function saveStepOne(string $sourcePage = 'advertising-sponsorship'): void
+    {
+        $this->validate([
+            'name' => $this->rules()['name'],
+            'phone' => $this->rules()['phone'],
+            'email' => $this->rules()['email'],
+        ]);
+
+        $resolvedFormat = $sourcePage ?: ($this->board ?? 'advertising-sponsorship');
+
+        $lead = new Lead();
+        $lead->formato = $resolvedFormat;
+        $lead->name = trim($this->name);
+        $lead->phone = $this->formatInternationalPhone();
+        $lead->email = strtolower(trim($this->email));
+        $lead->save();
+
+        $this->leadId = $lead->id;
+        $this->step = 2;
+    }
+
+    public function selectIntent(string $choice): void
+    {
+        if (in_array($choice, ['exhibit', 'visit'], true)) {
+            $this->intent = $choice;
+            $this->category = $choice === 'exhibit' ? 'stall' : 'visitor-pass';
+        }
+    }
+
+    // 2-Step Flow: Step 2 (Exhibit vs Visit + Details)
+    public function saveStepTwo(): void
+    {
+        $this->validate([
+            'intent' => ['required', Rule::in(['exhibit', 'visit'])],
+            'company' => ['nullable', 'string', 'max:150'],
+            'category' => ['nullable', 'string', 'max:100'],
+            'notes' => $this->rules()['notes'],
+        ]);
+
+        if ($this->leadId) {
+            $lead = Lead::find($this->leadId);
+            if ($lead) {
+                $lead->company_name = $this->company ? trim($this->company) : null;
+                $lead->category = trim($this->intent . ' - ' . $this->category);
+                $lead->notes = $this->notes ? trim($this->notes) : null;
+                $lead->save();
+            }
+        }
+
+        $this->submitted = true;
+    }
+
+    // Legacy Single-Step Submit (Preserved for Other Expo Pages)
+    public function subBmitweddinggiftexpo(?string $format = null): void
     {
         $this->validate();
 
@@ -133,15 +167,19 @@ class BusinessForm extends Component
         $getdetails->notes = $this->notes ? trim($this->notes) : null;
         $getdetails->save();
 
-        // Mail::to('team@weddingindiaexpo.com')
-        //     ->cc($getdetails->email)
-        //     ->send(new GiftingInquiryMail($getdetails->toArray()));
-
         $this->reset(['name', 'company', 'phone', 'email', 'notes']);
         $this->country_code = '+91';
         $this->category = 'Luxury Gift Hampers & Trousseau Packaging';
         $this->booth_size = 'Turnkey Booth (Starting ₹65,000)';
         $this->submitted = true;
+    }
+
+    public function resetForm(): void
+    {
+        $this->reset(['name', 'phone', 'email', 'intent', 'company', 'notes', 'leadId', 'submitted']);
+        $this->country_code = '+91';
+        $this->category = 'stall';
+        $this->step = 1;
     }
 
     public function render()
