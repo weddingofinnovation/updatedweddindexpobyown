@@ -1,0 +1,476 @@
+//backup
+<head>
+    <!--<meta name="viewport" content="width=device-width, initial-scale=1">-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    @vite(['resources/css/app.css', 'resources/js/app.js']) @stack('schema')
+
+    <title>
+        Wedding India Expo 2027 | India's International Destination Wedding
+        Exhibition | 5–7 March 2027 | Yashobhoomi Delhi, India
+    </title>
+
+    <meta
+        name="description"
+        content="Wedding India Expo 2027 is India's leading international destination wedding exhibition held from 5–7 March 2027 at Yashobhoomi (IICC), New Delhi, India. Meet 500+ wedding brands, planners, luxury venues, bridal designers, decorators, caterers, photographers, and wedding technology providers."
+    />
+
+    <meta
+        name="keywords"
+        content="Wedding India Expo 2027, Wedding Expo Delhi, Wedding Exhibition India, Bridal Expo Delhi, Wedding Planner Expo, Wedding Decor Exhibition, Wedding Vendors India, Wedding Trade Show, Wedding Industry Expo, Yashobhoomi Expo, Wedding Event Delhi, Bridal Fashion Expo, Upcoming Wedding India Expo 2027, luxury wedding India Expo, wedding ethnic expo, Upcoming Wedding Expo"
+    />
+
+    <meta name="author" content="The Exhibition Network" />
+    <meta
+        name="robots"
+        content="index,follow,max-image-preview:large,max-video-preview:-1,max-snippet:-1"
+    />
+    <link rel="canonical" href="{{ url()->current() }}" />
+    <link rel="alternate" hreflang="en-IN" href="{{ url()->current() }}" />
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Wedding India Expo" />
+    <meta property="og:locale" content="en_IN" />
+
+    <meta
+        property="og:title"
+        content="Wedding India Expo 2027 | India's First International Destination Wedding Exhibition"
+    />
+
+    <meta
+        property="og:description"
+        content="Join Wedding India Expo 2027 from 5–7 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi. Connect with wedding planners, luxury hotels, tourism boards, venues, designers, decorators, caterers and wedding professionals from India and around the world."
+    />
+
+    <meta property="og:url" content="{{ url()->current() }}" />
+
+    <meta
+        property="og:image"
+        content="{{ asset('images/wedding-india-expo-2027.jpg') }}"
+    />
+
+    <meta
+        property="og:image:secure_url"
+        content="{{ asset('images/wedding-india-expo-2027.jpg') }}"
+    />
+
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+        property="og:image:alt"
+        content="Wedding India Expo 2027 at Yashobhoomi, New Delhi"
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+        name="twitter:title"
+        content="Wedding India Expo 2027 | India's First International Destination Wedding Exhibition"
+    />
+
+    <meta
+        name="twitter:description"
+        content="5–7 March 2027 | Yashobhoomi (IICC), Dwarka, New Delhi"
+    />
+
+    <meta
+        name="twitter:image"
+        content="{{ asset('images/wedding-india-expo-2027.jpg') }}"
+    />
+
+    <!-- Open Graph (Facebook, LinkedIn, WhatsApp, Telegram, Instagram) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Wedding India Expo" />
+    <meta
+        property="og:title"
+        content="Wedding India Expo 2027 | 5–7 March 2027"
+    />
+    <meta
+        property="og:description"
+        content="Join India's Premier Wedding Industry Exhibition at Yashobhoomi, Dwarka, New Delhi. Meet bridal designers, jewellery brands, wedding planners, decorators, caterers, photographers and luxury wedding suppliers."
+    />
+    <meta property="og:url" content="{{ url()->current() }}" />
+    <meta
+        property="og:image"
+        content="{{ asset('images/wedding-india-expo-2027.jpg') }}"
+    />
+    <meta
+        property="og:image:secure_url"
+        content="{{ asset('images/wedding-india-expo-2027.jpg') }}"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- Facebook -->
+    <meta property="fb:app_id" content="YOUR_FACEBOOK_APP_ID" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@WeddingIndiaExpo" />
+    <meta name="twitter:creator" content="@WeddingIndiaExpo" />
+    <meta
+        name="twitter:title"
+        content="Wedding India Expo 2027 | 5–7 March 2027"
+    />
+    <meta
+        name="twitter:description"
+        content="Join India's Premier Wedding Industry Exhibition at Yashobhoomi, Dwarka, New Delhi."
+    />
+    <meta
+        name="twitter:image"
+        content="{{ asset('images/wedding-india-expo-2027.jpg') }}"
+    />
+
+    <!-- Theme -->
+    <meta name="theme-color" content="#d4af37" />
+
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <script type="text/javascript">
+        (function (w, s) {
+            var e = document.createElement("script");
+            e.type = "text/javascript";
+            e.async = true;
+            e.src =
+                "https://cdn-in.pagesense.io/js/60091216624/040a85876e2f40e5b35e6c49f2bd1f86.js";
+            var x = document.getElementsByTagName("script")[0];
+            x.parentNode.insertBefore(e, x);
+        })(window, "script");
+    </script>
+
+    @livewireStyles
+</head>
+
+//form
+<div class="max-w-7xl mx-auto px-6 py-10">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+
+        <!-- Left Side -->
+        <div class="pr-8">
+            <div x-data="{ active: 1 }" class="divide-y divide-gray-200">
+
+                <!-- Item 1 -->
+                <div class="py-3">
+            
+                    <button
+                        @click="active = active === 1 ? 0 : 1"
+                        class="w-full flex justify-between items-center text-left">
+            
+                        <span class="text-lg font-semibold text-gray-800">
+                            Benefits As an Exhibitor
+                        </span>
+            
+                        <svg
+                            class="w-5 h-5 transition-transform duration-300"
+                            :class="{ 'rotate-180': active === 1 }"
+                            fill="none"
+                            stroke="currentColor"
+                            viewBox="0 0 24 24">
+            
+                            <path stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    stroke-width="2"
+                                    d="M19 9l-7 7-7-7"/>
+                        </svg>
+            
+                    </button>
+            
+                    <div
+                        x-show="active === 1"
+                        x-collapse
+                        class="pt-3 text-gray-600 leading-7">
+            
+                        Showcase your brand at <strong>Wedding India Expo 2027</strong> and connect directly with serious buyers, wedding planners, and high-value customers.
+            
+                        Gain strong brand visibility, generate quality leads, and build valuable business connections.
+            
+                        This is your opportunity to <strong>increase sales, expand your reach, and grow your business faster.</strong>
+            
+                    </div>
+            
+                </div>
+            
+                <!-- Item 2 -->
+                <div class="py-3">
+            
+                    <button
+                        @click="active = active === 2 ? 0 : 2"
+                        class="w-full flex justify-between items-center text-left">
+            
+                        <span class="text-lg font-semibold text-gray-800">
+                            Exhibitor Application
+                        </span>
+            
+                        <svg
+                            class="w-5 h-5 transition-transform duration-300"
+                            :class="{ 'rotate-180': active === 2 }"
+                            fill="none"
+                            stroke="currentColor"
+                            viewBox="0 0 24 24">
+            
+                            <path stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    stroke-width="2"
+                                    d="M19 9l-7 7-7-7"/>
+                        </svg>
+            
+                    </button>
+            
+                    <div
+                        x-show="active === 2"
+                        x-collapse
+                        class="pt-3 text-gray-600 leading-7">
+            
+                        Join Wedding India Expo 2027 by submitting your exhibitor application and become part of a premium wedding business platform.
+            
+                    </div>
+            
+                </div>
+            
+                <!-- Item 3 -->
+                <div class="py-3">
+            
+                    <button
+                        @click="active = active === 3 ? 0 : 3"
+                        class="w-full flex justify-between items-center text-left">
+            
+                        <span class="text-lg font-semibold text-gray-800">
+                            Individual Exhibitor Application
+                        </span>
+            
+                        <svg
+                            class="w-5 h-5 transition-transform duration-300"
+                            :class="{ 'rotate-180': active === 3 }"
+                            fill="none"
+                            stroke="currentColor"
+                            viewBox="0 0 24 24">
+            
+                            <path stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    stroke-width="2"
+                                    d="M19 9l-7 7-7-7"/>
+                        </svg>
+            
+                    </button>
+            
+                    <div
+                        x-show="active === 3"
+                        x-collapse
+                        class="pt-3 text-gray-600 leading-7">
+            
+                        Apply as an individual exhibitor and showcase your products and services to thousands of potential customers.
+            
+                    </div>
+            
+                </div>
+            
+                <!-- Item 4 -->
+                <div class="py-3">
+            
+                    <button
+                        @click="active = active === 4 ? 0 : 4"
+                        class="w-full flex justify-between items-center text-left">
+            
+                        <span class="text-lg font-semibold text-gray-800">
+                            Request Free Stand
+                        </span>
+            
+                        <svg
+                            class="w-5 h-5 transition-transform duration-300"
+                            :class="{ 'rotate-180': active === 4 }"
+                            fill="none"
+                            stroke="currentColor"
+                            viewBox="0 0 24 24">
+            
+                            <path stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    stroke-width="2"
+                                    d="M19 9l-7 7-7-7"/>
+                        </svg>
+            
+                    </button>
+            
+                    <div
+                        x-show="active === 4"
+                        x-collapse
+                        class="pt-3 text-gray-600 leading-7">
+            
+                        Submit your request for promotional exhibition space. Our team will review your application.
+            
+                    </div>
+            
+                </div>
+            
+                <!-- Item 5 -->
+                <div class="py-3">
+            
+                    <button
+                        @click="active = active === 5 ? 0 : 5"
+                        class="w-full flex justify-between items-center text-left">
+            
+                        <span class="text-lg font-semibold text-gray-800">
+                            New Product Showcase
+                        </span>
+            
+                        <svg
+                            class="w-5 h-5 transition-transform duration-300"
+                            :class="{ 'rotate-180': active === 5 }"
+                            fill="none"
+                            stroke="currentColor"
+                            viewBox="0 0 24 24">
+            
+                            <path stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    stroke-width="2"
+                                    d="M19 9l-7 7-7-7"/>
+                        </svg>
+            
+                    </button>
+            
+                    <div
+                        x-show="active === 5"
+                        x-collapse
+                        class="pt-3 text-gray-600 leading-7">
+            
+                        Launch your latest products and innovations before a highly targeted wedding industry audience.
+            
+                    </div>
+            
+                </div>
+            
+                <!-- Item 6 -->
+                <div class="py-3">
+            
+                    <button
+                        @click="active = active === 6 ? 0 : 6"
+                        class="w-full flex justify-between items-center text-left">
+            
+                        <span class="text-lg font-semibold text-gray-800">
+                            Sponsorship Plan
+                        </span>
+            
+                        <svg
+                            class="w-5 h-5 transition-transform duration-300"
+                            :class="{ 'rotate-180': active === 6 }"
+                            fill="none"
+                            stroke="currentColor"
+                            viewBox="0 0 24 24">
+            
+                            <path stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    stroke-width="2"
+                                    d="M19 9l-7 7-7-7"/>
+                        </svg>
+            
+                    </button>
+            
+                    <div
+                        x-show="active === 6"
+                        x-collapse
+                        class="pt-3 text-gray-600 leading-7">
+            
+                        Become a sponsor and receive premium branding, digital promotion, and direct access to exhibitors and visitors.
+            
+                    </div>
+            
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Right Side -->
+
+        <div>
+            <div class="max-w-xl">
+                @if(session()->has('success'))
+
+                        <div class="mt-6 rounded-lg bg-green-100 border border-green-300 text-green-700 p-4">
+                            {{ session('success') }}
+                        </div>
+
+                    @else
+                        <h2 class="text-3xl font-bold text-gray-900">Express your interest</h2>
+                        <p class="mt-2 text-gray-500">Fill in the details requested in the form below.</p>
+
+                        <form wire:submit.prevent="submit" class="mt-8 space-y-5">
+
+                            <div>
+        
+                                <!--<label class="block text-sm font-medium text-gray-700 mb-2" style="margin:0 0 0 0;">-->
+                                <!--    Phone-->
+                                <!--</label>-->
+        
+                                <input
+                                    type="text"
+                                    wire:model.lazy="phone"
+                                    placeholder="Enter your phone"
+                                    class="w-full rounded-xl border border-gray-300 px-4 py-3 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+        
+                                @error('phone')
+                                    <p class="text-red-500 text-sm mt-1">{{ $message }}</p>
+                                @enderror
+        
+                            </div>
+        
+                            <div>
+        
+                                <!--<label class="block text-sm font-medium text-gray-700 mb-2" style="margin:0 0 0 0;">-->
+                                <!--    Email-->
+                                <!--</label>-->
+        
+                                <input
+                                    type="email"
+                                    wire:model.lazy="email"
+                                    placeholder="name@example.com"
+                                    class="w-full rounded-xl border border-gray-300 px-4 py-3 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+        
+                                @error('email')
+                                    <p class="text-red-500 text-sm mt-1">{{ $message }}</p>
+                                @enderror
+        
+                            </div>
+        
+                            <div>
+        
+                                <!--<label class="block text-sm font-medium text-gray-700 mb-2" style="margin:0 0 0 0;">-->
+                                <!--    Name-->
+                                <!--</label>-->
+        
+                                <input
+                                    type="text"
+                                    wire:model.lazy="name"
+                                    placeholder="Enter your name"
+                                    class="w-full rounded-xl border border-gray-300 px-4 py-3 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+        
+                                @error('name')
+                                    <p class="text-red-500 text-sm mt-1">{{ $message }}</p>
+                                @enderror
+        
+                            </div>
+        
+                            <button
+                                type="submit"
+                                class="w-full rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white py-3 font-semibold transition">
+        
+                                Submit Request
+        
+                            </button>
+        
+                        </form>
+                @endif
+            </div>
+        </div>
+
+    </div>
+</div>
+

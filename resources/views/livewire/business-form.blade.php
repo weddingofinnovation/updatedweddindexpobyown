@@ -1,326 +1,120 @@
 <main>
-    <div class="max-w-7xl mx-auto px-6 py-10">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
-    
-            <!-- Left Side -->
-            <div class="pr-8">
-                <div x-data="{ active: 1 }" class="divide-y divide-gray-200">
+   
+    <!-- new-from -->
+      <div id="connect-brand-desk" class="p-8 sm:p-12 lg:p-16">
+            <div class="grid grid-cols-1 lg:grid-cols-12 bg-white text-[#0A0A0A] border-t-4 border-[#FF5500]">
+                
+                <!-- Left 5 Columns: Warm Invitation & Direct Helpline -->
+                <div class="lg:col-span-5 p-8 sm:p-12 bg-neutral-100 border-b lg:border-b-0 lg:border-r border-black/10 flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block bg-[#FF5500] text-white text-[10px] font-bold uppercase tracking-widest px-3.5 py-1 rounded-full">
+                            NO-OBLIGATION CONSULTATION
+                        </span>
+                        <h3 class="text-2xl sm:text-4xl font-bold tracking-tight mt-4 leading-tight">
+                            Thinking About Promoting Your Business? Let’s Talk.
+                        </h3>
+                        <p class="text-sm text-neutral-700 mt-4 leading-relaxed">
+                            Not sure which booth size, tasting pod, roadshow, or membership fits your budget? Share a few details—our exhibition advisors will send customized options and ROI ideas for your category.
+                        </p>
+                    </div>
 
-                    <!-- Item 1 -->
-                    <div class="py-3">
-                
-                        <button
-                            @click="active = active === 1 ? 0 : 1"
-                            class="w-full flex justify-between items-center text-left">
-                
-                            <span class="text-lg font-semibold text-gray-800">
-                                Benefits As an Exhibitor
-                            </span>
-                
-                            <svg
-                                class="w-5 h-5 transition-transform duration-300"
-                                :class="{ 'rotate-180': active === 1 }"
-                                fill="none"
-                                stroke="currentColor"
-                                viewBox="0 0 24 24">
-                
-                                <path stroke-linecap="round"
-                                      stroke-linejoin="round"
-                                      stroke-width="2"
-                                      d="M19 9l-7 7-7-7"/>
-                            </svg>
-                
-                        </button>
-                
-                        <div
-                            x-show="active === 1"
-                            x-collapse
-                            class="pt-3 text-gray-600 leading-7">
-                
-                            Showcase your brand at <strong>Wedding India Expo 2027</strong> and connect directly with serious buyers, wedding planners, and high-value customers.
-                
-                            Gain strong brand visibility, generate quality leads, and build valuable business connections.
-                
-                            This is your opportunity to <strong>increase sales, expand your reach, and grow your business faster.</strong>
-                
+                    <div class="mt-8 pt-6 border-t border-black/10 space-y-3">
+                        <div>
+                            <span class="block text-[10px] font-bold uppercase tracking-widest text-neutral-500">Exhibition Help Center</span>
+                            <p class="text-xl font-bold text-[#0A0A0A]">999-185-6776</p>
                         </div>
-                
-                    </div>
-                
-                    <!-- Item 2 -->
-                    <div class="py-3">
-                
-                        <button
-                            @click="active = active === 2 ? 0 : 2"
-                            class="w-full flex justify-between items-center text-left">
-                
-                            <span class="text-lg font-semibold text-gray-800">
-                                Exhibitor Application
-                            </span>
-                
-                            <svg
-                                class="w-5 h-5 transition-transform duration-300"
-                                :class="{ 'rotate-180': active === 2 }"
-                                fill="none"
-                                stroke="currentColor"
-                                viewBox="0 0 24 24">
-                
-                                <path stroke-linecap="round"
-                                      stroke-linejoin="round"
-                                      stroke-width="2"
-                                      d="M19 9l-7 7-7-7"/>
-                            </svg>
-                
-                        </button>
-                
-                        <div
-                            x-show="active === 2"
-                            x-collapse
-                            class="pt-3 text-gray-600 leading-7">
-                
-                            Join Wedding India Expo 2027 by submitting your exhibitor application and become part of a premium wedding business platform.
-                
+                        <div>
+                            <span class="block text-[10px] font-bold uppercase tracking-widest text-neutral-500">Official Desk</span>
+                            <p class="text-sm font-semibold text-neutral-800">team@weddingindiaexpo.com</p>
                         </div>
-                
                     </div>
-                
-                    <!-- Item 3 -->
-                    <div class="py-3">
-                
-                        <button
-                            @click="active = active === 3 ? 0 : 3"
-                            class="w-full flex justify-between items-center text-left">
-                
-                            <span class="text-lg font-semibold text-gray-800">
-                                Individual Exhibitor Application
-                            </span>
-                
-                            <svg
-                                class="w-5 h-5 transition-transform duration-300"
-                                :class="{ 'rotate-180': active === 3 }"
-                                fill="none"
-                                stroke="currentColor"
-                                viewBox="0 0 24 24">
-                
-                                <path stroke-linecap="round"
-                                      stroke-linejoin="round"
-                                      stroke-width="2"
-                                      d="M19 9l-7 7-7-7"/>
-                            </svg>
-                
-                        </button>
-                
-                        <div
-                            x-show="active === 3"
-                            x-collapse
-                            class="pt-3 text-gray-600 leading-7">
-                
-                            Apply as an individual exhibitor and showcase your products and services to thousands of potential customers.
-                
-                        </div>
-                
-                    </div>
-                
-                    <!-- Item 4 -->
-                    <div class="py-3">
-                
-                        <button
-                            @click="active = active === 4 ? 0 : 4"
-                            class="w-full flex justify-between items-center text-left">
-                
-                            <span class="text-lg font-semibold text-gray-800">
-                                Request Free Stand
-                            </span>
-                
-                            <svg
-                                class="w-5 h-5 transition-transform duration-300"
-                                :class="{ 'rotate-180': active === 4 }"
-                                fill="none"
-                                stroke="currentColor"
-                                viewBox="0 0 24 24">
-                
-                                <path stroke-linecap="round"
-                                      stroke-linejoin="round"
-                                      stroke-width="2"
-                                      d="M19 9l-7 7-7-7"/>
-                            </svg>
-                
-                        </button>
-                
-                        <div
-                            x-show="active === 4"
-                            x-collapse
-                            class="pt-3 text-gray-600 leading-7">
-                
-                            Submit your request for promotional exhibition space. Our team will review your application.
-                
-                        </div>
-                
-                    </div>
-                
-                    <!-- Item 5 -->
-                    <div class="py-3">
-                
-                        <button
-                            @click="active = active === 5 ? 0 : 5"
-                            class="w-full flex justify-between items-center text-left">
-                
-                            <span class="text-lg font-semibold text-gray-800">
-                                New Product Showcase
-                            </span>
-                
-                            <svg
-                                class="w-5 h-5 transition-transform duration-300"
-                                :class="{ 'rotate-180': active === 5 }"
-                                fill="none"
-                                stroke="currentColor"
-                                viewBox="0 0 24 24">
-                
-                                <path stroke-linecap="round"
-                                      stroke-linejoin="round"
-                                      stroke-width="2"
-                                      d="M19 9l-7 7-7-7"/>
-                            </svg>
-                
-                        </button>
-                
-                        <div
-                            x-show="active === 5"
-                            x-collapse
-                            class="pt-3 text-gray-600 leading-7">
-                
-                            Launch your latest products and innovations before a highly targeted wedding industry audience.
-                
-                        </div>
-                
-                    </div>
-                
-                    <!-- Item 6 -->
-                    <div class="py-3">
-                
-                        <button
-                            @click="active = active === 6 ? 0 : 6"
-                            class="w-full flex justify-between items-center text-left">
-                
-                            <span class="text-lg font-semibold text-gray-800">
-                                Sponsorship Plan
-                            </span>
-                
-                            <svg
-                                class="w-5 h-5 transition-transform duration-300"
-                                :class="{ 'rotate-180': active === 6 }"
-                                fill="none"
-                                stroke="currentColor"
-                                viewBox="0 0 24 24">
-                
-                                <path stroke-linecap="round"
-                                      stroke-linejoin="round"
-                                      stroke-width="2"
-                                      d="M19 9l-7 7-7-7"/>
-                            </svg>
-                
-                        </button>
-                
-                        <div
-                            x-show="active === 6"
-                            x-collapse
-                            class="pt-3 text-gray-600 leading-7">
-                
-                            Become a sponsor and receive premium branding, digital promotion, and direct access to exhibitors and visitors.
-                
-                        </div>
-                
-                    </div>
- 
                 </div>
-            </div>
-    
-            <!-- Right Side -->
-    
-            <div>
-                <div class="max-w-xl">
-                    @if(session()->has('success'))
-    
-                            <div class="mt-6 rounded-lg bg-green-100 border border-green-300 text-green-700 p-4">
-                                {{ session('success') }}
+
+                <!-- Right 7 Columns: Quick Connect Form -->
+                <div class="lg:col-span-7 p-8 sm:p-12">
+                    @if ($submitted)
+                            <div class="mt-8 border-t-4 border-[#FF5500] bg-neutral-100 p-6 sm:p-8">
+                                <span class="text-xs font-bold uppercase tracking-widest text-[#FF5500]">
+                                    Inquiry Confirmed • Wedding India Expo 2027
+                                </span>
+                                <h3 class="text-xl sm:text-2xl font-bold text-[#0A0A0A] mt-2">
+                                    Thank You — Your Stall & Floorplan Request Is In
+                                </h3>
+                                <p class="text-sm text-neutral-700 mt-2">
+                                    Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>05 – 07 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
+                                </p>
+                                <p class="text-xs text-neutral-600 mt-3">
+                                    Need immediate assistance? Call or WhatsApp <strong>999-185-6776</strong> or email <strong>team@weddingindiaexpo.com</strong>.
+                                </p>
+                                <button
+                                    type="button"
+                                    wire:click="$set('submitted', false)"
+                                    class="mt-6 inline-flex items-center justify-center bg-[#111111] hover:bg-[#FF5500] text-white px-6 py-3 text-xs font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer"
+                                >
+                                    Submit Another Inquiry
+                                </button>
                             </div>
-    
                         @else
-                            <h2 class="text-3xl font-bold text-gray-900">Express your interest</h2>
-                            <p class="mt-2 text-gray-500">Fill in the details requested in the form below.</p>
-    
-                            <form wire:submit.prevent="submit" class="mt-8 space-y-5">
-    
-                        <div>
-    
-                            <!--<label class="block text-sm font-medium text-gray-700 mb-2" style="margin:0 0 0 0;">-->
-                            <!--    Phone-->
-                            <!--</label>-->
-    
-                            <input
-                                type="text"
-                                wire:model.lazy="phone"
-                                placeholder="Enter your phone"
-                                class="w-full rounded-xl border border-gray-300 px-4 py-3 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
-    
-                            @error('phone')
-                                <p class="text-red-500 text-sm mt-1">{{ $message }}</p>
-                            @enderror
-    
-                        </div>
-    
-                        <div>
-    
-                            <!--<label class="block text-sm font-medium text-gray-700 mb-2" style="margin:0 0 0 0;">-->
-                            <!--    Email-->
-                            <!--</label>-->
-    
-                            <input
-                                type="email"
-                                wire:model.lazy="email"
-                                placeholder="name@example.com"
-                                class="w-full rounded-xl border border-gray-300 px-4 py-3 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
-    
-                            @error('email')
-                                <p class="text-red-500 text-sm mt-1">{{ $message }}</p>
-                            @enderror
-    
-                        </div>
-    
-                        <div>
-    
-                            <!--<label class="block text-sm font-medium text-gray-700 mb-2" style="margin:0 0 0 0;">-->
-                            <!--    Name-->
-                            <!--</label>-->
-    
-                            <input
-                                type="text"
-                                wire:model.lazy="name"
-                                placeholder="Enter your name"
-                                class="w-full rounded-xl border border-gray-300 px-4 py-3 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
-    
-                            @error('name')
-                                <p class="text-red-500 text-sm mt-1">{{ $message }}</p>
-                            @enderror
-    
-                        </div>
-    
-                        <button
-                            type="submit"
-                            class="w-full rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white py-3 font-semibold transition">
-    
-                            Submit Request
-    
-                        </button>
-    
-                    </form>
+                            <form wire:submit.prevent="subBmitweddinggiftexpo('advertising-sponsorship')" class="space-y-5">
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Your Name *</label>
+                                        <input type="text" wire:model.lazy="name" placeholder="Enter your full name" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                    @error('name') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Brand / Company Name *</label>
+                                        <input type="text" wire:model.lazy="company" placeholder="Your business name" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                    @error('company') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">WhatsApp / Phone *</label>
+                                        <input type="tel" wire:model.lazy="phone" placeholder="+91 123-000-0776" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                    @error('phone') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">email *</label>
+                                        <input type="text" wire:model.lazy="email" placeholder="share your email" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                    @error('email') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">What Would You Like To Promote? *</label>
+                                    <select wire:model.lazy="category" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm font-medium focus:outline-none focus:border-[#FF5500]">
+                                        <option value="stall">Book An Exhibition Stall (Products / Couture / Venues — From ₹65,000)</option>
+                                        <option value="catering-bar">Culinary Tasting Pod / Catering & Bar Showcase</option>
+                                        <option value="founding-member">Founding Member Network & Roadshows (₹3,500/Year)</option>
+                                        <option value="brand-sponsorship">Brand Sponsorship / Wedding India TV Feature</option>
+                                        <option value="explore">Just Exploring — Send Me Brochure & Tariff</option>
+                                    </select>
+                                    @error('category') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
+                                </div>
+
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Tell Us Briefly About Your Products Or Services</label>
+                                    <textarea wire:model.lazy="notes" rows="3" placeholder="Share your category, target buyers, or any questions you have..." class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]"></textarea>
+                                    @error('notes') <span class="text-red-500 text-xs">{{ $message }}</span> @enderror
+                                </div>
+
+                                <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                                    <span class="text-xs text-neutral-500">
+                                        March 5–7, 2027 • Yashobhoomi (IICC), Dwarka, New Delhi
+                                    </span>
+                                    <button type="submit" class="inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer">
+                                        <span>Request Brochure & Call Back</span>
+                                        <svg class="w-4 h-4 text-[#FF5500]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M17 7L7 17M17 17H7V7"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </form>
                     @endif
                 </div>
+
             </div>
-    
         </div>
-    </div>
-    
-    
-    
 </main>

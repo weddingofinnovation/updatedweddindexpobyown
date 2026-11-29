@@ -1,90 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
 
+
 <head>
-    
-    <!--<meta name="viewport" content="width=device-width, initial-scale=1">-->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     @stack('schema')
-   
-    <title>Wedding India Expo 2027 | India's International Destination Wedding Exhibition | 5–7 March 2027 | Yashobhoomi Delhi, India</title>
-   
-    <meta name="description" content="Wedding India Expo 2027 is India's leading international destination wedding exhibition held from 5–7 March 2027 at Yashobhoomi (IICC), New Delhi, India. Meet 500+ wedding brands, planners, luxury venues, bridal designers, decorators, caterers, photographers, and wedding technology providers.">
 
+    @php
+        $metaTitle = $meta['title'] ?? "Wedding India Expo 2027 | India's International Destination Wedding Exhibition | 5–7 March 2027 | Yashobhoomi Delhi, India";
+        $metaDescription = $meta['description'] ?? "Wedding India Expo 2027 is India's leading international destination wedding exhibition held from 5–7 March 2027 at Yashobhoomi (IICC), New Delhi, India. Meet 500+ wedding brands, planners, luxury venues, bridal designers, decorators, caterers, photographers, and wedding technology providers.";
+        $metaImage = $meta['image'] ?? asset('images/wedding-india-expo-2027.jpg');
+        $metaUrl = $meta['url'] ?? url()->current();
+    @endphp
+
+    <title>@yield('meta_title', $metaTitle)</title>
+
+    <meta name="description" content="@yield('meta_description', $metaDescription)">
     <meta name="keywords"
         content="Wedding India Expo 2027, Wedding Expo Delhi, Wedding Exhibition India, Bridal Expo Delhi, Wedding Planner Expo, Wedding Decor Exhibition, Wedding Vendors India, Wedding Trade Show, Wedding Industry Expo, Yashobhoomi Expo, Wedding Event Delhi, Bridal Fashion Expo, Upcoming Wedding India Expo 2027, luxury wedding India Expo, wedding ethnic expo, Upcoming Wedding Expo">
-
     <meta name="author" content="The Exhibition Network">
     <meta name="robots" content="index,follow,max-image-preview:large,max-video-preview:-1,max-snippet:-1">
-    <link rel="canonical" href="{{ url()->current() }}">
-    <link rel="alternate" hreflang="en-IN" href="{{ url()->current() }}">
-    
-   
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-        
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Wedding India Expo">
-    <meta property="og:locale" content="en_IN">
-    
-    <meta property="og:title"
-          content="Wedding India Expo 2027 | India's First International Destination Wedding Exhibition">
-    
-    <meta property="og:description"
-          content="Join Wedding India Expo 2027 from 5–7 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi. Connect with wedding planners, luxury hotels, tourism boards, venues, designers, decorators, caterers and wedding professionals from India and around the world.">
-    
-    <meta property="og:url" content="{{ url()->current() }}">
-    
-    <meta property="og:image"
-          content="{{ asset('images/wedding-india-expo-2027.jpg') }}">
-    
-    <meta property="og:image:secure_url"
-          content="{{ asset('images/wedding-india-expo-2027.jpg') }}">
-    
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Wedding India Expo 2027 at Yashobhoomi, New Delhi">
+    <link rel="canonical" href="{{ $metaUrl }}">
+    <link rel="alternate" hreflang="en-IN" href="{{ $metaUrl }}">
 
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title"
-          content="Wedding India Expo 2027 | India's First International Destination Wedding Exhibition">
-    
-    <meta name="twitter:description"
-          content="5–7 March 2027 | Yashobhoomi (IICC), Dwarka, New Delhi">
-    
-    <meta name="twitter:image"
-          content="{{ asset('images/wedding-india-expo-2027.jpg') }}">      
-          
-      
-    <!-- Open Graph (Facebook, LinkedIn, WhatsApp, Telegram, Instagram) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Open Graph (WhatsApp, Facebook, LinkedIn, Telegram, Instagram) -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Wedding India Expo">
-    <meta property="og:title" content="Wedding India Expo 2027 | 5–7 March 2027">
-    <meta property="og:description"
-        content="Join India's Premier Wedding Industry Exhibition at Yashobhoomi, Dwarka, New Delhi. Meet bridal designers, jewellery brands, wedding planners, decorators, caterers, photographers and luxury wedding suppliers.">
-    <meta property="og:url" content="{{ url()->current() }}">
-    <meta property="og:image" content="{{ asset('images/wedding-india-expo-2027.jpg') }}">
-    <meta property="og:image:secure_url" content="{{ asset('images/wedding-india-expo-2027.jpg') }}">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:url" content="{{ $metaUrl }}">
+    <meta property="og:title" content="@yield('og_title', $metaTitle)">
+    <meta property="og:description" content="@yield('og_description', $metaDescription)">
+    <meta property="og:image" content="@yield('og_image', $metaImage)">
+    <meta property="og:image:secure_url" content="@yield('og_image', $metaImage)">
+    <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:type" content="image/jpeg">
-    <meta property="og:locale" content="en_IN">
-    
-    <!-- Facebook -->
+    <meta property="og:image:alt" content="@yield('og_title', $metaTitle)">
+
+    <!-- Facebook & Twitter / X -->
     <meta property="fb:app_id" content="YOUR_FACEBOOK_APP_ID">
-    
-    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@WeddingIndiaExpo">
     <meta name="twitter:creator" content="@WeddingIndiaExpo">
-    <meta name="twitter:title" content="Wedding India Expo 2027 | 5–7 March 2027">
-    <meta name="twitter:description"
-        content="Join India's Premier Wedding Industry Exhibition at Yashobhoomi, Dwarka, New Delhi.">
-    <meta name="twitter:image" content="{{ asset('images/wedding-india-expo-2027.jpg') }}">
-    
-    <!-- Theme -->
+    <meta name="twitter:title" content="@yield('og_title', $metaTitle)">
+    <meta name="twitter:description" content="@yield('og_description', $metaDescription)">
+    <meta name="twitter:image" content="@yield('og_image', $metaImage)">
+
+    @stack('meta')
+
     <meta name="theme-color" content="#d4af37">
 
     <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
@@ -95,7 +63,6 @@
     <script type="text/javascript">(function(w,s){var e=document.createElement("script");e.type="text/javascript";e.async=true;e.src="https://cdn-in.pagesense.io/js/60091216624/040a85876e2f40e5b35e6c49f2bd1f86.js";var x=document.getElementsByTagName("script")[0];x.parentNode.insertBefore(e,x);})(window,"script");</script>
 
     @livewireStyles
-    
 </head>
     
 <body>
