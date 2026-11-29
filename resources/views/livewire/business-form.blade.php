@@ -47,283 +47,371 @@
                 </div>
             </div>
 
-            <!-- Right 7 Columns: 2-Step Quick Connect Form -->
+            <!-- Right 7 Columns: 2-Step Form + Thank You Social Connect -->
             <div class="lg:col-span-7 p-4 sm:p-8 lg:p-12 flex flex-col justify-center">
                 @if ($submitted)
-    <div class="border-t-4 border-[#FF5500] bg-neutral-100 p-4 sm:p-7 space-y-5">
-        <!-- Confirmation Banner -->
-        <div class="border-b border-black/10 pb-4">
-            <span class="inline-block bg-black text-white text-[10px] font-bold uppercase tracking-widest px-2.5 py-0.5">
-                {{ $intent === 'exhibit' ? 'Exhibitor Desk' : 'Visitor Pass Desk' }} • Confirmed
-            </span>
-            <h3 class="text-lg sm:text-2xl font-bold text-[#0A0A0A] mt-2 leading-snug">
-                Thank You, {{ $name }}! Your Request Is In.
-            </h3>
-            <p class="text-xs sm:text-sm text-neutral-700 mt-1.5 leading-relaxed">
-                Our team will connect with you shortly for <strong>Wedding India Expo 2027 (05–07 March 2027, Yashobhoomi, New Delhi)</strong>.
-            </p>
-        </div>
-
-        @if ($social_saved)
-            <!-- Final Unlocked Confirmation -->
-            <div class="bg-white border-l-4 border-[#9E1B1B] p-4 sm:p-5 space-y-2.5">
-                <span class="text-[10px] font-black uppercase tracking-widest text-[#9E1B1B]">
-                    {{ $razorpay_payment_id ? 'Payment & Founding Membership Confirmed' : 'Complimentary Founding Membership Activated' }}
-                </span>
-                <h4 class="text-base sm:text-lg font-bold text-[#0A0A0A]">
-                    Welcome to Founding Membership (All Benefits Included)!
-                </h4>
-                <p class="text-xs sm:text-sm text-neutral-700 leading-relaxed">
-                    Your <strong>Founding Membership (Next 2 Years)</strong> with <strong>Complimentary Business Listing, B2B Delegate Meetings, Business Coupons &amp; 2-Category Award Nomination</strong> is locked in. Post about <strong>Wedding India Expo 2027</strong> and tag <strong>@weddingindiaexpo</strong> (<code>#WeddingIndiaExpo2027</code>) to complete your social feature.
-                </p>
-                @if ($razorpay_payment_id)
-                    <p class="text-[11px] font-mono text-neutral-600">
-                        Razorpay Ref: {{ $razorpay_payment_id }}
-                    </p>
-                @endif
-                <div class="pt-2 flex flex-wrap gap-2">
-                    <a
-                        href="https://www.linkedin.com/sharing/share-offsite/?url={{ urlencode('https://weddingindiaexpo.com') }}"
-                        target="_blank"
-                        rel="noopener"
-                        class="inline-flex items-center justify-center bg-[#0A66C2] text-white px-4 py-2 text-xs font-bold uppercase tracking-wider"
-                    >
-                        Post on LinkedIn ↗
-                    </a>
-                    <a
-                        href="https://www.instagram.com/"
-                        target="_blank"
-                        rel="noopener"
-                        class="inline-flex items-center justify-center bg-[#9E1B1B] text-white px-4 py-2 text-xs font-bold uppercase tracking-wider"
-                    >
-                        Share on Instagram ↗
-                    </a>
-                </div>
-            </div>
-
-        @else
-            <!-- Founding Membership (First 100 Free / Coupon / Razorpay Ready) + Social & Influencer -->
-            <form wire:submit.prevent="saveSocialReward" class="bg-white border border-black/15 p-4 sm:p-6 space-y-4">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                    <span class="inline-block bg-[#FF5500] text-white text-[9px] font-black uppercase tracking-widest px-2.5 py-0.5">
-                        FOUNDING MEMBERSHIP • ALL BENEFITS ACCESS
-                    </span>
-                    <span class="text-[11px] font-black uppercase tracking-wider text-[#9E1B1B]">
-                        {{ $this->remainingFreeSpots > 0 ? $this->remainingFreeSpots . ' of 100 Free Spots Left' : 'First 100 Free Spots Filled' }}
-                    </span>
-                </div>
-
-                <div>
-                    <h4 class="text-base sm:text-lg font-bold text-[#0A0A0A] leading-snug">
-                        Get Founding Membership (Next 2 Years) — Access All Benefits
-                    </h4>
-                    <p class="text-xs text-neutral-600 mt-1 leading-relaxed">
-                        Includes <strong>Complimentary Business Listing, 1-on-1 B2B Delegate Meetings, Business Coupons, Regional Roadshow Access &amp; Award Nomination (2 Categories)</strong>. Share your LinkedIn/Instagram &amp; post about <strong>#WeddingIndiaExpo2027</strong>.
-                    </p>
-                </div>
-
-                <!-- Membership Option Selector: First 100 Free vs Paid / Coupon -->
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                    @if ($this->remainingFreeSpots > 0)
-                        <button
-                            type="button"
-                            wire:click="selectMembershipTier('free_first_100')"
-                            class="text-left p-3 border-2 transition-all cursor-pointer {{ $membership_tier === 'free_first_100' ? 'border-[#FF5500] bg-[#FF5500]/5' : 'border-black/15 bg-neutral-50' }}"
-                        >
-                            <div class="flex items-center justify-between">
-                                <span class="text-[10px] font-black uppercase tracking-wider text-[#FF5500]">First 100 Offer</span>
-                                <span class="text-xs font-black text-green-700 bg-green-100 px-2 py-0.5">FREE (₹0)</span>
-                            </div>
-                            <p class="text-xs font-bold text-[#0A0A0A] mt-1">Claim Free Founding Pass</p>
-                            <p class="text-[10px] text-neutral-600 mt-0.5">All benefits unlocked on social post</p>
-                        </button>
-                    @endif
-
-                    <button
-                        type="button"
-                        wire:click="selectMembershipTier('paid_founding')"
-                        class="text-left p-3 border-2 transition-all cursor-pointer {{ $membership_tier === 'paid_founding' ? 'border-[#FF5500] bg-[#FF5500]/5' : 'border-black/15 bg-neutral-50' }}"
-                    >
-                        <div class="flex items-center justify-between">
-                            <span class="text-[10px] font-black uppercase tracking-wider text-[#0A0A0A]">Instant Priority Pass</span>
-                            <span class="text-xs font-black text-[#0A0A0A]">₹{{ number_format($base_amount) }}</span>
+                    <div class="border-t-4 border-[#FF5500] bg-neutral-100 p-4 sm:p-7 space-y-5">
+                        <!-- Thank You Header -->
+                        <div class="border-b border-black/10 pb-4">
+                            <span class="inline-block bg-black text-white text-[10px] font-bold uppercase tracking-widest px-2.5 py-0.5">
+                                {{ $intent === 'exhibit' ? 'Exhibitor Desk' : 'Visitor Pass Desk' }} • Confirmed
+                            </span>
+                            <h3 class="text-lg sm:text-2xl font-bold text-[#0A0A0A] mt-2 leading-snug">
+                                Thank You, {{ $name }}! Your Request Is In.
+                            </h3>
+                            <p class="text-xs sm:text-sm text-neutral-700 mt-1.5 leading-relaxed">
+                                @if ($intent === 'exhibit')
+                                    Our exhibitor advisor will share stall layouts, brochure tariffs, and partnership options for <strong>05 – 07 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
+                                @else
+                                    Our visitor desk has logged your registration interest for <strong>05 – 07 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong> and will send pass &amp; meeting details shortly.
+                                @endif
+                            </p>
                         </div>
-                        <p class="text-xs font-bold text-[#0A0A0A] mt-1">Founding Membership + Razorpay</p>
-                        <p class="text-[10px] text-neutral-600 mt-0.5">Apply coupon code below if available</p>
-                    </button>
-                </div>
 
-                <!-- Coupon Code Box -->
-                <div class="bg-neutral-100 border border-black/10 p-3 space-y-2">
-                    <label class="!m-0 block text-[10px] font-bold uppercase tracking-wider text-neutral-700">
-                        Have a Coupon Code?
-                    </label>
-                    <div class="flex gap-2">
-                        <input
-                            type="text"
-                            wire:model.defer="coupon_code"
-                            placeholder="Enter code (e.g. WIE100FREE)"
-                            class="flex-1 bg-white border border-black/15 px-3 py-2 text-base sm:text-xs uppercase font-mono text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]"
-                        />
-                        @if ($applied_coupon)
-                            <button
-                                type="button"
-                                wire:click="removeCoupon"
-                                class="bg-neutral-300 hover:bg-neutral-400 text-black px-4 py-2 text-xs font-bold uppercase tracking-wider cursor-pointer"
-                            >
-                                Remove
-                            </button>
+                        @if ($social_submitted)
+                            <!-- Connected & Unlocked Confirmation -->
+                            <div class="bg-white border-l-4 border-[#9E1B1B] p-4 sm:p-5 space-y-2.5">
+                                <span class="text-[10px] font-black uppercase tracking-widest text-[#9E1B1B]">
+                                    Connected &amp; Unlocked • Wedding India Expo 2027
+                                </span>
+                                <h4 class="text-base sm:text-lg font-bold text-[#0A0A0A]">
+                                    10 B2B Meetings &amp; 2-Year Expertise Listing Registered!
+                                </h4>
+                                <p class="text-xs sm:text-sm text-neutral-700 leading-relaxed">
+                                    We have saved your <strong>{{ ucfirst($social_platform) }}</strong> profile (<strong>{{ $social_link }}</strong>). Share your post about <strong>Wedding India Expo 2027</strong> tagging <strong>@weddingindiaexpo</strong> (<code>#WeddingIndiaExpo2027</code>) to activate your <strong>10 B2B Meetings</strong> and <strong>2-Year Expertise Listing</strong>.
+                                </p>
+                                <div class="pt-2 flex flex-wrap gap-2">
+                                    <a
+                                        href="https://www.instagram.com/"
+                                        target="_blank"
+                                        rel="noopener"
+                                        class="inline-flex items-center justify-center bg-[#9E1B1B] hover:bg-black text-white px-4 py-2 text-xs font-bold uppercase tracking-wider transition-colors"
+                                    >
+                                        Share on Instagram &amp; Connect ↗
+                                    </a>
+                                    <a
+                                        href="https://www.linkedin.com/sharing/share-offsite/?url={{ urlencode('https://weddingindiaexpo.com') }}"
+                                        target="_blank"
+                                        rel="noopener"
+                                        class="inline-flex items-center justify-center bg-[#111111] hover:bg-[#FF5500] text-white px-4 py-2 text-xs font-bold uppercase tracking-wider transition-colors"
+                                    >
+                                        Share on LinkedIn &amp; Connect ↗
+                                    </a>
+                                </div>
+                            </div>
                         @else
+                            <!-- Share Instagram/LinkedIn + Post About WIE 2027 -> 10 B2B Meetings | Expertise Listing Next 2 Years | Connect -->
+                            <form wire:submit.prevent="saveSocialConnect" class="bg-white border border-black/15 p-4 sm:p-6 space-y-4">
+                                <div>
+                                    <span class="inline-block bg-[#FF5500] text-white text-[9px] font-black uppercase tracking-widest px-2.5 py-0.5">
+                                        10 B2B MEETINGS | EXPERTISE LISTING (NEXT 2 YEARS) | CONNECT
+                                    </span>
+                                    <h4 class="text-base sm:text-lg font-bold text-[#0A0A0A] mt-1.5 leading-snug">
+                                        Share Your Instagram or LinkedIn &amp; Post About Wedding India Expo
+                                    </h4>
+                                    <p class="text-xs text-neutral-600 mt-1 leading-relaxed">
+                                        Share your profile link and post about <strong>Wedding India Expo 2027</strong> (<code>#WeddingIndiaExpo2027</code>) to get <strong>10 B2B Meetings</strong> and <strong>list your expertise with us for the next 2 years</strong>.
+                                    </p>
+                                </div>
+
+                                <!-- Platform Toggle: Instagram or LinkedIn -->
+                                <div class="grid grid-cols-2 gap-2.5">
+                                    <button
+                                        type="button"
+                                        wire:click="$set('social_platform', 'instagram')"
+                                        class="py-2.5 px-3 border-2 text-xs font-black uppercase tracking-wider transition-all cursor-pointer {{ $social_platform === 'instagram' ? 'border-[#FF5500] bg-[#FF5500]/5 text-[#0A0A0A]' : 'border-black/15 bg-neutral-50 text-neutral-600' }}"
+                                    >
+                                        Instagram Link
+                                    </button>
+                                    <button
+                                        type="button"
+                                        wire:click="$set('social_platform', 'linkedin')"
+                                        class="py-2.5 px-3 border-2 text-xs font-black uppercase tracking-wider transition-all cursor-pointer {{ $social_platform === 'linkedin' ? 'border-[#FF5500] bg-[#FF5500]/5 text-[#0A0A0A]' : 'border-black/15 bg-neutral-50 text-neutral-600' }}"
+                                    >
+                                        LinkedIn Link
+                                    </button>
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                                    <div>
+                                        <label class="!m-0 !mb-1 block text-[11px] font-bold uppercase tracking-wider text-neutral-700">
+                                            {{ $social_platform === 'instagram' ? 'Instagram Profile / @Handle *' : 'LinkedIn Profile Link *' }}
+                                        </label>
+                                        <input
+                                            type="text"
+                                            wire:model.lazy="social_link"
+                                            placeholder="{{ $social_platform === 'instagram' ? 'instagram.com/yourhandle or @yourhandle' : 'linkedin.com/in/yourprofile' }}"
+                                            class="w-full bg-neutral-100 border border-black/15 px-3 py-2.5 text-base sm:text-sm text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]"
+                                            required
+                                        />
+                                        @error('social_link') <span class="text-red-600 text-xs mt-1 block">{{ $message }}</span> @enderror
+                                    </div>
+
+                                    <div>
+                                        <label class="!m-0 !mb-1 block text-[11px] font-bold uppercase tracking-wider text-neutral-700">
+                                            Your Expertise (Next 2 Years Listing)
+                                        </label>
+                                        <input
+                                            type="text"
+                                            wire:model.lazy="expertise_area"
+                                            placeholder="e.g. Destination Weddings, Bridal Couture, Catering"
+                                            class="w-full bg-neutral-100 border border-black/15 px-3 py-2.5 text-base sm:text-sm text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]"
+                                        />
+                                    </div>
+                                </div>
+
+                                <!-- Benefit Choice -->
+                                <div>
+                                    <label class="!m-0 !mb-1.5 block text-[11px] font-bold uppercase tracking-wider text-neutral-700">
+                                        What Would You Like to Unlock? *
+                                    </label>
+                                    <select wire:model.live="selected_benefit" class="w-full bg-neutral-100 border border-black/15 px-3 py-2.5 text-base sm:text-xs font-semibold text-[#0A0A0A] focus:outline-none focus:border-[#FF5500]">
+                                        <option value="10-b2b-meetings-and-2yr-expertise">10 B2B Meetings + Expertise Listing (Next 2 Years)</option>
+                                        <option value="10-b2b-meetings">10 B2B Meetings</option>
+                                        <option value="2yr-expertise-listing">Listing Your Expertise With Us (Next 2 Years)</option>
+                                    </select>
+                                </div>
+
+                                <!-- Share Post Confirmation Checkbox -->
+                                <div class="bg-neutral-100 border border-black/10 p-3">
+                                    <label class="!m-0 flex items-start gap-2.5 cursor-pointer">
+                                        <input
+                                            type="checkbox"
+                                            wire:model.live="shared_post_confirmed"
+                                            class="mt-0.5 shrink-0"
+                                            required
+                                        />
+                                        <span class="text-xs font-semibold text-[#0A0A0A] leading-snug">
+                                            I will share a post about <strong>Wedding India Expo 2027</strong> on {{ ucfirst($social_platform) }} tagging <strong>@weddingindiaexpo</strong> and connect with the team.
+                                        </span>
+                                    </label>
+                                    @error('shared_post_confirmed') <span class="text-red-600 text-xs mt-1 block">{{ $message }}</span> @enderror
+                                </div>
+
+                                <!-- Submit & Direct Connect -->
+                                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1">
+                                    <div class="flex items-center gap-3 text-xs font-bold">
+                                        <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="text-[#9E1B1B] hover:underline">
+                                            Instagram ↗
+                                        </a>
+                                        <span class="text-neutral-300">|</span>
+                                        <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ urlencode('https://weddingindiaexpo.com') }}" target="_blank" rel="noopener" class="text-[#0A0A0A] hover:underline">
+                                            LinkedIn ↗
+                                        </a>
+                                    </div>
+
+                                    <button
+                                        type="submit"
+                                        wire:loading.attr="disabled"
+                                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#111111] hover:bg-[#FF5500] text-white px-6 py-3.5 text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+                                    >
+                                        <span wire:loading.remove wire:target="saveSocialConnect">Connect &amp; Claim Benefits</span>
+                                        <span wire:loading wire:target="saveSocialConnect">Saving...</span>
+                                    </button>
+                                </div>
+                            </form>
+                        @endif
+
+                        <!-- Bottom Helpline & Reset -->
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2 border-t border-black/10 text-xs text-neutral-600">
+                            <span>
+                                Urgent query? Call/WhatsApp <a href="tel:+919991856776" class="font-bold text-black underline">999-185-6776</a>
+                            </span>
                             <button
                                 type="button"
-                                wire:click="applyCoupon"
-                                class="bg-black hover:bg-[#FF5500] text-white px-4 py-2 text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+                                wire:click="resetForm"
+                                class="text-left sm:text-right font-bold uppercase tracking-wider text-neutral-700 hover:text-[#FF5500] underline cursor-pointer"
                             >
-                                Apply
+                                Submit Another Inquiry
                             </button>
-                        @endif
+                        </div>
                     </div>
 
-                    @if ($coupon_message)
-                        <p class="text-[11px] font-semibold {{ $coupon_valid ? 'text-green-700' : 'text-red-600' }}">
-                            {{ $coupon_message }}
-                        </p>
-                    @endif
-
-                    <!-- Payable Summary Strip -->
-                    <div class="flex items-center justify-between pt-2 border-t border-black/10 text-xs">
-                        <span class="font-semibold text-neutral-700">Total Payable Today:</span>
-                        <span class="font-black text-sm text-[#0A0A0A]">
-                            @if ($payable_amount === 0)
-                                <span class="text-green-700">₹0 (FREE)</span>
-                            @else
-                                ₹{{ number_format($payable_amount) }} <span class="text-[10px] font-normal text-neutral-500">(via Razorpay)</span>
-                            @endif
+                @elseif ($step === 1)
+                    <!-- STEP 1: Name, Phone, Email -->
+                    <div class="mb-4 sm:mb-6 flex items-center justify-between border-b border-black/10 pb-3">
+                        <span class="text-xs font-bold uppercase tracking-widest text-[#0A0A0A]">
+                            Step 1 of 2 • Your Contact Details
                         </span>
-                    </div>
-                </div>
-
-                <!-- LinkedIn & Instagram Inputs -->
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                    <div>
-                        <label class="!m-0 !mb-1 block text-[11px] font-bold uppercase tracking-wider text-neutral-700">
-                            LinkedIn Profile Link *
-                        </label>
-                        <input
-                            type="text"
-                            wire:model.lazy="linkedin_url"
-                            placeholder="linkedin.com/in/yourprofile"
-                            class="w-full bg-neutral-100 border border-black/15 px-3 py-2.5 text-base sm:text-sm text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]"
-                        />
-                        @error('linkedin_url') <span class="text-red-600 text-xs mt-1 block">{{ $message }}</span> @enderror
+                        <span class="text-[11px] font-semibold text-neutral-500">Takes 15 seconds</span>
                     </div>
 
-                    <div>
-                        <label class="!m-0 !mb-1 block text-[11px] font-bold uppercase tracking-wider text-neutral-700">
-                            Instagram Profile / @Handle *
-                        </label>
-                        <input
-                            type="text"
-                            wire:model.lazy="instagram_url"
-                            placeholder="@yourbrand or instagram.com/..."
-                            class="w-full bg-neutral-100 border border-black/15 px-3 py-2.5 text-base sm:text-sm text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]"
-                        />
-                        @error('instagram_url') <span class="text-red-600 text-xs mt-1 block">{{ $message }}</span> @enderror
-                    </div>
-                </div>
-
-                <!-- Primary Benefit Focus -->
-                <div>
-                    <label class="!m-0 !mb-1.5 block text-[11px] font-bold uppercase tracking-wider text-[#0A0A0A]">
-                        Select Primary Benefit to Activate First *
-                    </label>
-                    <select wire:model.live="selected_perk" class="w-full bg-neutral-100 border border-black/15 px-3 py-2.5 text-base sm:text-xs font-semibold text-[#0A0A0A] focus:outline-none focus:border-[#FF5500]">
-                        <option value="founding-membership-all">Founding Membership (Next 2 Years — Access All Benefits)</option>
-                        <option value="business-listing">Complimentary Business Listing (Official Directory)</option>
-                        <option value="b2b-delegate-meeting">1-on-1 B2B Delegate Meeting Access</option>
-                        <option value="business-coupons">Business Coupons &amp; Partner Vouchers</option>
-                        <option value="award-nomination-2cat">Award Nomination (2 Categories)</option>
-                    </select>
-                </div>
-
-                <!-- Associated Influencer Opt-In -->
-                <div class="bg-neutral-100 border border-black/10 p-3 space-y-2.5">
-                    <label class="!m-0 flex items-center gap-2.5 cursor-pointer">
-                        <input
-                            type="checkbox"
-                            wire:model.live="is_influencer"
-                            class="shrink-0"
-                        />
-                        <span class="text-xs font-bold text-[#0A0A0A]">
-                            I am an Influencer — Share Profile to Become an Associated Influencer
-                        </span>
-                    </label>
-
-                    @if ($is_influencer)
+                    <form wire:submit.prevent="saveStepOne('first-step-inquiry')" class="space-y-4 sm:space-y-5">
                         <div>
+                            <label class="!m-0 !mb-1.5 block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-neutral-700">Your Name *</label>
                             <input
                                 type="text"
-                                wire:model.lazy="influencer_niche"
-                                placeholder="Your niche & follower reach (e.g. Bridal Couture, 85K Instagram)"
-                                class="w-full bg-white border border-black/15 px-3 py-2 text-base sm:text-xs text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]"
+                                wire:model.lazy="name"
+                                autocomplete="name"
+                                placeholder="Enter your full name"
+                                class="w-full bg-neutral-100 border border-black/15 px-3.5 py-3 text-base sm:text-sm text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]"
+                                required
                             />
+                            @error('name') <span class="text-red-600 text-xs mt-1 block">{{ $message }}</span> @enderror
                         </div>
-                    @endif
-                </div>
 
-                <!-- Action CTA: Free Claim vs Proceed to Razorpay -->
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1">
-                    <span class="text-[11px] text-neutral-500">
-                        Tag <strong>@weddingindiaexpo</strong> when posting
-                    </span>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+                            <div>
+                                <label class="!m-0 !mb-1.5 block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-neutral-700">WhatsApp / Phone *</label>
+                                <input
+                                    type="tel"
+                                    inputmode="tel"
+                                    wire:model.lazy="phone"
+                                    autocomplete="tel"
+                                    placeholder="+91 99918 56776"
+                                    class="w-full bg-neutral-100 border border-black/15 px-3.5 py-3 text-base sm:text-sm text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]"
+                                    required
+                                />
+                                @error('phone') <span class="text-red-600 text-xs mt-1 block">{{ $message }}</span> @enderror
+                            </div>
 
-                    @if ($payable_amount === 0)
-                        <button
-                            type="submit"
-                            wire:loading.attr="disabled"
-                            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#111111] hover:bg-[#FF5500] text-white px-6 py-3.5 text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
-                        >
-                            <span wire:loading.remove wire:target="saveSocialReward">Claim Free Founding Membership</span>
-                            <span wire:loading wire:target="saveSocialReward">Activating...</span>
-                        </button>
-                    @else
-                        <button
-                            type="submit"
-                            wire:loading.attr="disabled"
-                            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#072654] hover:bg-[#FF5500] text-white px-6 py-3.5 text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
-                        >
-                            <span wire:loading.remove wire:target="saveSocialReward">Pay ₹{{ number_format($payable_amount) }} via Razorpay</span>
-                            <span wire:loading wire:target="saveSocialReward">Preparing Razorpay...</span>
-                        </button>
-                    @endif
-                </div>
+                            <div>
+                                <label class="!m-0 !mb-1.5 block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-neutral-700">Email *</label>
+                                <input
+                                    type="email"
+                                    inputmode="email"
+                                    wire:model.lazy="email"
+                                    autocomplete="email"
+                                    placeholder="you@company.com"
+                                    class="w-full bg-neutral-100 border border-black/15 px-3.5 py-3 text-base sm:text-sm text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]"
+                                    required
+                                />
+                                @error('email') <span class="text-red-600 text-xs mt-1 block">{{ $message }}</span> @enderror
+                            </div>
+                        </div>
 
-                @if ($ready_for_razorpay)
-                    <div class="p-3 bg-blue-50 border border-blue-200 text-xs text-blue-950 flex flex-wrap items-center justify-between gap-2">
-                        <span>
-                            Razorpay Checkout ready for <strong>₹{{ number_format($payable_amount) }}</strong> (Lead #{{ $leadId }}).
+                        <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <span class="text-[11px] sm:text-xs text-neutral-500 text-center sm:text-left">
+                                March 5–7, 2027 • Yashobhoomi (IICC), Dwarka, New Delhi
+                            </span>
+                            <button
+                                type="submit"
+                                wire:loading.attr="disabled"
+                                class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] disabled:opacity-60 text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer"
+                            >
+                                <span wire:loading.remove wire:target="saveStepOne">Continue</span>
+                                <span wire:loading wire:target="saveStepOne">Saving...</span>
+                                <svg class="w-4 h-4 text-[#FF5500] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
+
+                @elseif ($step === 2)
+                    <!-- STEP 2: Would You Like To Exhibit or Visit? -->
+                    <div class="mb-4 sm:mb-6 flex items-center justify-between border-b border-black/10 pb-3">
+                        <span class="text-xs font-bold uppercase tracking-widest text-[#FF5500]">
+                            Step 2 of 2 • How Would You Like to Join?
                         </span>
-                        <span class="font-mono text-[10px] text-blue-700">Event: open-razorpay-checkout</span>
+                        <button type="button" wire:click="$set('step', 1)" class="text-xs font-bold text-neutral-600 hover:text-black underline cursor-pointer">
+                            ← Edit Contact
+                        </button>
                     </div>
-                @endif
-            </form>
-        @endif
 
-        <!-- Bottom Helpline & Reset -->
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2 border-t border-black/10 text-xs text-neutral-600">
-            <span>
-                Urgent query? Call/WhatsApp <a href="tel:+919991856776" class="font-bold text-black underline">999-185-6776</a>
-            </span>
-            <button
-                type="button"
-                wire:click="resetForm"
-                class="text-left sm:text-right font-bold uppercase tracking-wider text-neutral-700 hover:text-[#FF5500] underline cursor-pointer"
-            >
-                Submit Another Inquiry
-            </button>
-        </div>
-    </div>
-@endif
+                    <form wire:submit.prevent="saveStepTwo" class="space-y-4 sm:space-y-5">
+                        <div>
+                            <label class="!m-0 !mb-2.5 block text-xs sm:text-sm font-bold uppercase tracking-wider text-[#0A0A0A]">
+                                Hi {{ $name }}, would you like to Exhibit or Visit? *
+                            </label>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                                <!-- Option A: Exhibit -->
+                                <button
+                                    type="button"
+                                    wire:click="selectIntent('exhibit')"
+                                    class="text-left p-4 border-2 transition-all cursor-pointer {{ $intent === 'exhibit' ? 'border-[#FF5500] bg-[#FF5500]/5' : 'border-black/15 bg-neutral-100 hover:border-black' }}"
+                                >
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-xs font-black uppercase tracking-wider text-[#FF5500]">Exhibitor / Sponsor</span>
+                                        <span class="w-4 h-4 border border-black/40 flex items-center justify-center {{ $intent === 'exhibit' ? 'bg-[#FF5500] border-[#FF5500]' : 'bg-white' }}">
+                                            @if($intent === 'exhibit')
+                                                <span class="w-2 h-2 bg-white"></span>
+                                            @endif
+                                        </span>
+                                    </div>
+                                    <p class="text-base font-bold text-[#0A0A0A] mt-1">I Want to Exhibit</p>
+                                    <p class="text-xs text-neutral-600 mt-1">Book a stall, tasting pod, sponsorship, or request rate card.</p>
+                                </button>
+
+                                <!-- Option B: Visit -->
+                                <button
+                                    type="button"
+                                    wire:click="selectIntent('visit')"
+                                    class="text-left p-4 border-2 transition-all cursor-pointer {{ $intent === 'visit' ? 'border-[#FF5500] bg-[#FF5500]/5' : 'border-black/15 bg-neutral-100 hover:border-black' }}"
+                                >
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-xs font-black uppercase tracking-wider text-[#0A0A0A]">Trade Buyer / Planner</span>
+                                        <span class="w-4 h-4 border border-black/40 flex items-center justify-center {{ $intent === 'visit' ? 'bg-[#FF5500] border-[#FF5500]' : 'bg-white' }}">
+                                            @if($intent === 'visit')
+                                                <span class="w-2 h-2 bg-white"></span>
+                                            @endif
+                                        </span>
+                                    </div>
+                                    <p class="text-base font-bold text-[#0A0A0A] mt-1">I Want to Visit</p>
+                                    <p class="text-xs text-neutral-600 mt-1">Attend the expo, source suppliers, or join Hosted Buyer meetings.</p>
+                                </button>
+                            </div>
+                            @error('intent') <span class="text-red-600 text-xs mt-1.5 block">Please select either Exhibit or Visit.</span> @enderror
+                        </div>
+
+                        @if ($intent)
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+                                <div>
+                                    <label class="!m-0 !mb-1.5 block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-neutral-700">
+                                        Brand / Company Name
+                                    </label>
+                                    <input
+                                        type="text"
+                                        wire:model.lazy="company"
+                                        placeholder="Your company or agency name"
+                                        class="w-full bg-neutral-100 border border-black/15 px-3.5 py-2.5 text-base sm:text-sm text-[#0A0A0A] placeholder:!text-neutral-400 focus:outline-none focus:border-[#FF5500]"
+                                    />
+                                </div>
+
+                                <div>
+                                    <label class="!m-0 !mb-1.5 block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-neutral-700">
+                                        {{ $intent === 'exhibit' ? 'Exhibitor Option' : 'Visitor Pass Type' }}
+                                    </label>
+                                    @if ($intent === 'exhibit')
+                                        <select wire:model.lazy="category" class="w-full bg-neutral-100 border border-black/15 px-3.5 py-2.5 text-base sm:text-sm font-medium text-[#0A0A0A] focus:outline-none focus:border-[#FF5500]">
+                                            <option value="stall">Exhibition Stall (From ₹65,000)</option>
+                                            <option value="catering-bar">Culinary Tasting Pod / Catering &amp; Bar</option>
+                                            <option value="founding-member">Founding Partner / Roadshows</option>
+                                            <option value="brand-sponsorship">Brand Sponsorship / Wedding India TV</option>
+                                            <option value="explore">Send Brochure &amp; Floorplan</option>
+                                        </select>
+                                    @else
+                                        <select wire:model.lazy="category" class="w-full bg-neutral-100 border border-black/15 px-3.5 py-2.5 text-base sm:text-sm font-medium text-[#0A0A0A] focus:outline-none focus:border-[#FF5500]">
+                                            <option value="visitor-pass">Trade Visitor Pass (₹1,500)</option>
+                                            <option value="food-zone-pass">Food &amp; Tasting Zone Pass (₹2,500)</option>
+                                            <option value="hosted-buyer">Hosted Buyer / 10 B2B Meetings</option>
+                                            <option value="planner-privilege">Wedding Planner &amp; Designer Privilege</option>
+                                        </select>
+                                    @endif
+                                </div>
+                            </div>
+                        @endif
+
+                        <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <span class="text-[11px] sm:text-xs text-neutral-500">
+                                Saved: {{ $phone }} • {{ $email }}
+                            </span>
+                            <button
+                                type="submit"
+                                wire:loading.attr="disabled"
+                                class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] disabled:opacity-60 text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer"
+                            >
+                                <span wire:loading.remove wire:target="saveStepTwo">Complete Request</span>
+                                <span wire:loading wire:target="saveStepTwo">Completing...</span>
+                                <svg class="w-4 h-4 text-[#FF5500] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 7L7 17M17 17H7V7"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
+                @endif
+
                 <!-- Mobile-Only Direct Helpline Footer Below Form -->
                 <div class="lg:hidden mt-5 pt-4 border-t border-black/10 flex items-center justify-between text-xs text-neutral-600">
                     <a href="tel:+919991856776" class="font-bold text-[#0A0A0A] hover:text-[#FF5500]">

@@ -12,13 +12,13 @@ class BusinessForm extends Component
     public int $step = 1;
     public ?int $leadId = null;
 
-    // Step 1: Contact & Lead Fields
+    // Contact & Lead Fields
     public string $name = '';
     public string $country_code = '+91';
     public string $phone = '';
     public string $email = '';
 
-    // Step 2: Exhibit vs Visit
+    // Step 2 / Exhibition Fields
     public string $intent = ''; // 'exhibit' or 'visit'
     public string $company = '';
     public string $category = 'stall';
@@ -27,54 +27,17 @@ class BusinessForm extends Component
 
     public bool $submitted = false;
 
-    // Step 3 (Thank You): Founding Membership, Coupon & Razorpay-Ready Checkout
-    public string $membership_tier = 'free_first_100'; // 'free_first_100' or 'paid_founding'
-    public int $free_limit = 100;
-    public int $free_claimed_count = 0;
-
-    public string $coupon_code = '';
-    public ?string $applied_coupon = null;
-    public ?string $coupon_message = null;
-    public bool $coupon_valid = false;
-
-    public int $base_amount = 3500; // ₹3,500 Founding Membership (All Benefits)
-    public int $discount_amount = 0;
-    public int $payable_amount = 0;
-
-    // Social & Influencer Fields
-    public string $linkedin_url = '';
-    public string $instagram_url = '';
-    public string $selected_perk = 'founding-membership-all';
-    public bool $is_influencer = false;
-    public string $influencer_niche = '';
-
-    // Razorpay & Confirmation State
-    public bool $social_saved = false;
-    public bool $ready_for_razorpay = false;
-    public ?string $razorpay_payment_id = null;
+    // Thank You Screen: Instagram / LinkedIn + Share Post for 10 B2B Meetings & 2-Year Expertise Listing
+    public string $social_link = '';
+    public string $social_platform = 'instagram'; // 'instagram' or 'linkedin'
+    public string $expertise_area = '';
+    public string $selected_benefit = '10-b2b-meetings-and-2yr-expertise';
+    public bool $shared_post_confirmed = false;
+    public bool $social_submitted = false;
 
     public function mount($board = null): void
     {
         $this->board = $board;
-        $this->refreshFreeSpots();
-    }
-
-    protected function refreshFreeSpots(): void
-    {
-        $this->free_claimed_count = Lead::where('category', 'like', '%founding-member-free%')->count();
-
-        if ($this->free_claimed_count >= $this->free_limit) {
-            $this->membership_tier = 'paid_founding';
-        } else {
-            $this->membership_tier = 'free_first_100';
-        }
-
-        $this->recalculatePricing();
-    }
-
-    public function getRemainingFreeSpotsProperty(): int
-    {
-        return max(0, $this->free_limit - $this->free_claimed_count);
     }
 
     protected function rules(): array
@@ -141,8 +104,8 @@ class BusinessForm extends Component
         }
     }
 
-    // Step 1: Capture Name, Phone, Email immediately
-    public function saveStepOne(string $sourcePage = 'advertising-sponsorship'): void
+    // Step 1: Name, Phone, Email
+    public function saveStepOne(string $sourcePage = 'first-step-inquiry'): void
     {
         $this->validate([
             'name' => $this->rules()['name'],
@@ -150,7 +113,7 @@ class BusinessForm extends Component
             'email' => $this->rules()['email'],
         ]);
 
-        $resolvedFormat = $sourcePage ?: ($this->board ?? 'advertising-sponsorship');
+        $resolvedFormat = $sourcePage ?: ($this->board ?? 'first-step-inquiry');
 
         $lead = new Lead();
         $lead->formato = $resolvedFormat;
@@ -171,7 +134,7 @@ class BusinessForm extends Component
         }
     }
 
-    // Step 2: Capture Exhibit vs Visit Intent
+    // Step 2: Exhibit vs Visit
     public function saveStepTwo(): void
     {
         $this->validate([
@@ -186,203 +149,95 @@ class BusinessForm extends Component
             if ($lead) {
                 $lead->company_name = $this->company ? trim($this->company) : null;
                 $lead->category = trim($this->intent . ' - ' . $this->category);
+                $lead->intent = trim($this->intent);
                 $lead->notes = $this->notes ? trim($this->notes) : null;
                 $lead->save();
             }
         }
 
-        $this->refreshFreeSpots();
         $this->submitted = true;
     }
 
-    public function selectMembershipTier(string $tier): void
+    // Thank You Action: Save Instagram/LinkedIn Link + WIE Share + 10 B2B Meetings & 2-Year Expertise Listing
+    public function saveSocialConnect(): void
     {
-        if ($tier === 'free_first_100' && $this->remainingFreeSpots <= 0) {
-            $this->membership_tier = 'paid_founding';
-        } else {
-            $this->membership_tier = $tier;
-        }
-
-        $this->recalculatePricing();
-    }
-
-    public function applyCoupon(): void
-    {
-        $code = strtoupper(trim($this->coupon_code));
-
-        // Define active promo codes (adjust percentages/flat discounts as needed)
-        $coupons = [
-            'WIE100FREE' => ['type' => 'percent', 'value' => 100, 'label' => '100% Off — Complimentary Founding Pass'],
-            'FIRST100'   => ['type' => 'percent', 'value' => 100, 'label' => '100% Off — First 100 Early-Bird Pass'],
-            'FOUNDER50'  => ['type' => 'percent', 'value' => 50,  'label' => '50% Off Founding Membership'],
-            'WIE2027'    => ['type' => 'flat',    'value' => 1000,'label' => '₹1,000 Instant Partner Discount'],
-        ];
-
-        if ($code === '') {
-            $this->applied_coupon = null;
-            $this->coupon_valid = false;
-            $this->coupon_message = 'Enter a promo code to apply discount.';
-            $this->recalculatePricing();
-            return;
-        }
-
-        if (!isset($coupons[$code])) {
-            $this->applied_coupon = null;
-            $this->coupon_valid = false;
-            $this->coupon_message = 'Invalid or expired coupon code.';
-            $this->recalculatePricing();
-            return;
-        }
-
-        $this->applied_coupon = $code;
-        $this->coupon_valid = true;
-        $this->coupon_message = 'Applied: ' . $coupons[$code]['label'];
-        $this->recalculatePricing();
-    }
-
-    public function removeCoupon(): void
-    {
-        $this->reset(['coupon_code', 'applied_coupon', 'coupon_message', 'coupon_valid']);
-        $this->recalculatePricing();
-    }
-
-    protected function recalculatePricing(): void
-    {
-        if ($this->membership_tier === 'free_first_100' && $this->remainingFreeSpots > 0) {
-            $this->discount_amount = $this->base_amount;
-            $this->payable_amount = 0;
-            return;
-        }
-
-        $discount = 0;
-        if ($this->applied_coupon) {
-            $coupons = [
-                'WIE100FREE' => ['type' => 'percent', 'value' => 100],
-                'FIRST100'   => ['type' => 'percent', 'value' => 100],
-                'FOUNDER50'  => ['type' => 'percent', 'value' => 50],
-                'WIE2027'    => ['type' => 'flat',    'value' => 1000],
-            ];
-
-            if (isset($coupons[$this->applied_coupon])) {
-                $rule = $coupons[$this->applied_coupon];
-                $discount = $rule['type'] === 'percent'
-                    ? (int) round(($this->base_amount * $rule['value']) / 100)
-                    : (int) $rule['value'];
-            }
-        }
-
-        $this->discount_amount = min($this->base_amount, max(0, $discount));
-        $this->payable_amount = max(0, $this->base_amount - $this->discount_amount);
-    }
-
-    // Step 3: Save LinkedIn/Instagram + Founding Membership (Free First 100 or Razorpay Ready)
-    public function saveSocialReward(): void
-    {
-        $this->recalculatePricing();
-
         $this->validate([
-            'linkedin_url' => ['nullable', 'string', 'max:255'],
-            'instagram_url' => ['nullable', 'string', 'max:255'],
-            'selected_perk' => ['required', Rule::in([
-                'founding-membership-all',
-                'business-listing',
-                'b2b-delegate-meeting',
-                'business-coupons',
-                'award-nomination-2cat',
+            'social_platform' => ['required', Rule::in(['instagram', 'linkedin'])],
+            'social_link' => ['required', 'string', 'min:3', 'max:255'],
+            'expertise_area' => ['nullable', 'string', 'max:200'],
+            'selected_benefit' => ['required', Rule::in([
+                '10-b2b-meetings-and-2yr-expertise',
+                '10-b2b-meetings',
+                '2yr-expertise-listing',
             ])],
-            'is_influencer' => ['boolean'],
-            'influencer_niche' => ['nullable', 'string', 'max:200'],
+            'shared_post_confirmed' => ['accepted'],
+        ], [
+            'social_link.required' => 'Please share your Instagram or LinkedIn profile link.',
+            'shared_post_confirmed.accepted' => 'Please confirm you are sharing a post about Wedding India Expo 2027.',
         ]);
-
-        if (blank($this->linkedin_url) && blank($this->instagram_url)) {
-            $this->addError('linkedin_url', 'Please enter at least your LinkedIn or Instagram profile link.');
-            return;
-        }
-
-        $isFreeClaim = ($this->payable_amount === 0);
 
         if ($this->leadId) {
             $lead = Lead::find($this->leadId);
             if ($lead) {
-                $perkLabels = [
-                    'founding-membership-all' => 'Founding Membership (Next 2 Years — All Benefits)',
-                    'business-listing' => 'Complimentary Business Listing',
-                    'b2b-delegate-meeting' => 'B2B Delegate Meeting Access',
-                    'business-coupons' => 'Business Coupons Bundle',
-                    'award-nomination-2cat' => 'Award Nomination (2 Categories)',
+                $benefitLabels = [
+                    '10-b2b-meetings-and-2yr-expertise' => '10 B2B Meetings + Expertise Listing (Next 2 Years)',
+                    '10-b2b-meetings' => '10 B2B Meetings',
+                    '2yr-expertise-listing' => 'Listing Your Expertise (Next 2 Years)',
                 ];
 
-                if ($isFreeClaim && $this->membership_tier === 'free_first_100') {
-                    $lead->category = 'founding-member-free (' . $this->intent . ')';
-                } elseif (!$isFreeClaim) {
-                    $lead->category = 'founding-member-razorpay-pending (' . $this->intent . ')';
-                }
-
-                $socialSummary = array_filter([
-                    'Membership: ' . ($isFreeClaim ? 'FREE (First 100 / 100% Coupon)' : '₹' . $this->payable_amount . ' (Razorpay Pending)'),
-                    'Benefit: ' . ($perkLabels[$this->selected_perk] ?? $this->selected_perk),
-                    $this->applied_coupon ? 'Coupon: ' . $this->applied_coupon : null,
-                    $this->linkedin_url ? 'LinkedIn: ' . trim($this->linkedin_url) : null,
-                    $this->instagram_url ? 'Instagram: ' . trim($this->instagram_url) : null,
-                    $this->is_influencer ? 'Associated Influencer: YES' . ($this->influencer_niche ? ' (' . trim($this->influencer_niche) . ')' : '') : null,
+                $summary = array_filter([
+                    'Social (' . strtoupper($this->social_platform) . '): ' . trim($this->social_link),
+                    'Benefit: ' . ($benefitLabels[$this->selected_benefit] ?? $this->selected_benefit),
+                    $this->expertise_area ? 'Expertise: ' . trim($this->expertise_area) : null,
+                    'WIE Share: Confirmed',
                 ]);
 
                 $existingNotes = $lead->notes ? $lead->notes . "\n---\n" : '';
-                $lead->notes = $existingNotes . implode(' | ', $socialSummary);
+                $lead->notes = $existingNotes . implode(' | ', $summary);
                 $lead->save();
             }
         }
 
-        if ($isFreeClaim) {
-            $this->refreshFreeSpots();
-            $this->social_saved = true;
-            $this->ready_for_razorpay = false;
-        } else {
-            // Ready for Razorpay Checkout Modal (amount in paise: $this->payable_amount * 100)
-            $this->ready_for_razorpay = true;
-            $this->dispatch('open-razorpay-checkout', [
-                'amount' => $this->payable_amount * 100,
-                'currency' => 'INR',
-                'name' => $this->name,
-                'email' => $this->email,
-                'phone' => $this->phone,
-                'lead_id' => $this->leadId,
-            ]);
-        }
+        $this->social_submitted = true;
     }
 
-    // Hook to call after Razorpay handler returns razorpay_payment_id
-    public function confirmRazorpayPayment(string $paymentId): void
+    // Legacy Single-Step Submit (Preserved for Other Expo Pages)
+    public function subBmitweddinggiftexpo(?string $format = null): void
     {
-        $this->razorpay_payment_id = $paymentId;
+        $this->validate();
 
-        if ($this->leadId) {
-            $lead = Lead::find($this->leadId);
-            if ($lead) {
-                $lead->category = 'founding-member-paid (' . $this->intent . ')';
-                $lead->notes = ($lead->notes ? $lead->notes . "\n" : '') . 'Razorpay Payment ID: ' . $paymentId . ' | Paid: ₹' . $this->payable_amount;
-                $lead->save();
-            }
-        }
+        $resolvedFormat = $format ?: ($this->board ?? 'wedding-gift-expo');
 
-        $this->ready_for_razorpay = false;
-        $this->social_saved = true;
+        $getdetails = new Lead();
+        $getdetails->formato = $resolvedFormat;
+        $getdetails->name = trim($this->name);
+        $getdetails->company_name = trim($this->company);
+        $getdetails->phone = $this->formatInternationalPhone();
+        $getdetails->email = strtolower(trim($this->email));
+        $getdetails->category = trim($this->category);
+        $getdetails->booth_size = trim($this->booth_size);
+        $getdetails->notes = $this->notes ? trim($this->notes) : null;
+        $getdetails->save();
+
+        $this->reset(['name', 'company', 'phone', 'email', 'notes']);
+        $this->country_code = '+91';
+        $this->category = 'Luxury Gift Hampers & Trousseau Packaging';
+        $this->booth_size = 'Turnkey Booth (Starting ₹65,000)';
+        $this->submitted = true;
     }
 
     public function resetForm(): void
     {
         $this->reset([
             'name', 'phone', 'email', 'intent', 'company', 'notes',
-            'leadId', 'submitted', 'linkedin_url', 'instagram_url',
-            'is_influencer', 'influencer_niche', 'social_saved',
-            'ready_for_razorpay', 'razorpay_payment_id',
-            'coupon_code', 'applied_coupon', 'coupon_message', 'coupon_valid',
+            'leadId', 'submitted', 'social_link', 'expertise_area',
+            'shared_post_confirmed', 'social_submitted',
         ]);
         $this->country_code = '+91';
         $this->category = 'stall';
-        $this->selected_perk = 'founding-membership-all';
+        $this->social_platform = 'instagram';
+        $this->selected_benefit = '10-b2b-meetings-and-2yr-expertise';
         $this->step = 1;
-        $this->refreshFreeSpots();
     }
 
     public function render()
