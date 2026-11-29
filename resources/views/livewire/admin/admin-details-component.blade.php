@@ -15,7 +15,7 @@
         </span>
     </div>
 
-    @if ($saved)
+    @if ($saved ?? false)
         <div class="m-6 p-4 bg-neutral-100 border-l-4 border-black flex flex-wrap items-center justify-between gap-4">
             <div>
                 <p class="text-sm font-bold uppercase tracking-wider">Event Published Successfully</p>
