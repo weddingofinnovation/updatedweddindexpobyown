@@ -35,11 +35,7 @@ class AdminDetailsComponent extends Component
     public bool $saved = false;
 
     
-    public function mount($board)
-    {
-      $this->board = $board;
-    }
-
+   
 
     protected function formatInternationalPhone(): string
     {
