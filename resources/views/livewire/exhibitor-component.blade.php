@@ -1615,7 +1615,9 @@
 
                             @if (!empty($showdetails?->venue_name))
                                 • {{ $showdetails->venue_name }} 
-                                @if(!empty($showdetails?->city)), {{ $showdetails->city }}, {{$showdetails->country}}@endif
+                                @if(!empty($showdetails?->city))
+                                  test,{{ $showdetails->city }},{{$showdetails->country}}
+                                @endif
                             @endif
                         </span>
                     </div>
