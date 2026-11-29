@@ -1126,7 +1126,7 @@
                         </span>
                         <span class="text-xs font-semibold uppercase tracking-widest text-neutral-400 lg:text-[#0A0A0A]">
                              
-                           @if (!empty($showdetails?->start_date))
+                            @if (!empty($showdetails?->start_date))
                                 @if (!empty($showdetails?->end_date) && $showdetails->start_date->ne($showdetails->end_date))
                                     @if ($showdetails->start_date->isSameMonth($showdetails->end_date) && $showdetails->start_date->isSameYear($showdetails->end_date))
                                         {{ $showdetails->start_date->format('d') }} – {{ $showdetails->end_date->format('d F Y') }}
@@ -1141,7 +1141,7 @@
                             @endif
 
                             @if (!empty($showdetails?->venue_name))
-                                • {{ $showdetails->venue_name }}@if(!empty($showdetails?->city)), {{ $showdetails->city }}@endif
+                                • {{ $showdetails->venue_name }} @if(!empty($showdetails?->city)), {{ $showdetails->city }},{{$showdetails->country}}@endif
                             @endif
                         </span>
                     </div>
@@ -1598,6 +1598,23 @@
                         </span>
                         <span class="text-xs font-semibold uppercase tracking-widest text-neutral-400 lg:text-[#0A0A0A]">
                             05 – 07 MARCH 2027 • YASHOBHOOMI (IICC), DWARKA, NEW DELHI
+                            @if (!empty($showdetails?->start_date))
+                                @if (!empty($showdetails?->end_date) && $showdetails->start_date->ne($showdetails->end_date))
+                                    @if ($showdetails->start_date->isSameMonth($showdetails->end_date) && $showdetails->start_date->isSameYear($showdetails->end_date))
+                                        {{ $showdetails->start_date->format('d') }} – {{ $showdetails->end_date->format('d F Y') }}
+                                    @else
+                                        {{ $showdetails->start_date->format('d M') }} – {{ $showdetails->end_date->format('d M Y') }}
+                                    @endif
+                                @else
+                                    {{ $showdetails->start_date->format('d F Y') }}
+                                @endif
+                            @else
+                                05 – 07 MARCH 2027 test
+                            @endif
+
+                            @if (!empty($showdetails?->venue_name))
+                                • {{ $showdetails->venue_name }} @if(!empty($showdetails?->city)), {{ $showdetails->city }},{{$showdetails->country}}@endif
+                            @endif
                         </span>
                     </div>
 
@@ -2022,6 +2039,23 @@
                                 <div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-black/10">
                                     <span class="text-xs text-neutral-600">
                                         05 – 07 March 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
+                                        @if (!empty($showdetails?->start_date))
+                                            @if (!empty($showdetails?->end_date) && $showdetails->start_date->ne($showdetails->end_date))
+                                                @if ($showdetails->start_date->isSameMonth($showdetails->end_date) && $showdetails->start_date->isSameYear($showdetails->end_date))
+                                                    {{ $showdetails->start_date->format('d') }} – {{ $showdetails->end_date->format('d F Y') }}
+                                                @else
+                                                    {{ $showdetails->start_date->format('d M') }} – {{ $showdetails->end_date->format('d M Y') }}
+                                                @endif
+                                            @else
+                                                {{ $showdetails->start_date->format('d F Y') }}
+                                            @endif
+                                        @else
+                                            05 – 07 MARCH 2027 test
+                                        @endif
+
+                                        @if (!empty($showdetails?->venue_name))
+                                            • {{ $showdetails->venue_name }} @if(!empty($showdetails?->city)), {{ $showdetails->city }},{{$showdetails->country}}@endif
+                                        @endif
                                     </span>
                                     <button type="submit" class="inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer">
                                         <span>Request Stall Availability & Floorplan →</span>
@@ -2054,6 +2088,24 @@
                         </span>
                         <span class="text-xs font-semibold uppercase tracking-widest text-neutral-400 lg:text-[#0A0A0A]">
                             05 – 07 MARCH 2027 • YASHOBHOOMI (IICC), DWARKA, NEW DELHI
+                            @if (!empty($showdetails?->start_date))
+                                            @if (!empty($showdetails?->end_date) && $showdetails->start_date->ne($showdetails->end_date))
+                                                @if ($showdetails->start_date->isSameMonth($showdetails->end_date) && $showdetails->start_date->isSameYear($showdetails->end_date))
+                                                    {{ $showdetails->start_date->format('d') }} – {{ $showdetails->end_date->format('d F Y') }}
+                                                @else
+                                                    {{ $showdetails->start_date->format('d M') }} – {{ $showdetails->end_date->format('d M Y') }}
+                                                @endif
+                                            @else
+                                                {{ $showdetails->start_date->format('d F Y') }}
+                                            @endif
+                                        @else
+                                            05 – 07 MARCH 2027 test
+                                        @endif
+
+                                        @if (!empty($showdetails?->venue_name))
+                                            • {{ $showdetails->venue_name }} @if(!empty($showdetails?->city)), {{ $showdetails->city }},{{$showdetails->country}}@endif
+                                        @endif
+                            
                         </span>
                     </div>
 
@@ -2508,6 +2560,23 @@
                         </span>
                         <span class="text-xs font-semibold uppercase tracking-widest text-neutral-400 lg:text-[#0A0A0A]">
                             05 – 07 MARCH 2027 • YASHOBHOOMI (IICC), DWARKA, NEW DELHI
+                            @if (!empty($showdetails?->start_date))
+                                            @if (!empty($showdetails?->end_date) && $showdetails->start_date->ne($showdetails->end_date))
+                                                @if ($showdetails->start_date->isSameMonth($showdetails->end_date) && $showdetails->start_date->isSameYear($showdetails->end_date))
+                                                    {{ $showdetails->start_date->format('d') }} – {{ $showdetails->end_date->format('d F Y') }}
+                                                @else
+                                                    {{ $showdetails->start_date->format('d M') }} – {{ $showdetails->end_date->format('d M Y') }}
+                                                @endif
+                                            @else
+                                                {{ $showdetails->start_date->format('d F Y') }}
+                                            @endif
+                                        @else
+                                            05 – 07 MARCH 2027 test
+                                        @endif
+
+                                        @if (!empty($showdetails?->venue_name))
+                                            • {{ $showdetails->venue_name }} @if(!empty($showdetails?->city)), {{ $showdetails->city }},{{$showdetails->country}}@endif
+                                        @endif
                         </span>
                     </div>
 
@@ -2961,6 +3030,23 @@
                         </span>
                         <span class="text-xs font-semibold uppercase tracking-widest text-neutral-400 lg:text-[#0A0A0A]">
                             05 – 07 MARCH 2027 • YASHOBHOOMI (IICC), DWARKA, NEW DELHI
+                            @if (!empty($showdetails?->start_date))
+                                            @if (!empty($showdetails?->end_date) && $showdetails->start_date->ne($showdetails->end_date))
+                                                @if ($showdetails->start_date->isSameMonth($showdetails->end_date) && $showdetails->start_date->isSameYear($showdetails->end_date))
+                                                    {{ $showdetails->start_date->format('d') }} – {{ $showdetails->end_date->format('d F Y') }}
+                                                @else
+                                                    {{ $showdetails->start_date->format('d M') }} – {{ $showdetails->end_date->format('d M Y') }}
+                                                @endif
+                                            @else
+                                                {{ $showdetails->start_date->format('d F Y') }}
+                                            @endif
+                                        @else
+                                            05 – 07 MARCH 2027 test
+                                        @endif
+
+                                        @if (!empty($showdetails?->venue_name))
+                                            • {{ $showdetails->venue_name }} @if(!empty($showdetails?->city)), {{ $showdetails->city }},{{$showdetails->country}}@endif
+                                        @endif
                         </span>
                     </div>
 
@@ -3423,6 +3509,23 @@
                         </span>
                         <span class="text-xs font-semibold uppercase tracking-widest text-neutral-400 lg:text-[#0A0A0A]">
                             05 – 07 MARCH 2027 • YASHOBHOOMI (IICC), DWARKA, NEW DELHI
+                            @if (!empty($showdetails?->start_date))
+                                            @if (!empty($showdetails?->end_date) && $showdetails->start_date->ne($showdetails->end_date))
+                                                @if ($showdetails->start_date->isSameMonth($showdetails->end_date) && $showdetails->start_date->isSameYear($showdetails->end_date))
+                                                    {{ $showdetails->start_date->format('d') }} – {{ $showdetails->end_date->format('d F Y') }}
+                                                @else
+                                                    {{ $showdetails->start_date->format('d M') }} – {{ $showdetails->end_date->format('d M Y') }}
+                                                @endif
+                                            @else
+                                                {{ $showdetails->start_date->format('d F Y') }}
+                                            @endif
+                                        @else
+                                            05 – 07 MARCH 2027 test
+                                        @endif
+
+                                        @if (!empty($showdetails?->venue_name))
+                                            • {{ $showdetails->venue_name }} @if(!empty($showdetails?->city)), {{ $showdetails->city }},{{$showdetails->country}}@endif
+                                        @endif
                         </span>
                     </div>
 
