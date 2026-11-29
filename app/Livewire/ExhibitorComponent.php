@@ -3,6 +3,7 @@
 namespace App\Livewire;
 
 use App\Mail\GiftingInquiryMail;
+use App\Models\Event;
 use App\Models\Lead;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Validation\Rule;
@@ -121,6 +122,8 @@ class ExhibitorComponent extends Component
 
     public function render()
     {
-        return view('livewire.exhibitor-component')->layout('layouts.front');
+        $showdetails = Event::where('board', $this->board)->first();
+
+        return view('livewire.exhibitor-component',['showdetails' => $showdetails])->layout('layouts.front');
     }
 }

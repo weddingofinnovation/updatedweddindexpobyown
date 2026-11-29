@@ -1126,6 +1126,23 @@
                         </span>
                         <span class="text-xs font-semibold uppercase tracking-widest text-neutral-400 lg:text-[#0A0A0A]">
                             05 – 07 MARCH 2027 • YASHOBHOOMI (IICC), DWARKA, NEW DELHI
+                           @if (!empty($showdetails?->start_date))
+                                @if (!empty($showdetails?->end_date) && $showdetails->start_date->ne($showdetails->end_date))
+                                    @if ($showdetails->start_date->isSameMonth($showdetails->end_date) && $showdetails->start_date->isSameYear($showdetails->end_date))
+                                        {{ $showdetails->start_date->format('d') }} – {{ $showdetails->end_date->format('d F Y') }}
+                                    @else
+                                        {{ $showdetails->start_date->format('d M') }} – {{ $showdetails->end_date->format('d M Y') }}
+                                    @endif
+                                @else
+                                    {{ $showdetails->start_date->format('d F Y') }}
+                                @endif
+                            @else
+                                05 – 07 MARCH 2027
+                            @endif
+
+                            @if (!empty($showdetails?->venue_name))
+                                • {{ $showdetails->venue_name }}@if(!empty($showdetails?->city)), {{ $showdetails->city }}@endif
+                            @endif
                         </span>
                     </div>
 
