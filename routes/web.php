@@ -7,7 +7,7 @@ use App\Livewire\ExpoForm;
 use App\Livewire\AboutComponent;
 
 //Admin
-use App\Livewire\AdminDetailsComponent;
+use App\Livewire\Admin\AdminDetailsComponent;
 
 use App\Livewire\BlogComponent;
 use App\Livewire\DashboardComponent;
