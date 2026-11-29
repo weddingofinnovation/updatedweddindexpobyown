@@ -1,7 +1,7 @@
 <main>
    
     <!-- new-from -->
-      <div id="connect-brand-desk" class="p-8 sm:p-12 lg:p-16">
+      <div id="connect-brand-desk" class="p-0 sm:p-12 lg:p-16">
             <div class="grid grid-cols-1 lg:grid-cols-12 bg-white text-[#0A0A0A] border-t-4 border-[#FF5500]">
                 
                 <!-- Left 5 Columns: Warm Invitation & Direct Helpline -->
