@@ -158,6 +158,49 @@ class BusinessForm extends Component
         $this->submitted = true;
     }
 
+    // Thank You Action: Save Instagram/LinkedIn Link + WIE Share + 10 B2B Meetings & 2-Year Expertise Listing
+    public function saveSocialConnect(): void
+    {
+        $this->validate([
+            'social_platform' => ['required', Rule::in(['instagram', 'linkedin'])],
+            'social_link' => ['required', 'string', 'min:3', 'max:255'],
+            'expertise_area' => ['nullable', 'string', 'max:200'],
+            'selected_benefit' => ['required', Rule::in([
+                '10-b2b-meetings-and-2yr-expertise',
+                '10-b2b-meetings',
+                '2yr-expertise-listing',
+            ])],
+            'shared_post_confirmed' => ['accepted'],
+        ], [
+            'social_link.required' => 'Please share your Instagram or LinkedIn profile link.',
+            'shared_post_confirmed.accepted' => 'Please confirm you are sharing a post about Wedding India Expo 2027.',
+        ]);
+
+        if ($this->leadId) {
+            $lead = Lead::find($this->leadId);
+            if ($lead) {
+                $benefitLabels = [
+                    '10-b2b-meetings-and-2yr-expertise' => '10 B2B Meetings + Expertise Listing (Next 2 Years)',
+                    '10-b2b-meetings' => '10 B2B Meetings',
+                    '2yr-expertise-listing' => 'Listing Your Expertise (Next 2 Years)',
+                ];
+
+                $summary = array_filter([
+                    'Social (' . strtoupper($this->social_platform) . '): ' . trim($this->social_link),
+                    'Benefit: ' . ($benefitLabels[$this->selected_benefit] ?? $this->selected_benefit),
+                    $this->expertise_area ? 'Expertise: ' . trim($this->expertise_area) : null,
+                    'WIE Share: Confirmed',
+                ]);
+
+                $existingNotes = $lead->notes ? $lead->notes . "\n---\n" : '';
+                $lead->notes = $existingNotes . implode(' | ', $summary);
+                $lead->save();
+            }
+        }
+
+        $this->social_submitted = true;
+    }
+    
     // Legacy Single-Step Submit (Preserved for Other Expo Pages)
     public function subBmitweddinggiftexpo(?string $format = null): void
     {
