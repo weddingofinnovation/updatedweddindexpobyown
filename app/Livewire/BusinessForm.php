@@ -27,6 +27,14 @@ class BusinessForm extends Component
 
     public bool $submitted = false;
 
+    // Thank You Screen: Instagram / LinkedIn + Share Post for 10 B2B Meetings & 2-Year Expertise Listing
+    public string $social_link = '';
+    public string $social_platform = 'instagram'; // 'instagram' or 'linkedin'
+    public string $expertise_area = '';
+    public string $selected_benefit = '10-b2b-meetings-and-2yr-expertise';
+    public bool $shared_post_confirmed = false;
+    public bool $social_submitted = false;
+
     public function mount($board = null): void
     {
         $this->board = $board;
