@@ -675,70 +675,127 @@
     </div>
 
     <!-- Mobile Menu -->
-    <div id="mobile-menu" class="hidden lg:hidden absolute left-0 top-[64px] lg:top-[80px] w-full bg-white z-40 overflow-y-auto border-t border-gray-100 shadow-xl max-h-[calc(100vh-64px)] lg:max-h-[calc(100vh-80px)]">
-        <div class="flex flex-col p-6 gap-2">
-            <details class="group border-b border-gray-100 pb-2">
-                <summary class="flex justify-between items-center cursor-pointer text-[15px] font-black uppercase tracking-wider text-gray-900 py-2">
-                    The Event 
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="transition-transform group-open:rotate-180"><path d="m6 9 6 6 6-6"></path></svg>
-                </summary>
-                <div class="flex flex-col gap-3 pt-3 pb-2 pl-4">
-                    <a href="{{ route('event.intro', ['board' => 'about']) }}" class="text-gray-600 text-sm font-semibold">About WIE 2026</a>
-                    <a href="{{route('event.intro', ['board' == 'exhibitor_list'])}}" class="text-gray-600 text-sm font-semibold">Exhibitor List</a>
-                    <a href="{{route('event.intro', ['board' == 'show_segments'])}}" class="text-gray-600 text-sm font-semibold">Show Segments</a>
-                    <a href="{{route('event.intro', ['board' == 'sponsors'])}}" class="text-gray-600 text-sm font-semibold">Sponsors</a>
-                </div>
-            </details>
-            
-            <details class="group border-b border-gray-100 pb-2">
-                <summary class="flex justify-between items-center cursor-pointer text-[15px] font-black uppercase tracking-wider text-gray-900 py-2">
-                    Visitors 
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="transition-transform group-open:rotate-180"><path d="m6 9 6 6 6-6"></path></svg>
-                </summary>
-                <div class="flex flex-col gap-3 pt-3 pb-2 pl-4">
-                    <a href="#" class="text-gray-600 text-sm font-semibold">Why Visit</a>
-                    <a href="#" class="text-gray-600 text-sm font-semibold">Hosted Buyer Program</a>
-                    <a href="#" class="text-gray-600 text-sm font-semibold">Venue Map</a>
-                </div>
-            </details>
+   <!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden lg:hidden fixed left-0 top-[64px] w-full bg-white z-[95] overflow-y-auto border-t border-black/15 shadow-2xl max-h-[calc(100vh-64px)] pb-24">
+    <div class="flex flex-col p-5 gap-1">
 
-            <details class="group border-b border-gray-100 pb-2">
-                <summary class="flex justify-between items-center cursor-pointer text-[15px] font-black uppercase tracking-wider text-gray-900 py-2">
-                    Exhibitor 
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="transition-transform group-open:rotate-180"><path d="m6 9 6 6 6-6"></path></svg>
-                </summary>
-                <div class="flex flex-col gap-3 pt-3 pb-2 pl-4">
-                    <a href="#" class="text-gray-600 text-sm font-semibold">Exhibit with Us</a>
-                    <a href="#" class="text-gray-600 text-sm font-semibold">Book a Stand</a>
-                </div>
-            </details>
-
-            <details class="group border-b border-gray-100 pb-2">
-                <summary class="flex justify-between items-center cursor-pointer text-[15px] font-black uppercase tracking-wider text-gray-900 py-2">
-                    Key Highlights 
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="transition-transform group-open:rotate-180"><path d="m6 9 6 6 6-6"></path></svg>
-                </summary>
-                <div class="flex flex-col gap-3 pt-3 pb-2 pl-4">
-                    <a href="#" class="text-gray-600 text-sm font-semibold">Spotlights</a>
-                    <a href="#" class="text-gray-600 text-sm font-semibold">Conferences</a>
-                </div>
-            </details>
-
-            <details class="group border-b border-gray-100 pb-2">
-                <summary class="flex justify-between items-center cursor-pointer text-[15px] font-black uppercase tracking-wider text-gray-900 py-2">
-                    Media Centre 
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="transition-transform group-open:rotate-180"><path d="m6 9 6 6 6-6"></path></svg>
-                </summary>
-                <div class="flex flex-col gap-3 pt-3 pb-2 pl-4">
-                    <a href="{{route('form.lead')}}" class="text-gray-600 text-sm font-semibold">Exhibit with Us</a>
-                    <a href="{{route('blog.service',['board' => 'blog']) }}" class="text-gray-600 text-sm font-semibold">Blog</a>
-                </div>
-            </details>
-
-            <div class="flex flex-col gap-3 mt-6">
-                <a class="bg-[#ED8B00] text-center text-white px-6 py-3 text-[14px] font-black uppercase tracking-wider rounded-sm shadow-lg shadow-orange-100" href="{{route('form.lead')}}">Exhibit with us</a>
-                <a class="border border-slate-500 text-center text-black px-6 py-3 text-[14px] font-black uppercase tracking-wider rounded-sm" href="{{route('form.lead')}}">Visit</a>
+        <!-- Event Date & Venue Strip -->
+        <div class="bg-[#0A0A0A] text-white px-4 py-3 mb-3 flex items-center justify-between border-l-4 border-[#ED8B00]">
+            <div>
+                <span class="block text-[9px] font-black uppercase tracking-widest text-[#ED8B00]">Save the Date</span>
+                <span class="text-sm font-bold uppercase tracking-wide">05 – 07 March 2027</span>
             </div>
+            <span class="text-[10px] font-semibold uppercase tracking-wider text-neutral-300 text-right">
+                Yashobhoomi, New Delhi
+            </span>
+        </div>
+
+        <!-- 1. The Event -->
+        <details class="group border-b border-black/10 pb-2">
+            <summary class="flex justify-between items-center cursor-pointer text-[14px] font-black uppercase tracking-wider text-gray-900 py-2.5 list-none">
+                <span>The Event</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="transition-transform duration-200 group-open:rotate-180 text-[#9E1B1B]">
+                    <path d="m6 9 6 6 6-6"></path>
+                </svg>
+            </summary>
+            <div class="flex flex-col gap-2.5 pt-2 pb-2 pl-3 border-l-2 border-[#9E1B1B]/30 ml-1">
+                <span class="text-[10px] font-black uppercase tracking-widest text-[#9E1B1B] mt-1">Overview & Show Info</span>
+                <a href="{{ route('event.intro', ['board' => 'about']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">About WIE 2027</a>
+                <a href="{{ route('weddingindiatv.intro', ['board' => 'exhibitor_list']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Wedding India TV</a>
+                <a href="{{ route('event.intro', ['board' => 'exhibitor_list']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Wedding Insider Talk</a>
+
+                <span class="text-[10px] font-black uppercase tracking-widest text-[#9E1B1B] mt-2">Have a Question?</span>
+                <a href="{{ route('event.intro', ['board' => 'faq']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">FAQs</a>
+                <a href="{{ route('event.intro', ['board' => 'contact']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Contact Us</a>
+            </div>
+        </details>
+
+        <!-- 2. Visitors -->
+        <details class="group border-b border-black/10 pb-2">
+            <summary class="flex justify-between items-center cursor-pointer text-[14px] font-black uppercase tracking-wider text-gray-900 py-2.5 list-none">
+                <span>Visitors</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="transition-transform duration-200 group-open:rotate-180 text-[#9E1B1B]">
+                    <path d="m6 9 6 6 6-6"></path>
+                </svg>
+            </summary>
+            <div class="flex flex-col gap-2.5 pt-2 pb-2 pl-3 border-l-2 border-[#9E1B1B]/30 ml-1">
+                <span class="text-[10px] font-black uppercase tracking-widest text-[#9E1B1B] mt-1">Become a Visitor</span>
+                <a href="{{ route('visitor.details', ['board' => 'tickets-registration']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Tickets & Registration</a>
+                <a href="{{ route('HostedBuyerProgram.intro', ['board' => 'hosted-buyer-meeting']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Hosted Buyer Program</a>
+                <a href="{{ route('event.intro', ['board' => 'areas-sectors-of-interest']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Areas (Sectors) of Interest</a>
+                <a href="{{ route('visitor.details', ['board' => 'why-should-you-visit']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Why Visit</a>
+
+                <span class="text-[10px] font-black uppercase tracking-widest text-[#9E1B1B] mt-2">Event Essentials</span>
+                <a href="{{ route('visitor.details', ['board' => 'wedding-business-tour']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Business Tours</a>
+                <a href="{{ route('visitor.details', ['board' => 'service-visitor']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Service Visitors</a>
+                <a href="{{ route('visitor.details', ['board' => 'plan-your-visit']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Visiting India (Plan your Trip)</a>
+                <a href="{{ route('visitor.details', ['board' => 'how-to-get-there']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">How to Get There</a>
+
+                <span class="text-[10px] font-black uppercase tracking-widest text-[#9E1B1B] mt-2">Show Privileges</span>
+                <a href="{{ route('visitor.details', ['board' => 'wedding-planner-community']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Wedding Planner & Designer Privileges</a>
+                <a href="{{ route('Caterer.promo', ['board' => 'wedding-caterer']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Dining & Catering Experience</a>
+                <a href="{{ route('visitor.details', ['board' => 'promote-your-business']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Promote Your Brand & Products</a>
+                <a href="{{ route('visitor.details', ['board' => 'join-community']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Join Community</a>
+                <a href="{{ route('visitor.details', ['board' => 'join-wedding-roadshows-community']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Join Regional Roadshows</a>
+            </div>
+        </details>
+
+        <!-- 3. Exhibitor -->
+        <details class="group border-b border-black/10 pb-2">
+            <summary class="flex justify-between items-center cursor-pointer text-[14px] font-black uppercase tracking-wider text-gray-900 py-2.5 list-none">
+                <span>Exhibitor</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="transition-transform duration-200 group-open:rotate-180 text-[#9E1B1B]">
+                    <path d="m6 9 6 6 6-6"></path>
+                </svg>
+            </summary>
+            <div class="flex flex-col gap-2.5 pt-2 pb-2 pl-3 border-l-2 border-[#9E1B1B]/30 ml-1">
+                <span class="text-[10px] font-black uppercase tracking-widest text-[#9E1B1B] mt-1">Become an Exhibitor</span>
+                <a href="{{ route('form.lead') }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Exhibit with Us</a>
+                <a href="{{ route('exhibitor.service', ['board' => 'advertising-sponsorship']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Advertising & Sponsorship</a>
+                <a href="{{ route('exhibitor.service', ['board' => 'promoteyourbrand']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Promote Your Brand</a>
+                <a href="{{ route('exhibitor.service', ['board' => 'exhibitorservice']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Exhibitor Services</a>
+                <a href="{{ route('exhibitor.service', ['board' => 'download-brochure']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Download Brochure</a>
+
+                <span class="text-[10px] font-black uppercase tracking-widest text-[#9E1B1B] mt-2">Spotlights</span>
+                <a href="{{ route('exhibitor.service', ['board' => 'saree-india-expo']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Saree & Ethnic India Expo</a>
+                <a href="{{ route('exhibitor.service', ['board' => 'photography-videography-india-expo']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Photography & Videography India Expo</a>
+                <a href="{{ route('exhibitor.service', ['board' => 'bartender-india-expo']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Bartender India Expo</a>
+                <a href="{{ route('exhibitor.service', ['board' => 'sweets-catering-india-expo']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Sweets & Catering India Expo</a>
+                <a href="{{ route('exhibitor.service', ['board' => 'customize-india-expo']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Customize India Expo</a>
+                <a href="{{ route('exhibitor.service', ['board' => 'wedding-gift-expo']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Wedding Gift Expo</a>
+
+                <span class="text-[10px] font-black uppercase tracking-widest text-[#9E1B1B] mt-2">Privileges</span>
+                <a href="{{ route('HostedBuyerProgram.intro', ['board' => 'hosted-buyer-meeting']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Hosted Buyer Meeting</a>
+                <a href="{{ route('Caterer.promo', ['board' => 'wedding-caterer']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Dining & Catering Experience</a>
+                <a href="{{ route('exhibitor.service', ['board' => 'founding-partner']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Founding Partner</a>
+            </div>
+        </details>
+
+        <!-- Direct Top-Level Mobile Links -->
+        <a href="{{ route('community.promo', ['board' => 'destination-showcase-presentations']) }}" class="flex items-center justify-between border-b border-black/10 py-3 text-[14px] font-black uppercase tracking-wider text-gray-900 hover:text-[#9E1B1B]">
+            <span>Destination</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-[#9E1B1B]">World's Best</span>
+        </a>
+
+        <a href="{{ route('WeddingIndiaAward.promo', ['board' => 'destination-showcase-presentations']) }}" class="flex items-center justify-between border-b border-black/10 py-3 text-[14px] font-black uppercase tracking-wider text-gray-900 hover:text-[#9E1B1B]">
+            <span>Awards</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-[#9E1B1B]">Nominate</span>
+        </a>
+
+        <a href="{{ route('Caterer.promo', ['board' => 'wedding-caterer']) }}" class="flex items-center justify-between border-b border-black/10 py-3 text-[14px] font-black uppercase tracking-wider text-gray-900 hover:text-[#9E1B1B]">
+            <span>Wedd Caterer</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-[#9E1B1B]">100 Cr</span>
+        </a>
+
+        <!-- Primary Action Buttons -->
+        <div class="flex flex-col gap-3 mt-5">
+            <a class="bg-[#ED8B00] hover:bg-black text-center text-white px-6 py-3.5 text-[13px] font-black uppercase tracking-wider transition-colors" href="{{ route('form.lead') }}">
+                Attend the Show
+            </a>
+            <a class="bg-[#9E1B1B] hover:bg-black text-center text-white px-6 py-3.5 text-[13px] font-black uppercase tracking-wider transition-colors" href="{{ route('exhibitor.service', ['board' => 'exhibit-with-us']) }}">
+                Book a Stand / Exhibit
+            </a>
         </div>
     </div>
+</div>
 </nav>
