@@ -52,7 +52,7 @@ class AdminDetailsComponent extends Component
         return $code . $number;
     }
 
-    public function saveEvent(): void
+    public function saveEvent()
     {
         $this->validate([
             'title' => ['required', 'string', 'min:3', 'max:200'],
