@@ -1613,7 +1613,7 @@
                             @endif
 
                             @if (!empty($showdetails?->venue_name))
-                                • {{ $showdetails->venue_name }} 
+                                • {{ $showdetails->venue_name }}
                                 @if(!empty($showdetails?->city))
                                   , {{ $showdetails->city }}, {{$showdetails->country}}
                                 @endif
