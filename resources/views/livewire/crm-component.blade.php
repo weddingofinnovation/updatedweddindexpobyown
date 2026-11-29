@@ -62,7 +62,7 @@
 
     <div class="cls">
 
-    @if($board == 'speaker')
+        @if($board == 'speaker')
         
             @php 
               $speakers = DB::table('speakers')->get();
@@ -779,87 +779,85 @@
             </form>
         @elseif($board == 'edit_article')
         @elseif($board == 'companies' || $board == 'referral')
-           @php
-             $getrawdata = DB::table('importcontacts')->paginate(50);
-           @endphp
+            @php
+                $getrawdata = DB::table('importcontacts')->paginate(50);
+            @endphp
            
-           
-       <div class="flex flex-wrap gap-1">
+            <div class="flex flex-wrap gap-1">
 
-    @foreach($getrawdata as $business)
+                @foreach($getrawdata as $business)
 
-        @php
-            $hasDetails = !empty($business->details);
-        @endphp
+                    @php
+                        $hasDetails = !empty($business->details);
+                    @endphp
 
-        <a href="{{ $hasDetails
-                ? route('crm.company.details', $business->id)
-                : '#' }}"
-           class="inline-flex items-center gap-2
-                  px-3 py-2
-                  rounded-full
-                  border
-                  text-sm font-medium
-                  transition
-                  {{ $hasDetails
-                        ? 'bg-green-50 border-green-300 text-green-800 hover:bg-green-100'
-                        : 'bg-white border-gray-200 text-gray-700 hover:bg-gray-50'
-                  }}">
+                    <a href="{{ $hasDetails
+                            ? route('crm.company.details', $business->id)
+                            : '#' }}"
+                    class="inline-flex items-center gap-2
+                            px-3 py-2
+                            rounded-full
+                            border
+                            text-sm font-medium
+                            transition
+                            {{ $hasDetails
+                                    ? 'bg-green-50 border-green-300 text-green-800 hover:bg-green-100'
+                                    : 'bg-white border-gray-200 text-gray-700 hover:bg-gray-50'
+                            }}">
 
-            {{-- Logo / Initial --}}
-            <span class="w-6 h-6 rounded-full
-                         bg-gray-100
-                         flex items-center justify-center
-                         text-xs font-semibold
-                         shrink-0">
+                        {{-- Logo / Initial --}}
+                        <span class="w-6 h-6 rounded-full
+                                    bg-gray-100
+                                    flex items-center justify-center
+                                    text-xs font-semibold
+                                    shrink-0">
 
-                {{ strtoupper(substr(trim($business->company_name), 0, 1)) }}
+                            {{ strtoupper(substr(trim($business->company_name), 0, 1)) }}
 
-            </span>
+                        </span>
 
-            {{-- Company name --}}
-            <span class="max-w-[220px] truncate">
-                {{ $business->company_name }}
-            </span>
+                        {{-- Company name --}}
+                        <span class="max-w-[220px] truncate">
+                            {{ $business->company_name }}
+                        </span>
 
-            {{-- Details indicator --}}
-            @if($hasDetails)
-                <span class="w-2 h-2 rounded-full bg-green-500"></span>
-            @endif
+                        {{-- Details indicator --}}
+                        @if($hasDetails)
+                            <span class="w-2 h-2 rounded-full bg-green-500"></span>
+                        @endif
 
-        </a>
+                    </a>
 
-    @endforeach
+                @endforeach
 
-</div>
+            </div>
 
-<div class="sticky bottom-0 z-20 bg-white border-t border-gray-200 px-4 py-3">
+            <div class="sticky bottom-0 z-20 bg-white border-t border-gray-200 px-4 py-3">
 
-    <div class="flex items-center justify-between">
+                <div class="flex items-center justify-between">
 
-        <div class="text-sm text-gray-500">
-            Showing
-            <span class="font-medium text-gray-700">
-                {{ $getrawdata->firstItem() }}
-            </span>
-            –
-            <span class="font-medium text-gray-700">
-                {{ $getrawdata->lastItem() }}
-            </span>
-            of
-            <span class="font-medium text-gray-700">
-                {{ $getrawdata->total() }}
-            </span>
-        </div>
+                    <div class="text-sm text-gray-500">
+                        Showing
+                        <span class="font-medium text-gray-700">
+                            {{ $getrawdata->firstItem() }}
+                        </span>
+                        –
+                        <span class="font-medium text-gray-700">
+                            {{ $getrawdata->lastItem() }}
+                        </span>
+                        of
+                        <span class="font-medium text-gray-700">
+                            {{ $getrawdata->total() }}
+                        </span>
+                    </div>
 
-        <div>
-            {{ $getrawdata->links() }}
-        </div>
+                    <div>
+                        {{ $getrawdata->links() }}
+                    </div>
 
-    </div>
+                </div>
 
-</div>
-
+            </div>
 
         @elseif($board == 'hot')
         
@@ -3200,7 +3198,8 @@
             
                 </div>
             </div>
-
+        @elseif($board == 'show-details')
+         <livewire:admin-details-component />
     @else
      
     @endif
