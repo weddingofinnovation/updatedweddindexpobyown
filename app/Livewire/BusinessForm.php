@@ -141,6 +141,7 @@ class BusinessForm extends Component
             if ($lead) {
                 $lead->company_name = $this->company ? trim($this->company) : null;
                 $lead->category = trim($this->intent . ' - ' . $this->category);
+                $lead->intent = trim($this->intent);
                 $lead->notes = $this->notes ? trim($this->notes) : null;
                 $lead->save();
             }
