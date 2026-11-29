@@ -3199,7 +3199,7 @@
                 </div>
             </div>
         @elseif($board == 'show-details')
-         <livewire:admin-details-component />
+         <livewire:admin.admin-details-component />
     @else
      
     @endif
