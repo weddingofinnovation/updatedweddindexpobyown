@@ -96,7 +96,7 @@
         <span class="inline-block border border-[#D4AF37]/50 bg-black/50 px-3.5 py-1 text-[10px] sm:text-xs font-black uppercase tracking-[0.2em] text-[#D4AF37]">
             05 – 07 March 2027 • Yashobhoomi (IICC), New Delhi
         </span>
-        <h2 class="mt-3 text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-white leading-tight max-w-3xl mx-auto">
+        <h2 class="mt-3 text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-black leading-tight max-w-3xl mx-auto">
             Wedding India Expo 2027: The Inspiration That Drives Your Business
         </h2>
     </div>
@@ -251,7 +251,7 @@
         <span class="inline-block border border-[#D4AF37]/50 bg-black/50 px-3.5 py-1 text-[10px] sm:text-xs font-black uppercase tracking-[0.2em] text-[#D4AF37]">
             05 – 07 March 2027 • Yashobhoomi (IICC), New Delhi
         </span>
-        <h2 class="mt-3 text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-white leading-tight max-w-3xl mx-auto">
+        <h2 class="mt-3 text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-black leading-tight max-w-3xl mx-auto">
             Wedding India Expo 2027: The Inspiration That Drives Your Business
         </h2>
     </div>
