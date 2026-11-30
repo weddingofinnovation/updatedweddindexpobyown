@@ -40,7 +40,7 @@
                 </a>
     
                 <a
-                    href="https://register.globalfintechfest.com"
+                    href="{{route('form.lead')}}"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="inline-flex items-center justify-center

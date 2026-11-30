@@ -58,13 +58,13 @@ Route::get('/exhibitor/{board}', ExhibitorComponent::class)->name('exhibitor.ser
 Route::get('/key_highlights/{board}', HighlightComponent::class)->name('hightlights.promo');
 
 Route::get('/wedding-venues-planners/{board}', CommunityComponent::class)->name('community.promo');
-Route::get('/wedding-india-award/{board}', WeddingindiaawardComponent::class)->name('WeddingIndiaAward.promo');
-Route::get('/global-wedding-catering-marketplace/{board}', CatererComponent::class)->name('Caterer.promo');
+Route::get('/wedding-india-award/{board}', WeddingindiaawardComponent::class)->name('weddingIndiaAward.promo');
+Route::get('/global-wedding-catering-marketplace/{board}', CatererComponent::class)->name('caterer.promo');
 
 
 Route::get('/media_centre/{board}', MediaComponent::class)->name('media.advertise');
 
-Route::get('/exhibitor', Businessform::class)->name('form.lead');
+Route::get('/exhibit-with-us', Businessform::class)->name('form.lead');
 Route::get('/detailo', ExpoForm::class)->name('form.exhibitor');
 
 // Route::view('dashboard', 'dashboard')
