@@ -11,8 +11,8 @@
 
     @php
         $metaTitle = $meta['title'] ?? "Wedding India Expo 2027 | India's International Destination Wedding Exhibition | 5–7 March 2027 | Yashobhoomi Delhi, India";
-        $metaDescription = $meta['description'] ?? "Wedding India Expo 2027 is India's leading international destination wedding exhibition held from 5–7 March 2027 at Yashobhoomi (IICC), New Delhi, India. Meet 500+ wedding brands, planners, luxury venues, bridal designers, decorators, caterers, photographers, and wedding technology providers.";
-        $metaImage = $meta['image'] ?? asset('images/wedding-india-expo-2027.jpg');
+        $metaDescription = $meta['description'] ?? "Wedding India Expo 2027 is India's first leading international destination wedding exhibition held from 5–7 March 2027 at Yashobhoomi (IICC), New Delhi, India. Meet 500+ wedding brands, planners, luxury venues, bridal designers, decorators, caterers, photographers, and wedding technology providers.";
+        $metaImage = $meta['image'] ?? asset('public/wedding_india.svg');
         $metaUrl = $meta['url'] ?? url()->current();
     @endphp
 
