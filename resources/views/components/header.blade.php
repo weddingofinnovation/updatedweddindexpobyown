@@ -273,7 +273,7 @@
                                     Wedding Planner & Wedding Designer Privaleges 
                                 </a>
 
-                                <a href="{{route('Caterer.promo', ['board'=> 'wedding-caterer'])}}" class="block text-gray-700 hover:text-red-600">
+                                <a href="{{route('caterer.promo', ['board'=> 'wedding-caterer'])}}" class="block text-gray-700 hover:text-red-600">
                                     Dinning Catering Experience
                                 </a>
 
@@ -540,7 +540,7 @@
                                     Hosted Buyer Meeting
                                 </a>
 
-                                <a href="{{route('Caterer.promo', ['board'=> 'wedding-caterer'])}}" class="block text-gray-700 hover:text-red-600">
+                                <a href="{{route('caterer.promo', ['board'=> 'wedding-caterer'])}}" class="block text-gray-700 hover:text-red-600">
                                     Dinning Catering Experience 
                                 </a>
                                
@@ -643,7 +643,7 @@
                 <div class="absolute -bottom-2 left-0 w-0 h-[2px] bg-[#ED8B00] transition-all duration-200 group-hover:w-full"></div>
             </a>            
 
-            <a class="text-[14px] font-black  uppercase tracking-wider text-gray-900 hover:text-[#ED8B00] transition-colors relative py-1 group" href="{{route('Caterer.promo', ['board'=> 'wedding-caterer'])}}">
+            <a class="text-[14px] font-black  uppercase tracking-wider text-gray-900 hover:text-[#ED8B00] transition-colors relative py-1 group" href="{{route('caterer.promo', ['board'=> 'wedding-caterer'])}}">
                 <small>100 Cr</small> <br>Wedd Caterer
                 <div class="absolute -bottom-2 left-0 w-0 h-[2px] bg-[#ED8B00] transition-all duration-200 group-hover:w-full"></div>
              </a>
@@ -734,7 +734,7 @@
 
                     <span class="text-[10px] font-black uppercase tracking-widest text-[#9E1B1B] mt-2">Show Privileges</span>
                     <a href="{{ route('visitor.details', ['board' => 'wedding-planner-community']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Wedding Planner & Designer Privileges</a>
-                    <a href="{{ route('Caterer.promo', ['board' => 'wedding-caterer']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Dining & Catering Experience</a>
+                    <a href="{{ route('caterer.promo', ['board' => 'wedding-caterer']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Dining & Catering Experience</a>
                     <a href="{{ route('visitor.details', ['board' => 'promote-your-business']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Promote Your Brand & Products</a>
                     <a href="{{ route('visitor.details', ['board' => 'join-community']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Join Community</a>
                     <a href="{{ route('visitor.details', ['board' => 'join-wedding-roadshows-community']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Join Regional Roadshows</a>
@@ -767,7 +767,7 @@
 
                     <span class="text-[10px] font-black uppercase tracking-widest text-[#9E1B1B] mt-2">Privileges</span>
                     <a href="{{ route('HostedBuyerProgram.intro', ['board' => 'hosted-buyer-meeting']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Hosted Buyer Meeting</a>
-                    <a href="{{ route('Caterer.promo', ['board' => 'wedding-caterer']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Dining & Catering Experience</a>
+                    <a href="{{ route('caterer.promo', ['board' => 'wedding-caterer']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Dining & Catering Experience</a>
                     <a href="{{ route('exhibitor.service', ['board' => 'founding-partner']) }}" class="text-gray-700 hover:text-[#9E1B1B] text-sm font-semibold">Founding Partner</a>
                 </div>
             </details>
@@ -783,7 +783,7 @@
                 <span class="text-[10px] font-bold uppercase tracking-wider text-[#9E1B1B]">Nominate</span>
             </a>
 
-            <a href="{{ route('Caterer.promo', ['board' => 'wedding-caterer']) }}" class="flex items-center justify-between border-b border-black/10 py-3 text-[14px] font-black uppercase tracking-wider text-gray-900 hover:text-[#9E1B1B]">
+            <a href="{{ route('caterer.promo', ['board' => 'wedding-caterer']) }}" class="flex items-center justify-between border-b border-black/10 py-3 text-[14px] font-black uppercase tracking-wider text-gray-900 hover:text-[#9E1B1B]">
                 <span>Wedd Caterer</span>
                 <span class="text-[10px] font-bold uppercase tracking-wider text-[#9E1B1B]">100 Cr</span>
             </a>
