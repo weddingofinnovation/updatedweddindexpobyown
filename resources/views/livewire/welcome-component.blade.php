@@ -7,6 +7,171 @@
 
         <div class="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-[88px] pt-10 sm:pt-14 lg:pt-16 text-center">
             <span class="inline-block border border-[#D4AF37]/50 bg-black/50 px-3.5 py-1 text-[10px] sm:text-xs font-black uppercase tracking-[0.2em] text-[#D4AF37]">
+                The Inspiration That Drives Your Business
+            </span>
+            <h2 class="mt-3 text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-white leading-tight max-w-3xl mx-auto">
+                How India Is Becoming <br>
+                The World’s #1 Destination For ₹100 Cr Weddings.
+            </h2>
+        </div>
+
+        <!-- 4-Card Responsive Grid -->
+        <div class="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-[88px] mt-8 sm:mt-10 lg:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-7">
+
+            <!-- Card 1: Exhibit -->
+            <a
+                href="{{ route('exhibitor.service', ['board' => 'exhibit-with-us']) }}"
+                class="group relative flex flex-col justify-between bg-[#0A0A0A] border-t-4 border-[#D4AF37] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#9E1B1B] hover:bg-[#121212] rounded-none"
+            >
+                <div>
+                    <div class="flex items-center justify-between">
+                        <div class="relative flex h-14 w-14 items-center justify-center border border-[#D4AF37]/50 bg-gradient-to-br from-[#D4AF37]/20 via-[#9E1B1B]/15 to-transparent text-[#D4AF37] shadow-inner transition-all duration-300 group-hover:border-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-[#0A0A0A]">
+                            <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M4 21V8l8-5 8 5v13" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 21v-6h6v6M9 11h6" />
+                            </svg>
+                            <span class="absolute -bottom-1 -right-1 h-2.5 w-2.5 bg-[#9E1B1B] border border-[#D4AF37]"></span>
+                        </div>
+                        <span class="text-[10px] font-mono uppercase tracking-widest text-neutral-400">01 / BOOTH</span>
+                    </div>
+
+                    <h3 class="mt-6 text-lg sm:text-xl font-black leading-snug tracking-tight text-white group-hover:text-[#D4AF37] transition-colors">
+                        I Want to Exhibit at Wedding India Expo 2027
+                    </h3>
+                    <p class="mt-2.5 text-xs sm:text-sm text-neutral-400 leading-relaxed">
+                        Book 18–36 sqm turnkey or bare exhibition space and meet 500+ destination wedding buyers.
+                    </p>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
+                    <span class="text-[11px] font-black uppercase tracking-wider text-[#D4AF37]">Book a Stand</span>
+                    <span class="flex h-9 w-9 items-center justify-center bg-white text-[#0A0A0A] group-hover:bg-[#9E1B1B] group-hover:text-white transition-all duration-300 rounded-none">
+                        <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                        </svg>
+                    </span>
+                </div>
+            </a>
+
+            <!-- Card 2: What is Wedding India Expo 2027? -->
+            <a
+                href="{{ route('event.intro', ['board' => 'about']) }}"
+                class="group relative flex flex-col justify-between bg-[#0A0A0A] border-t-4 border-[#9E1B1B] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#D4AF37] hover:bg-[#121212] rounded-none"
+            >
+                <div>
+                    <div class="flex items-center justify-between">
+                        <div class="relative flex h-14 w-14 items-center justify-center border border-[#D4AF37]/50 bg-gradient-to-br from-[#9E1B1B]/30 via-[#D4AF37]/10 to-transparent text-[#D4AF37] shadow-inner transition-all duration-300 group-hover:border-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-[#0A0A0A]">
+                            <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.6 5.4L20.5 9.3l-4.25 4.14 1 5.86L12 16.5l-5.25 2.8 1-5.86L3.5 9.3l5.9-.9L12 3z" />
+                                <circle cx="12" cy="11.5" r="1.5" fill="currentColor" />
+                            </svg>
+                            <span class="absolute -bottom-1 -right-1 h-2.5 w-2.5 bg-[#D4AF37] border border-[#0A0A0A]"></span>
+                        </div>
+                        <span class="text-[10px] font-mono uppercase tracking-widest text-neutral-400">02 / OVERVIEW</span>
+                    </div>
+
+                    <h3 class="mt-6 text-lg sm:text-xl font-black leading-snug tracking-tight text-white group-hover:text-[#D4AF37] transition-colors">
+                        What is Wedding India Expo 2027?
+                    </h3>
+                    <p class="mt-2.5 text-xs sm:text-sm text-neutral-400 leading-relaxed">
+                        Explore 6 co-located pavilions covering couture, ₹100 Cr catering, gifting, cinema, bar &amp; venues.
+                    </p>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
+                    <span class="text-[11px] font-black uppercase tracking-wider text-[#D4AF37]">Explore Show</span>
+                    <span class="flex h-9 w-9 items-center justify-center bg-white text-[#0A0A0A] group-hover:bg-[#9E1B1B] group-hover:text-white transition-all duration-300 rounded-none">
+                        <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                        </svg>
+                    </span>
+                </div>
+            </a>
+
+            <!-- Card 3: Sponsor -->
+            <a
+                href="{{ route('exhibitor.service', ['board' => 'advertising-sponsorship']) }}"
+                class="group relative flex flex-col justify-between bg-[#0A0A0A] border-t-4 border-[#D4AF37] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#9E1B1B] hover:bg-[#121212] rounded-none"
+            >
+                <div>
+                    <div class="flex items-center justify-between">
+                        <div class="relative flex h-14 w-14 items-center justify-center border border-[#D4AF37]/50 bg-gradient-to-br from-[#D4AF37]/20 via-[#9E1B1B]/15 to-transparent text-[#D4AF37] shadow-inner transition-all duration-300 group-hover:border-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-[#0A0A0A]">
+                            <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M20.5 7.5l1.5-1M20.5 18.5l1.5 1" />
+                            </svg>
+                            <span class="absolute -bottom-1 -right-1 h-2.5 w-2.5 bg-[#9E1B1B] border border-[#D4AF37]"></span>
+                        </div>
+                        <span class="text-[10px] font-mono uppercase tracking-widest text-neutral-400">03 / BRANDING</span>
+                    </div>
+
+                    <h3 class="mt-6 text-lg sm:text-xl font-black leading-snug tracking-tight text-white group-hover:text-[#D4AF37] transition-colors">
+                        Sponsor Wedding India Expo 2027
+                    </h3>
+                    <p class="mt-2.5 text-xs sm:text-sm text-neutral-400 leading-relaxed">
+                        Amplify visibility with Title Sponsorships, Wedding India TV podcasts, Awards &amp; VIP branding.
+                    </p>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
+                    <span class="text-[11px] font-black uppercase tracking-wider text-[#D4AF37]">View Packages</span>
+                    <span class="flex h-9 w-9 items-center justify-center bg-white text-[#0A0A0A] group-hover:bg-[#9E1B1B] group-hover:text-white transition-all duration-300 rounded-none">
+                        <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                        </svg>
+                    </span>
+                </div>
+            </a>
+
+            <!-- Card 4: Attend -->
+            <a
+                href="{{ route('visitor.details', ['board' => 'tickets-registration']) }}"
+                class="group relative flex flex-col justify-between bg-[#0A0A0A] border-t-4 border-[#9E1B1B] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#D4AF37] hover:bg-[#121212] rounded-none"
+            >
+                <div>
+                    <div class="flex items-center justify-between">
+                        <div class="relative flex h-14 w-14 items-center justify-center border border-[#D4AF37]/50 bg-gradient-to-br from-[#9E1B1B]/30 via-[#D4AF37]/10 to-transparent text-[#D4AF37] shadow-inner transition-all duration-300 group-hover:border-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-[#0A0A0A]">
+                            <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 7a2 2 0 012-2h12a2 2 0 012 2v2a2 2 0 100 4v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2a2 2 0 100-4V7z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v8M9 11h6" />
+                            </svg>
+                            <span class="absolute -bottom-1 -right-1 h-2.5 w-2.5 bg-[#D4AF37] border border-[#0A0A0A]"></span>
+                        </div>
+                        <span class="text-[10px] font-mono uppercase tracking-widest text-neutral-400">04 / PASSES</span>
+                    </div>
+
+                    <h3 class="mt-6 text-lg sm:text-xl font-black leading-snug tracking-tight text-white group-hover:text-[#D4AF37] transition-colors">
+                        Attend Wedding India Expo 2027
+                    </h3>
+                    <p class="mt-2.5 text-xs sm:text-sm text-neutral-400 leading-relaxed">
+                        Register for Trade Passes, Hosted Buyer 1-on-1 meetings, and exclusive planner privileges.
+                    </p>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
+                    <span class="text-[11px] font-black uppercase tracking-wider text-[#D4AF37]">Register Now</span>
+                    <span class="flex h-9 w-9 items-center justify-center bg-white text-[#0A0A0A] group-hover:bg-[#9E1B1B] group-hover:text-white transition-all duration-300 rounded-none">
+                        <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                        </svg>
+                    </span>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+  
+    <section class="relative overflow-hidden bg-white mb-16 sm:mb-24 lg:mb-36">
+        <!-- Angled High-Contrast Crimson & Jet-Black Backdrop -->
+        <div
+            class="absolute inset-x-0 top-0 h-[260px] sm:h-[310px] lg:h-[340px]"
+            style="clip-path: polygon(0 0, 100% 0, 100% 72%, 0 100%); background: linear-gradient(135deg, #0A0A0A 0%, #5F0C27 52%, #9E1B1B 100%);">
+        </div>
+
+        <!-- Section Header -->
+        <div class="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-[88px] pt-10 sm:pt-14 lg:pt-16 text-center">
+            <span class="inline-block border border-[#D4AF37]/50 bg-black/50 px-3.5 py-1 text-[10px] sm:text-xs font-black uppercase tracking-[0.2em] text-[#D4AF37]">
                 05 – 07 March 2027 • Yashobhoomi (IICC), New Delhi
             </span>
             <h2 class="mt-3 text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-black leading-tight max-w-3xl mx-auto">
@@ -14,391 +179,9 @@
             </h2>
         </div>
 
-        <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4 px-6 lg:px-[88px] max-w-[1440px] mx-auto relative z-10">
-
-            <div class="relative z-20 mt-12 rounded-md bg-black p-8 text-white">
-                <div class="text-4xl">
-                    ♙
-                </div>
-
-                <h3 class="mt-6 text-xl font-bold">
-                    I want to Exhibit Wedding India Expo 2027
-                </h3>
-
-                <div class="mt-4 flex justify-end">
-                    <span class="flex h-8 w-8 items-center justify-center rounded-full bg-white text-black">
-                        →
-                    </span>
-                </div>
-            </div>
-
-            <div class="relative z-20 mt-12 rounded-md bg-black p-8 text-white">
-                <div class="text-4xl">
-                    ♙
-                </div>
-
-                <h3 class="mt-6 text-xl font-bold">
-                  What is Wedding India Expo 2027?
-                </h3>
-
-                <div class="mt-4 flex justify-end">
-                    <span class="flex h-8 w-8 items-center justify-center rounded-full bg-white text-black">
-                        →
-                    </span>
-                </div>
-            </div>
-
-            <div class="relative z-20 mt-12 rounded-md bg-black p-8 text-white">
-                <div class="text-4xl">
-                    ♙
-                </div>
-
-                <h3 class="mt-6 text-xl font-bold">
-                    Sponsor Wedding India Expo 2027
-                </h3>
-
-                <div class="mt-4 flex justify-end">
-                    <span class="flex h-8 w-8 items-center justify-center rounded-full bg-white text-black">
-                        →
-                    </span>
-                </div>
-            </div>
-
-            <div class="relative z-20 mt-12 rounded-md bg-black p-8 text-white">
-                <div class="text-4xl">
-                    ♙
-                </div>
-
-                <h3 class="mt-6 text-xl font-bold">
-                    Attend Wedding India Expo 2027
-                </h3>
-
-                <div class="mt-4 flex justify-end">
-                    <span class="flex h-8 w-8 items-center justify-center rounded-full bg-white text-black">
-                        →
-                    </span>
-                </div>
-            </div>
-        </div>
+        
     </section>
 
-    <section class="relative overflow-hidden bg-white mb-16 sm:mb-24 lg:mb-36">
-    <!-- Angled High-Contrast Crimson & Jet-Black Backdrop -->
-    <div
-        class="absolute inset-x-0 top-0 h-[260px] sm:h-[310px] lg:h-[340px]"
-        style="clip-path: polygon(0 0, 100% 0, 100% 72%, 0 100%); background: linear-gradient(135deg, #0A0A0A 0%, #5F0C27 52%, #9E1B1B 100%);">
-    </div>
-
-    <!-- Section Header -->
-    <div class="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-[88px] pt-10 sm:pt-14 lg:pt-16 text-center">
-        <span class="inline-block border border-[#D4AF37]/50 bg-black/50 px-3.5 py-1 text-[10px] sm:text-xs font-black uppercase tracking-[0.2em] text-[#D4AF37]">
-            05 – 07 March 2027 • Yashobhoomi (IICC), New Delhi
-        </span>
-        <h2 class="mt-3 text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-black leading-tight max-w-3xl mx-auto">
-            Wedding India Expo 2027: The Inspiration That Drives Your Business
-        </h2>
-    </div>
-
-    <!-- 4-Card Responsive Grid (1 col mobile, 2 col tablet, 4 col desktop) -->
-    <div class="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-[88px] mt-8 sm:mt-10 lg:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-7">
-
-        <!-- Card 1: Exhibit -->
-        <a
-            href="{{ route('exhibitor.service', ['board' => 'exhibit-with-us']) }}"
-            class="group relative flex flex-col justify-between bg-[#0A0A0A] border-t-4 border-[#D4AF37] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#9E1B1B] hover:bg-[#121212] rounded-none"
-        >
-            <div>
-                <div class="flex items-center justify-between">
-                    <span class="w-11 h-11 flex items-center justify-center border border-[#D4AF37]/40 bg-white/5 text-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-[#0A0A0A] transition-colors">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M4 21V7l8-4 8 4v14M9 21v-6h6v6" />
-                        </svg>
-                    </span>
-                    <span class="text-[10px] font-mono uppercase tracking-widest text-neutral-400">01 / BOOTH</span>
-                </div>
-
-                <h3 class="mt-6 text-lg sm:text-xl font-black leading-snug tracking-tight text-white group-hover:text-[#D4AF37] transition-colors">
-                    I Want to Exhibit at Wedding India Expo 2027
-                </h3>
-                <p class="mt-2.5 text-xs sm:text-sm text-neutral-400 leading-relaxed">
-                    Book 18–36 sqm turnkey or bare exhibition space and meet 500+ destination wedding buyers.
-                </p>
-            </div>
-
-            <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-                <span class="text-[11px] font-black uppercase tracking-wider text-[#D4AF37]">Book a Stand</span>
-                <span class="flex h-9 w-9 items-center justify-center bg-white text-[#0A0A0A] group-hover:bg-[#9E1B1B] group-hover:text-white transition-all duration-300 rounded-none">
-                    <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
-                    </svg>
-                </span>
-            </div>
-        </a>
-
-        <!-- Card 2: About the Expo -->
-        <a
-            href="{{ route('event.intro', ['board' => 'about']) }}"
-            class="group relative flex flex-col justify-between bg-[#0A0A0A] border-t-4 border-[#9E1B1B] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#D4AF37] hover:bg-[#121212] rounded-none"
-        >
-            <div>
-                <div class="flex items-center justify-between">
-                    <span class="w-11 h-11 flex items-center justify-center border border-[#D4AF37]/40 bg-white/5 text-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-[#0A0A0A] transition-colors">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-                        </svg>
-                    </span>
-                    <span class="text-[10px] font-mono uppercase tracking-widest text-neutral-400">02 / OVERVIEW</span>
-                </div>
-
-                <h3 class="mt-6 text-lg sm:text-xl font-black leading-snug tracking-tight text-white group-hover:text-[#D4AF37] transition-colors">
-                    What is Wedding India Expo 2027?
-                </h3>
-                <p class="mt-2.5 text-xs sm:text-sm text-neutral-400 leading-relaxed">
-                    Explore 6 co-located pavilions covering couture, ₹100 Cr catering, gifting, cinema, bar &amp; venues.
-                </p>
-            </div>
-
-            <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-                <span class="text-[11px] font-black uppercase tracking-wider text-[#D4AF37]">Explore Show</span>
-                <span class="flex h-9 w-9 items-center justify-center bg-white text-[#0A0A0A] group-hover:bg-[#9E1B1B] group-hover:text-white transition-all duration-300 rounded-none">
-                    <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
-                    </svg>
-                </span>
-            </div>
-        </a>
-
-        <!-- Card 3: Sponsor -->
-        <a
-            href="{{ route('exhibitor.service', ['board' => 'advertising-sponsorship']) }}"
-            class="group relative flex flex-col justify-between bg-[#0A0A0A] border-t-4 border-[#D4AF37] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#9E1B1B] hover:bg-[#121212] rounded-none"
-        >
-            <div>
-                <div class="flex items-center justify-between">
-                    <span class="w-11 h-11 flex items-center justify-center border border-[#D4AF37]/40 bg-white/5 text-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-[#0A0A0A] transition-colors">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z" />
-                        </svg>
-                    </span>
-                    <span class="text-[10px] font-mono uppercase tracking-widest text-neutral-400">03 / BRANDING</span>
-                </div>
-
-                <h3 class="mt-6 text-lg sm:text-xl font-black leading-snug tracking-tight text-white group-hover:text-[#D4AF37] transition-colors">
-                    Sponsor Wedding India Expo 2027
-                </h3>
-                <p class="mt-2.5 text-xs sm:text-sm text-neutral-400 leading-relaxed">
-                    Amplify visibility with Title Sponsorships, Wedding India TV podcasts, Awards &amp; VIP branding.
-                </p>
-            </div>
-
-            <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-                <span class="text-[11px] font-black uppercase tracking-wider text-[#D4AF37]">View Packages</span>
-                <span class="flex h-9 w-9 items-center justify-center bg-white text-[#0A0A0A] group-hover:bg-[#9E1B1B] group-hover:text-white transition-all duration-300 rounded-none">
-                    <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
-                    </svg>
-                </span>
-            </div>
-        </a>
-
-        <!-- Card 4: Attend -->
-        <a
-            href="{{ route('visitor.details', ['board' => 'tickets-registration']) }}"
-            class="group relative flex flex-col justify-between bg-[#0A0A0A] border-t-4 border-[#9E1B1B] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#D4AF37] hover:bg-[#121212] rounded-none"
-        >
-            <div>
-                <div class="flex items-center justify-between">
-                    <span class="w-11 h-11 flex items-center justify-center border border-[#D4AF37]/40 bg-white/5 text-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-[#0A0A0A] transition-colors">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 5v2m0 4v2m0 4v2M5 5a2 2 0 00-2 2v3a2 2 0 110 4v3a2 2 0 002 2h14a2 2 0 002-2v-3a2 2 0 110-4V7a2 2 0 00-2-2H5z" />
-                        </svg>
-                    </span>
-                    <span class="text-[10px] font-mono uppercase tracking-widest text-neutral-400">04 / PASSES</span>
-                </div>
-
-                <h3 class="mt-6 text-lg sm:text-xl font-black leading-snug tracking-tight text-white group-hover:text-[#D4AF37] transition-colors">
-                    Attend Wedding India Expo 2027
-                </h3>
-                <p class="mt-2.5 text-xs sm:text-sm text-neutral-400 leading-relaxed">
-                    Register for Trade Passes, Hosted Buyer 1-on-1 meetings, and exclusive planner privileges.
-                </p>
-            </div>
-
-            <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-                <span class="text-[11px] font-black uppercase tracking-wider text-[#D4AF37]">Register Now</span>
-                <span class="flex h-9 w-9 items-center justify-center bg-white text-[#0A0A0A] group-hover:bg-[#9E1B1B] group-hover:text-white transition-all duration-300 rounded-none">
-                    <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
-                    </svg>
-                </span>
-            </div>
-        </a>
-
-    </div>
-</section>
-
-<section class="relative overflow-hidden bg-white mb-16 sm:mb-24 lg:mb-36">
-    <!-- Angled High-Contrast Crimson & Jet-Black Backdrop -->
-    <div
-        class="absolute inset-x-0 top-0 h-[260px] sm:h-[310px] lg:h-[340px]"
-        style="clip-path: polygon(0 0, 100% 0, 100% 72%, 0 100%); background: linear-gradient(135deg, #0A0A0A 0%, #5F0C27 52%, #9E1B1B 100%);">
-    </div>
-
-    <!-- Section Header -->
-    <div class="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-[88px] pt-10 sm:pt-14 lg:pt-16 text-center">
-        <span class="inline-block border border-[#D4AF37]/50 bg-black/50 px-3.5 py-1 text-[10px] sm:text-xs font-black uppercase tracking-[0.2em] text-[#D4AF37]">
-            05 – 07 March 2027 • Yashobhoomi (IICC), New Delhi
-        </span>
-        <h2 class="mt-3 text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-black leading-tight max-w-3xl mx-auto">
-            Wedding India Expo 2027: The Inspiration That Drives Your Business
-        </h2>
-    </div>
-
-    <!-- 4-Card Responsive Grid -->
-    <div class="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-[88px] mt-8 sm:mt-10 lg:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-7">
-
-        <!-- Card 1: Exhibit -->
-        <a
-            href="{{ route('exhibitor.service', ['board' => 'exhibit-with-us']) }}"
-            class="group relative flex flex-col justify-between bg-[#0A0A0A] border-t-4 border-[#D4AF37] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#9E1B1B] hover:bg-[#121212] rounded-none"
-        >
-            <div>
-                <div class="flex items-center justify-between">
-                    <div class="relative flex h-14 w-14 items-center justify-center border border-[#D4AF37]/50 bg-gradient-to-br from-[#D4AF37]/20 via-[#9E1B1B]/15 to-transparent text-[#D4AF37] shadow-inner transition-all duration-300 group-hover:border-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-[#0A0A0A]">
-                        <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M4 21V8l8-5 8 5v13" />
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 21v-6h6v6M9 11h6" />
-                        </svg>
-                        <span class="absolute -bottom-1 -right-1 h-2.5 w-2.5 bg-[#9E1B1B] border border-[#D4AF37]"></span>
-                    </div>
-                    <span class="text-[10px] font-mono uppercase tracking-widest text-neutral-400">01 / BOOTH</span>
-                </div>
-
-                <h3 class="mt-6 text-lg sm:text-xl font-black leading-snug tracking-tight text-white group-hover:text-[#D4AF37] transition-colors">
-                    I Want to Exhibit at Wedding India Expo 2027
-                </h3>
-                <p class="mt-2.5 text-xs sm:text-sm text-neutral-400 leading-relaxed">
-                    Book 18–36 sqm turnkey or bare exhibition space and meet 500+ destination wedding buyers.
-                </p>
-            </div>
-
-            <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-                <span class="text-[11px] font-black uppercase tracking-wider text-[#D4AF37]">Book a Stand</span>
-                <span class="flex h-9 w-9 items-center justify-center bg-white text-[#0A0A0A] group-hover:bg-[#9E1B1B] group-hover:text-white transition-all duration-300 rounded-none">
-                    <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
-                    </svg>
-                </span>
-            </div>
-        </a>
-
-        <!-- Card 2: What is Wedding India Expo 2027? -->
-        <a
-            href="{{ route('event.intro', ['board' => 'about']) }}"
-            class="group relative flex flex-col justify-between bg-[#0A0A0A] border-t-4 border-[#9E1B1B] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#D4AF37] hover:bg-[#121212] rounded-none"
-        >
-            <div>
-                <div class="flex items-center justify-between">
-                    <div class="relative flex h-14 w-14 items-center justify-center border border-[#D4AF37]/50 bg-gradient-to-br from-[#9E1B1B]/30 via-[#D4AF37]/10 to-transparent text-[#D4AF37] shadow-inner transition-all duration-300 group-hover:border-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-[#0A0A0A]">
-                        <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.6 5.4L20.5 9.3l-4.25 4.14 1 5.86L12 16.5l-5.25 2.8 1-5.86L3.5 9.3l5.9-.9L12 3z" />
-                            <circle cx="12" cy="11.5" r="1.5" fill="currentColor" />
-                        </svg>
-                        <span class="absolute -bottom-1 -right-1 h-2.5 w-2.5 bg-[#D4AF37] border border-[#0A0A0A]"></span>
-                    </div>
-                    <span class="text-[10px] font-mono uppercase tracking-widest text-neutral-400">02 / OVERVIEW</span>
-                </div>
-
-                <h3 class="mt-6 text-lg sm:text-xl font-black leading-snug tracking-tight text-white group-hover:text-[#D4AF37] transition-colors">
-                    What is Wedding India Expo 2027?
-                </h3>
-                <p class="mt-2.5 text-xs sm:text-sm text-neutral-400 leading-relaxed">
-                    Explore 6 co-located pavilions covering couture, ₹100 Cr catering, gifting, cinema, bar &amp; venues.
-                </p>
-            </div>
-
-            <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-                <span class="text-[11px] font-black uppercase tracking-wider text-[#D4AF37]">Explore Show</span>
-                <span class="flex h-9 w-9 items-center justify-center bg-white text-[#0A0A0A] group-hover:bg-[#9E1B1B] group-hover:text-white transition-all duration-300 rounded-none">
-                    <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
-                    </svg>
-                </span>
-            </div>
-        </a>
-
-        <!-- Card 3: Sponsor -->
-        <a
-            href="{{ route('exhibitor.service', ['board' => 'advertising-sponsorship']) }}"
-            class="group relative flex flex-col justify-between bg-[#0A0A0A] border-t-4 border-[#D4AF37] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#9E1B1B] hover:bg-[#121212] rounded-none"
-        >
-            <div>
-                <div class="flex items-center justify-between">
-                    <div class="relative flex h-14 w-14 items-center justify-center border border-[#D4AF37]/50 bg-gradient-to-br from-[#D4AF37]/20 via-[#9E1B1B]/15 to-transparent text-[#D4AF37] shadow-inner transition-all duration-300 group-hover:border-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-[#0A0A0A]">
-                        <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z" />
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M20.5 7.5l1.5-1M20.5 18.5l1.5 1" />
-                        </svg>
-                        <span class="absolute -bottom-1 -right-1 h-2.5 w-2.5 bg-[#9E1B1B] border border-[#D4AF37]"></span>
-                    </div>
-                    <span class="text-[10px] font-mono uppercase tracking-widest text-neutral-400">03 / BRANDING</span>
-                </div>
-
-                <h3 class="mt-6 text-lg sm:text-xl font-black leading-snug tracking-tight text-white group-hover:text-[#D4AF37] transition-colors">
-                    Sponsor Wedding India Expo 2027
-                </h3>
-                <p class="mt-2.5 text-xs sm:text-sm text-neutral-400 leading-relaxed">
-                    Amplify visibility with Title Sponsorships, Wedding India TV podcasts, Awards &amp; VIP branding.
-                </p>
-            </div>
-
-            <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-                <span class="text-[11px] font-black uppercase tracking-wider text-[#D4AF37]">View Packages</span>
-                <span class="flex h-9 w-9 items-center justify-center bg-white text-[#0A0A0A] group-hover:bg-[#9E1B1B] group-hover:text-white transition-all duration-300 rounded-none">
-                    <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
-                    </svg>
-                </span>
-            </div>
-        </a>
-
-        <!-- Card 4: Attend -->
-        <a
-            href="{{ route('visitor.details', ['board' => 'tickets-registration']) }}"
-            class="group relative flex flex-col justify-between bg-[#0A0A0A] border-t-4 border-[#9E1B1B] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#D4AF37] hover:bg-[#121212] rounded-none"
-        >
-            <div>
-                <div class="flex items-center justify-between">
-                    <div class="relative flex h-14 w-14 items-center justify-center border border-[#D4AF37]/50 bg-gradient-to-br from-[#9E1B1B]/30 via-[#D4AF37]/10 to-transparent text-[#D4AF37] shadow-inner transition-all duration-300 group-hover:border-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-[#0A0A0A]">
-                        <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7a2 2 0 012-2h12a2 2 0 012 2v2a2 2 0 100 4v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2a2 2 0 100-4V7z" />
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v8M9 11h6" />
-                        </svg>
-                        <span class="absolute -bottom-1 -right-1 h-2.5 w-2.5 bg-[#D4AF37] border border-[#0A0A0A]"></span>
-                    </div>
-                    <span class="text-[10px] font-mono uppercase tracking-widest text-neutral-400">04 / PASSES</span>
-                </div>
-
-                <h3 class="mt-6 text-lg sm:text-xl font-black leading-snug tracking-tight text-white group-hover:text-[#D4AF37] transition-colors">
-                    Attend Wedding India Expo 2027
-                </h3>
-                <p class="mt-2.5 text-xs sm:text-sm text-neutral-400 leading-relaxed">
-                    Register for Trade Passes, Hosted Buyer 1-on-1 meetings, and exclusive planner privileges.
-                </p>
-            </div>
-
-            <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-                <span class="text-[11px] font-black uppercase tracking-wider text-[#D4AF37]">Register Now</span>
-                <span class="flex h-9 w-9 items-center justify-center bg-white text-[#0A0A0A] group-hover:bg-[#9E1B1B] group-hover:text-white transition-all duration-300 rounded-none">
-                    <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
-                    </svg>
-                </span>
-            </div>
-        </a>
-
-    </div>
-</section>
     <x-gastronomicleader />
 
     <section class="lg:px-[88px] px-6 max-w-[1440px] mx-auto lg:pt-[40px] lg:pb-[46px] py-10 relative theme-container overflow-hidden">
