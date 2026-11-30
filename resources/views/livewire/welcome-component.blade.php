@@ -3,17 +3,15 @@
     <x-topheader />
 
     <section class="relative overflow-hidden bg-white mb-[100px] lg:mb-[200px]">
-        <div
-            class="absolute inset-0 h-[300px]"
-            style="clip-path: polygon(0 0, 100% 0, 100% 68%, 0 100%); background:linear-gradient(135deg, #1B06C0 0%, #2208EB 50%, #2A15F5 100%);">
+        <div class="absolute inset-0 h-[300px]" style="clip-path: polygon(0 0, 100% 0, 100% 68%, 0 100%); background:linear-gradient(135deg, #1B06C0 0%, #2208EB 50%, #2A15F5 100%);"></div>
 
-        </div>
-        <div class="relative z-10 px-6 pt-100">
-
-            <h2 class="text-center text-3xl font-bold text-white">
-                Wedding India Expo 2027 : The Inspiration That Drives Your Business
+        <div class="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-[88px] pt-10 sm:pt-14 lg:pt-16 text-center">
+            <span class="inline-block border border-[#D4AF37]/50 bg-black/50 px-3.5 py-1 text-[10px] sm:text-xs font-black uppercase tracking-[0.2em] text-[#D4AF37]">
+                05 – 07 March 2027 • Yashobhoomi (IICC), New Delhi
+            </span>
+            <h2 class="mt-3 text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-black leading-tight max-w-3xl mx-auto">
+                Wedding India Expo 2027: The Inspiration That Drives Your Business
             </h2>
-
         </div>
 
         <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4 px-6 lg:px-[88px] max-w-[1440px] mx-auto relative z-10">
