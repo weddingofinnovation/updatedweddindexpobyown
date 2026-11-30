@@ -161,10 +161,15 @@
     </section>
 
     <section class="relative overflow-hidden bg-white mb-[100px] lg:mb-[200px]">
-    <div class="absolute inset-0 h-[300px]" style="clip-path: polygon(0 0, 100% 0, 100% 68%, 0 100%); background:linear-gradient(135deg, #1B06C0 0%, #2208EB 50%, #2A15F5 100%);"></div>
+    <!-- Angled Backdrop -->
+    <div
+        class="absolute inset-x-0 top-0 h-[300px]"
+        style="clip-path: polygon(0 0, 100% 0, 100% 68%, 0 100%); background: linear-gradient(135deg, #0A0A0A 0%, #5F0C27 52%, #9E1B1B 100%);">
+    </div>
 
+    <!-- Heading -->
     <div class="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-[88px] pt-10 sm:pt-14 lg:pt-16 text-center">
-        <span class="text-white inline-block border border-[#D4AF37]/50 bg-black px-3.5 py-1 text-[10px] sm:text-xs font-white uppercase tracking-[0.2em] text-[#D4AF37]">
+        <span class="inline-block border border-[#D4AF37]/50 bg-[#0A0A0A] px-3.5 py-1 text-[10px] sm:text-xs font-black uppercase tracking-[0.2em] text-[#D4AF37] rounded-none">
             The Inspiration That Drives Your Business
         </span>
         <h2 class="mt-3 text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-white leading-tight max-w-3xl mx-auto">
@@ -173,20 +178,20 @@
         </h2>
     </div>
 
-    <!-- Mobile Swipe Indicator -->
+    <!-- Mobile-Only Swipe Cue -->
     <div class="relative z-10 flex sm:hidden items-center justify-end px-4 mt-4">
-        <span class="text-[10px] font-black uppercase tracking-widest text-white/90">
-            Swipe All 4 Cards →
+        <span class="text-[10px] font-black uppercase tracking-widest text-[#D4AF37]">
+            Swipe Cards →
         </span>
     </div>
 
-    <!-- 4-Card Container: Horizontal Scroll on Mobile, Grid on Tablet/Desktop -->
-    <div class="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-[88px] mt-3 sm:mt-10 lg:mt-12 flex sm:grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-7 overflow-x-auto sm:overflow-visible snap-x snap-mandatory overscroll-x-contain pb-4 sm:pb-0">
+    <!-- Scroll ONLY on Mobile (< sm); Grid on Tablet & Desktop (sm+) -->
+    <div class="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-[88px] mt-3 sm:mt-10 lg:mt-12 flex flex-nowrap items-stretch overflow-x-auto sm:overflow-x-visible sm:grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-7 snap-x snap-mandatory overscroll-x-contain pb-4 sm:pb-0">
 
         <!-- Card 1: Exhibit -->
         <a
             href="{{ route('exhibitor.service', ['board' => 'exhibit-with-us']) }}"
-            class="group shrink-0 w-[82%] sm:w-auto snap-start relative flex flex-col justify-between bg-black border-t-4 border-[#D4AF37] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#9E1B1B] hover:bg-[#121212] rounded-none">
+            class="group shrink-0 w-[285px] sm:w-auto h-auto sm:h-full snap-start flex flex-col justify-between bg-[#0A0A0A] border-t-4 border-[#D4AF37] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#9E1B1B] hover:bg-[#121212] rounded-none">
             <div>
                 <div class="flex items-center justify-between">
                     <div class="relative flex h-14 w-14 items-center justify-center border border-[#D4AF37]/50 bg-gradient-to-br from-[#D4AF37]/20 via-[#9E1B1B]/15 to-transparent text-[#D4AF37] shadow-inner transition-all duration-300 group-hover:border-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-[#0A0A0A]">
@@ -220,7 +225,7 @@
         <!-- Card 2: What is Wedding India Expo 2027? -->
         <a
             href="{{ route('event.intro', ['board' => 'about']) }}"
-            class="group shrink-0 w-[82%] sm:w-auto snap-start relative flex flex-col justify-between bg-[#0A0A0A] border-t-4 border-[#9E1B1B] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#D4AF37] hover:bg-[#121212] rounded-none">
+            class="group shrink-0 w-[285px] sm:w-auto h-auto sm:h-full snap-start flex flex-col justify-between bg-[#0A0A0A] border-t-4 border-[#9E1B1B] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#D4AF37] hover:bg-[#121212] rounded-none">
             <div>
                 <div class="flex items-center justify-between">
                     <div class="relative flex h-14 w-14 items-center justify-center border border-[#D4AF37]/50 bg-gradient-to-br from-[#9E1B1B]/30 via-[#D4AF37]/10 to-transparent text-[#D4AF37] shadow-inner transition-all duration-300 group-hover:border-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-[#0A0A0A]">
@@ -254,7 +259,7 @@
         <!-- Card 3: Sponsor -->
         <a
             href="{{ route('exhibitor.service', ['board' => 'advertising-sponsorship']) }}"
-            class="group shrink-0 w-[82%] sm:w-auto snap-start relative flex flex-col justify-between bg-[#0A0A0A] border-t-4 border-[#D4AF37] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#9E1B1B] hover:bg-[#121212] rounded-none">
+            class="group shrink-0 w-[285px] sm:w-auto h-auto sm:h-full snap-start flex flex-col justify-between bg-[#0A0A0A] border-t-4 border-[#D4AF37] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#9E1B1B] hover:bg-[#121212] rounded-none">
             <div>
                 <div class="flex items-center justify-between">
                     <div class="relative flex h-14 w-14 items-center justify-center border border-[#D4AF37]/50 bg-gradient-to-br from-[#D4AF37]/20 via-[#9E1B1B]/15 to-transparent text-[#D4AF37] shadow-inner transition-all duration-300 group-hover:border-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-[#0A0A0A]">
@@ -288,7 +293,7 @@
         <!-- Card 4: Attend -->
         <a
             href="{{ route('visitor.details', ['board' => 'tickets-registration']) }}"
-            class="group shrink-0 w-[82%] sm:w-auto snap-start relative flex flex-col justify-between bg-[#0A0A0A] border-t-4 border-[#9E1B1B] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#D4AF37] hover:bg-[#121212] rounded-none">
+            class="group shrink-0 w-[285px] sm:w-auto h-auto sm:h-full snap-start flex flex-col justify-between bg-[#0A0A0A] border-t-4 border-[#9E1B1B] border-x border-b border-white/10 p-6 sm:p-7 lg:p-8 text-white shadow-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#D4AF37] hover:bg-[#121212] rounded-none">
             <div>
                 <div class="flex items-center justify-between">
                     <div class="relative flex h-14 w-14 items-center justify-center border border-[#D4AF37]/50 bg-gradient-to-br from-[#9E1B1B]/30 via-[#D4AF37]/10 to-transparent text-[#D4AF37] shadow-inner transition-all duration-300 group-hover:border-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-[#0A0A0A]">
