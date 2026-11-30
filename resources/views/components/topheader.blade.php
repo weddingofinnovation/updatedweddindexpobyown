@@ -21,7 +21,7 @@
             <div class="flex flex-wrap items-center gap-3 mt-8">
     
                 <a
-                    href="{{route('WeddingIndiaAward.promo', ['board' => 'destination-showcase-presentations'])}}"
+                    href="{{route('weddingIndiaAward.promo', ['board' => 'destination-showcase-presentations'])}}"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="inline-flex items-center justify-center
