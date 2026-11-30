@@ -638,7 +638,7 @@
             <!--    <div class="absolute -bottom-2 left-0 w-0 h-[2px] bg-[#ED8B00] transition-all duration-200 group-hover:w-full"></div>-->
             <!-- </a>-->
 
-            <a class="text-[14px] font-black uppercase tracking-wider text-gray-900 hover:text-[#ED8B00] transition-colors relative py-1 group" href="{{route('WeddingIndiaAward.promo', ['board' => 'destination-showcase-presentations'])}}">
+            <a class="text-[14px] font-black uppercase tracking-wider text-gray-900 hover:text-[#ED8B00] transition-colors relative py-1 group" href="{{route('weddingIndiaAward.promo', ['board' => 'destination-showcase-presentations'])}}">
                 <div class="text-[10px] font-bold uppercase tracking-wide text-red-600">Nominate</div>Awards
                 <div class="absolute -bottom-2 left-0 w-0 h-[2px] bg-[#ED8B00] transition-all duration-200 group-hover:w-full"></div>
             </a>            
@@ -778,7 +778,7 @@
                 <span class="text-[10px] font-bold uppercase tracking-wider text-[#9E1B1B]">World's Best</span>
             </a>
 
-            <a href="{{ route('WeddingIndiaAward.promo', ['board' => 'destination-showcase-presentations']) }}" class="flex items-center justify-between border-b border-black/10 py-3 text-[14px] font-black uppercase tracking-wider text-gray-900 hover:text-[#9E1B1B]">
+            <a href="{{ route('weddingIndiaAward.promo', ['board' => 'destination-showcase-presentations']) }}" class="flex items-center justify-between border-b border-black/10 py-3 text-[14px] font-black uppercase tracking-wider text-gray-900 hover:text-[#9E1B1B]">
                 <span>Awards</span>
                 <span class="text-[10px] font-bold uppercase tracking-wider text-[#9E1B1B]">Nominate</span>
             </a>
