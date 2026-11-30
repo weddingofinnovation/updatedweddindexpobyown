@@ -5,8 +5,8 @@
     <section class="relative overflow-hidden bg-white mb-[100px] lg:mb-[200px]">
         <div class="absolute inset-0 h-[300px]" style="clip-path: polygon(0 0, 100% 0, 100% 68%, 0 100%); background:linear-gradient(135deg, #1B06C0 0%, #2208EB 50%, #2A15F5 100%);"></div>
 
-        <div class="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-[88px] pt-10 sm:pt-14 lg:pt-16 text-center">
-            <span class="inline-block border border-[#D4AF37]/50 bg-black/50 px-3.5 py-1 text-[10px] sm:text-xs font-black uppercase tracking-[0.2em] text-[#D4AF37]">
+        <div class="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-[88px] pt-50 sm:pt-14 lg:pt-16 text-center">
+            <span class="text-white inline-block border border-[#D4AF37]/50 bg-black px-3.5 py-1 text-[10px] sm:text-xs font-white uppercase tracking-[0.2em] text-[#D4AF37]">
                 The Inspiration That Drives Your Business
             </span>
             <h2 class="mt-3 text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-white leading-tight max-w-3xl mx-auto">
