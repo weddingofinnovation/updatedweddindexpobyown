@@ -644,7 +644,7 @@
                                 </p>
             
                                 <p class="mt-2 text-sm text-gray-600">
-                                    5–7 March 2027 | IICC, Yashobhoomi, New Delhi
+                                    2–4 July 2027 | IICC, Yashobhoomi, New Delhi
                                 </p>
             
                                 <a
@@ -1409,7 +1409,7 @@
                         </a>
             
                         <p class="mt-5 text-sm text-gray-500">
-                            5–7 March 2027 · Yashobhoomi, Dwarka, New Delhi
+                            2–4 July 2027 · Yashobhoomi, Dwarka, New Delhi
                         </p>
                     </div>
             

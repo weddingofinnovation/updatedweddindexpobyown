@@ -261,7 +261,7 @@
             </h2>
 
             <p class="text-gray-800 text-sm sm:text-base leading-relaxed">
-                <strong class="font-bold">On March 6, from 1:30 p.m. to 3:30 p.m.</strong>, we look forward to seeing you in the central grand hall of Yashobhoomi (IICC) for a unique beverage tasting experience during Wedding India Expo.
+                <strong class="font-bold">On July 6, from 1:30 p.m. to 3:30 p.m.</strong>, we look forward to seeing you in the central grand hall of Yashobhoomi (IICC) for a unique beverage tasting experience during Wedding India Expo.
             </p>
 
             <p class="text-gray-700 text-sm sm:text-base leading-relaxed">

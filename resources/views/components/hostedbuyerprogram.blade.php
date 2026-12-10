@@ -23,7 +23,7 @@
                 </h2>
 
                 <p class="text-sm sm:text-base text-neutral-400 mt-6 max-w-2xl leading-relaxed">
-                    Join India’s premier year-round National & International Wedding Community. Connect across every Indian state and global destination city through curated online buyer-seller meets, offline city roadshows, and VIP Hosted Buyer access at Yashobhoomi, New Delhi (March 5–7, 2027).
+                    Join India’s premier year-round National & International Wedding Community. Connect across every Indian state and global destination city through curated online buyer-seller meets, offline city roadshows, and VIP Hosted Buyer access at Yashobhoomi, New Delhi (July 2–4, 2027).
                 </p>
             </div>
 
@@ -218,7 +218,7 @@
                 <div>
                     <div class="flex items-center justify-between border-b border-black/10 pb-4">
                         <span class="text-xs font-bold uppercase tracking-wider text-[#FF5500]">Grand Annual Summit</span>
-                        <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-[#111111] text-white font-medium">March 5–7, 2027</span>
+                        <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-[#111111] text-white font-medium">Jul 2–4, 2027</span>
                     </div>
                     <h4 class="text-lg font-bold mt-4">Wedding India Expo 2027 — Yashobhoomi (IICC), New Delhi</h4>
                     <p class="text-sm text-neutral-700 mt-2 leading-relaxed">

@@ -25,7 +25,7 @@
                         <span class="block text-white mt-1">Wedding Roadshows.</span>
                     </h1>
                     <p class="text-sm sm:text-base text-neutral-300 mt-6 max-w-2xl leading-relaxed">
-                        Following <strong class="text-white">Wedding India Expo 2027</strong> (5–7 March, Yashobhoomi, New Delhi), we are taking the Indian wedding ecosystem across key destination circuits—uniting <strong class="text-white">regional photographers, royal wedding caterers, heritage venues, bridal couture houses, and state associations</strong> with national & international planners.
+                        Following <strong class="text-white">Wedding India Expo 2027</strong> (2–4 July, Yashobhoomi, New Delhi), we are taking the Indian wedding ecosystem across key destination circuits—uniting <strong class="text-white">regional photographers, royal wedding caterers, heritage venues, bridal couture houses, and state associations</strong> with national & international planners.
                     </p>
                 </div>
 
@@ -243,7 +243,7 @@
 
                 <div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-black/10">
                     <span class="text-xs text-neutral-600">
-                        team@weddingindiaexpo.com • Pre-Expo Mega Show: March 5–7, 2027 at Yashobhoomi, New Delhi
+                        team@weddingindiaexpo.com • Pre-Expo Mega Show: July 2–4, 2027 at Yashobhoomi, New Delhi
                     </span>
                     <button type="submit" class="inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer">
                         <span>Request Roadshow Invitation →</span>

@@ -11,7 +11,7 @@
                     TICKETS & REGISTRATION • 2-STEP FLOW
                 </span>
                 <span class="text-xs font-semibold uppercase tracking-widest text-neutral-400 lg:text-[#0A0A0A]">
-                    05 – 07 MARCH 2027 • YASHOBHOOMI (IICC), NEW DELHI
+                    02 – 04 JULY 2027 • YASHOBHOOMI (IICC), NEW DELHI
                 </span>
             </div>
 

@@ -369,7 +369,7 @@
                         <div>
             
                             <span class="inline-flex rounded-full border border-pink-400/30 bg-pink-500/10 px-5 py-2 text-pink-300 font-semibold">
-                                5–7 March 2027 • Yashobhoomi, New Delhi
+                                2–4 July 2027 • Yashobhoomi, New Delhi
                             </span>
             
                             <h1 class="mt-8 text-6xl lg:text-8xl font-black leading-[0.9] text-white">
@@ -485,7 +485,7 @@
                                         </span>
             
                                         <span class="text-white font-semibold">
-                                            5–7 March 2027
+                                            2–4 July 2027
                                         </span>
                                     </div>
             

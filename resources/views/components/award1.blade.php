@@ -39,14 +39,14 @@
             <!-- Friday Card (Red) -->
             <div class="bg-[#E50914] text-white flex-1 py-4 px-4 text-center">
                 <span class="block text-[11px] font-bold uppercase tracking-widest mb-1 opacity-90">Friday</span>
-                <span class="block text-4xl sm:text-5xl font-black tracking-tight mb-0.5">05</span>
-                <span class="block text-[10px] font-bold uppercase tracking-wider opacity-90">MARCH 2027</span>
+                <span class="block text-4xl sm:text-5xl font-black tracking-tight mb-0.5">02</span>
+                <span class="block text-[10px] font-bold uppercase tracking-wider opacity-90">JULY 2027</span>
             </div>
             <!-- Sunday Card (Dark Charcoal) -->
             <div class="bg-[#22272E] text-white flex-1 py-4 px-4 text-center">
                 <span class="block text-[11px] font-bold uppercase tracking-widest mb-1 opacity-90">Sunday</span>
-                <span class="block text-4xl sm:text-5xl font-black tracking-tight mb-0.5">07</span>
-                <span class="block text-[10px] font-bold uppercase tracking-wider opacity-90">MARCH 2027</span>
+                <span class="block text-4xl sm:text-5xl font-black tracking-tight mb-0.5">04</span>
+                <span class="block text-[10px] font-bold uppercase tracking-wider opacity-90">JULY 2027</span>
             </div>
         </div>
 
@@ -74,7 +74,7 @@
                 Yashobhoomi (IICC, Dwarka, New Delhi)
             </h2>
             <p class="text-xs sm:text-sm text-gray-600 font-medium mb-1">
-                March 5–7, 2027 • Daily from 10.00am to 10.00pm
+                July 2–4, 2027 • Daily from 10.00am to 10.00pm
             </p>
             <p class="text-sm font-bold text-gray-900">
                 Exclusive B2B Invitation & Trade Entry
@@ -239,7 +239,7 @@
             <div class="w-full">
                 <h2 class="text-[26px] md:text-[28px] leading-[1.15] font-bold text-black mb-6">
                     Wedding India Awards 2027<br>
-                    March 5th - March 7th,<br>
+                    July 2nd - July 4th,<br>
                     Yashobhoomi (IICC), New Delhi
                 </h2>
 

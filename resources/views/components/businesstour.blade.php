@@ -67,7 +67,7 @@
                 <ul class="mt-8 space-y-4 border-t border-white/10 pt-6 text-sm text-neutral-200">
                     <li class="flex items-start gap-3">
                         <span class="w-2 h-2 rounded-full bg-[#FF5500] mt-2 shrink-0"></span>
-                        <span><strong class="text-white">Curated Buyer FAM Visits:</strong> International buyers and out-of-state wedding planners visit your property during our State Roadshows and March 2027 Expo week.</span>
+                        <span><strong class="text-white">Curated Buyer FAM Visits:</strong> International buyers and out-of-state wedding planners visit your property during our State Roadshows and July 2027 Expo week.</span>
                     </li>
                     <li class="flex items-start gap-3">
                         <span class="w-2 h-2 rounded-full bg-[#FF5500] mt-2 shrink-0"></span>
@@ -126,7 +126,7 @@
                     </li>
                     <li class="flex items-start gap-3">
                         <span class="w-2 h-2 rounded-full bg-[#FF5500] mt-2 shrink-0"></span>
-                        <span><strong class="text-white">Year-Round Market Expansion:</strong> Unlock new destination territories before the grand Wedding India Expo 2027 (March 5–7, Yashobhoomi, New Delhi).</span>
+                        <span><strong class="text-white">Year-Round Market Expansion:</strong> Unlock new destination territories before the grand Wedding India Expo 2027 (July 2–4, Yashobhoomi, New Delhi).</span>
                     </li>
                 </ul>
             </div>
@@ -188,7 +188,7 @@
                         </li>
                         <li class="flex items-start gap-3">
                             <span class="text-[#FF5500] font-bold">✓</span>
-                            <span><strong>12 Monthly Online Global Meets + Expo VIP Lounge:</strong> Year-round virtual buyer-seller meets & VIP Hosted Buyer access at Yashobhoomi (March 5–7, 2027).</span>
+                            <span><strong>12 Monthly Online Global Meets + Expo VIP Lounge:</strong> Year-round virtual buyer-seller meets & VIP Hosted Buyer access at Yashobhoomi (July 2–4, 2027).</span>
                         </li>
                         <li class="flex items-start gap-3">
                             <span class="text-[#FF5500] font-bold">✓</span>

@@ -188,7 +188,7 @@
                             FOUNDING PARTNER PROGRAM • LIMITED PAVILION SLOTS
                         </span>
                         <span class="text-xs font-semibold uppercase tracking-widest text-neutral-400 lg:text-[#0A0A0A]">
-                            05 – 07 MARCH 2027 • YASHOBHOOMI (IICC), NEW DELHI
+                            02 – 04 July 2027 • YASHOBHOOMI (IICC), NEW DELHI
                         </span>
                     </div>
 
@@ -470,7 +470,7 @@
 
                         <div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-black/10">
                             <span class="text-xs text-neutral-600">
-                                March 5–7, 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
+                                July 2–4, 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
                             </span>
                             <button type="submit" class="inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer">
                                 <span>Request Founding Partner Special Rates →</span>
@@ -540,7 +540,7 @@
                     <div class="space-y-6">
                         <div class="border-b border-black/10 pb-4">
                             <span class="block text-[11px] font-semibold uppercase tracking-widest text-neutral-500">Dates & Timing</span>
-                            <p class="text-xl sm:text-2xl font-semibold tracking-tight mt-1">March 5–7, 2027 • 11:30 AM Onwards</p>
+                            <p class="text-xl sm:text-2xl font-semibold tracking-tight mt-1">July 2–4, 2027 • 11:30 AM Onwards</p>
                         </div>
                         <div class="border-b border-black/10 pb-4">
                             <span class="block text-[11px] font-semibold uppercase tracking-widest text-neutral-500">Venue Stage</span>
@@ -724,7 +724,7 @@
                                     Thank You — Your Stall & Floorplan Request Is In
                                 </h3>
                                 <p class="text-sm text-neutral-700 mt-2">
-                                    Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>05 – 07 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
+                                    Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>02 – 04 July 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
                                 </p>
                                 <p class="text-xs text-neutral-600 mt-3">
                                     Need immediate assistance? Call or WhatsApp <strong>999-185-6776</strong> or email <strong>team@weddingindiaexpo.com</strong>.
@@ -785,7 +785,7 @@
 
                                 <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                                     <span class="text-xs text-neutral-500">
-                                        March 5–7, 2027 • Yashobhoomi (IICC), Dwarka, New Delhi
+                                        July 2–4, 2027 • Yashobhoomi (IICC), Dwarka, New Delhi
                                     </span>
                                     <button type="submit" class="inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer">
                                         <span>Request Brochure & Call Back</span>
@@ -835,7 +835,7 @@
                             OFFICIAL EXHIBITOR KIT • 2027 EDITION
                         </span>
                         <span class="text-xs font-semibold uppercase tracking-widest text-neutral-400 lg:text-[#0A0A0A]">
-                            05 – 07 MARCH 2027 • YASHOBHOOMI (IICC), NEW DELHI
+                            02 – 04 July 2027 • YASHOBHOOMI (IICC), NEW DELHI
                         </span>
                     </div>
 
@@ -1027,7 +1027,7 @@
                                     Thank You — Your Stall & Floorplan Request Is In
                                 </h3>
                                 <p class="text-sm text-neutral-700 mt-2">
-                                    Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>05 – 07 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
+                                    Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>02 – 04 July 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
                                 </p>
                                 <p class="text-xs text-neutral-600 mt-3">
                                     Need immediate assistance? Call or WhatsApp <strong>999-185-6776</strong> or email <strong>team@weddingindiaexpo.com</strong>.
@@ -1090,7 +1090,7 @@
 
                         <div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-black/10">
                             <span class="text-xs text-neutral-600">
-                                March 5–7, 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
+                                July 2–4, 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
                             </span>
                             <button type="submit" class="inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer">
                                 <span>Download Brochure & Floorplan PDF</span>
@@ -1137,7 +1137,7 @@
                                     {{ $showdetails->start_date->format('d F Y') }}
                                 @endif
                             @else
-                                05 – 07 MARCH 2027
+                                02 – 04 July 2027
                             @endif
                             @if (!empty($showdetails?->venue_name))
                                 • {{ collect([$showdetails->venue_name, $showdetails->city, $showdetails->country])->filter()->implode(', ') }}
@@ -1498,7 +1498,7 @@
                                     Thank You — Your Stall & Floorplan Request Is In
                                 </h3>
                                 <p class="text-sm text-neutral-700 mt-2">
-                                    Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>05 – 07 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
+                                    Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>02 – 04 July 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
                                 </p>
                                 <p class="text-xs text-neutral-600 mt-3">
                                     Need immediate assistance? Call or WhatsApp <strong>999-185-6776</strong> or email <strong>team@weddingindiaexpo.com</strong>.
@@ -1566,7 +1566,7 @@
 
                                 <div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-black/10">
                                     <span class="text-xs text-neutral-600">
-                                        05 – 07 March 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
+                                        02 – 04 July 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
                                     </span>
                                     <button type="submit" class="inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer">
                                         <span>Request Stall Availability & Floorplan →</span>
@@ -1609,7 +1609,7 @@
                                     {{ $showdetails->start_date->format('d F Y') }}
                                 @endif
                             @else
-                                05 – 07 MARCH 2027
+                                02 – 04 JULY 2027
                             @endif
                             @if (!empty($showdetails?->venue_name))
                                 • {{ collect([$showdetails->venue_name, $showdetails->city, $showdetails->country])->filter()->implode(', ') }}
@@ -1970,7 +1970,7 @@
                                     Thank You — Your Stall & Floorplan Request Is In
                                 </h3>
                                 <p class="text-sm text-neutral-700 mt-2">
-                                    Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>05 – 07 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
+                                    Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>02 – 04 July 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
                                 </p>
                                 <p class="text-xs text-neutral-600 mt-3">
                                     Need immediate assistance? Call or WhatsApp <strong>999-185-6776</strong> or email <strong>team@weddingindiaexpo.com</strong>.
@@ -2038,7 +2038,7 @@
 
                                 <div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-black/10">
                                     <span class="text-xs text-neutral-600">
-                                        05 – 07 March 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
+                                        02 – 04 July 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
                                         @if (!empty($showdetails?->start_date))
                                             @if (!empty($showdetails?->end_date) && $showdetails->start_date->ne($showdetails->end_date))
                                                 @if ($showdetails->start_date->isSameMonth($showdetails->end_date) && $showdetails->start_date->isSameYear($showdetails->end_date))
@@ -2050,7 +2050,7 @@
                                                 {{ $showdetails->start_date->format('d F Y') }}
                                             @endif
                                         @else
-                                            05 – 07 MARCH 2027 test
+                                            02 – 04 JULY 2027 test
                                         @endif
 
                                         @if (!empty($showdetails?->venue_name))
@@ -2098,7 +2098,7 @@
                                     {{ $showdetails->start_date->format('d F Y') }}
                                 @endif
                             @else
-                                05 – 07 MARCH 2027
+                                02 – 04 July 2027
                             @endif
                             @if (!empty($showdetails?->venue_name))
                                 • {{ collect([$showdetails->venue_name, $showdetails->city, $showdetails->country])->filter()->implode(', ') }}
@@ -2458,7 +2458,7 @@
                                     Thank You — Your Stall & Floorplan Request Is In
                                 </h3>
                                 <p class="text-sm text-neutral-700 mt-2">
-                                    Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>05 – 07 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
+                                    Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>02 – 04 July 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
                                 </p>
                                 <p class="text-xs text-neutral-600 mt-3">
                                     Need immediate assistance? Call or WhatsApp <strong>999-185-6776</strong> or email <strong>team@weddingindiaexpo.com</strong>.
@@ -2526,7 +2526,7 @@
 
                                 <div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-black/10">
                                     <span class="text-xs text-neutral-600">
-                                        05 – 07 March 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
+                                        02 – 04 July 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
                                     </span>
                                     <button type="submit" class="inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer">
                                         <span>Request Tasting Pod & Floorplan →</span>
@@ -2568,7 +2568,7 @@
                                     {{ $showdetails->start_date->format('d F Y') }}
                                 @endif
                             @else
-                                05 – 07 MARCH 2027
+                                02 – 04 JULY 2027
                             @endif
                             @if (!empty($showdetails?->venue_name))
                                 • {{ collect([$showdetails->venue_name, $showdetails->city, $showdetails->country])->filter()->implode(', ') }}
@@ -2928,7 +2928,7 @@
                                     Thank You — Your Stall & Floorplan Request Is In
                                 </h3>
                                 <p class="text-sm text-neutral-700 mt-2">
-                                    Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>05 – 07 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
+                                    Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>02 – 04 July 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
                                 </p>
                                 <p class="text-xs text-neutral-600 mt-3">
                                     Need immediate assistance? Call or WhatsApp <strong>999-185-6776</strong> or email <strong>team@weddingindiaexpo.com</strong>.
@@ -2996,7 +2996,7 @@
 
                             <div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-black/10">
                                 <span class="text-xs text-neutral-600">
-                                    05 – 07 March 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
+                                    02 – 04 July 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
                                 </span>
                                 <button type="submit" class="inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer">
                                     <span>Request Bar Island & Floorplan →</span>
@@ -3037,7 +3037,7 @@
                                     {{ $showdetails->start_date->format('d F Y') }}
                                 @endif
                             @else
-                                05 – 07 MARCH 2027
+                                02 – 04 July 2027
                             @endif
                             @if (!empty($showdetails?->venue_name))
                                 • {{ collect([$showdetails->venue_name, $showdetails->city, $showdetails->country])->filter()->implode(', ') }}
@@ -3398,7 +3398,7 @@
                                     Thank You — Your Stall & Floorplan Request Is In
                                 </h3>
                                 <p class="text-sm text-neutral-700 mt-2">
-                                    Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>05 – 07 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
+                                    Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>02 – 04 July 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
                                 </p>
                                 <p class="text-xs text-neutral-600 mt-3">
                                     Need immediate assistance? Call or WhatsApp <strong>999-185-6776</strong> or email <strong>team@weddingindiaexpo.com</strong>.
@@ -3473,7 +3473,7 @@
 
                             <div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-black/10">
                                 <span class="text-xs text-neutral-600">
-                                    05 – 07 March 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
+                                    02 – 04 July 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
                                 </span>
                                 <button type="submit" class="inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer">
                                     <span>Request Stall Availability & Floorplan →</span>
@@ -3515,7 +3515,7 @@
                                     {{ $showdetails->start_date->format('d F Y') }}
                                 @endif
                             @else
-                                05 – 07 MARCH 2027
+                                02 – 04 JULY 2027
                             @endif
                             @if (!empty($showdetails?->venue_name))
                                 • {{ collect([$showdetails->venue_name, $showdetails->city, $showdetails->country])->filter()->implode(', ') }}
@@ -3875,7 +3875,7 @@
                                     Thank You — Your Stall & Floorplan Request Is In
                                 </h3>
                                 <p class="text-sm text-neutral-700 mt-2">
-                                    Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>05 – 07 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
+                                    Our exhibitor desk has received your details and will share available stall options, floorplan layouts, and Founding Partner rates for <strong>02 – 04 July 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
                                 </p>
                                 <p class="text-xs text-neutral-600 mt-3">
                                     Need immediate assistance? Call or WhatsApp <strong>999-185-6776</strong> or email <strong>team@weddingindiaexpo.com</strong>.
@@ -3955,7 +3955,7 @@
 
                                 <div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-black/10">
                                     <span class="text-xs text-neutral-600">
-                                        05 – 07 March 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
+                                        02 – 04 July 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
                                     </span>
                                     <button type="submit"  class="inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer">
                                         <span>Request Stall Availability & Floorplan →</span>

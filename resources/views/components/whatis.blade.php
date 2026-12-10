@@ -73,7 +73,7 @@
                     </h2>
 
                     <p class="text-blue-100 text-sm lg:text-base leading-relaxed mb-4">
-                        Wedding India Expo is the leading trade fair for the wedding decoration and lifestyle sector, designed to showcase new collections, connect with leading brands, and anticipate the trends that will shape the season. <strong class="text-white font-bold">From March 5 to 7, 2027</strong>, Yashobhoomi (IICC), New Delhi brings together companies, creators, and buyers in an environment designed to boost business, open up opportunities, and enhance the visibility of the sector.
+                        Wedding India Expo is the leading trade fair for the wedding decoration and lifestyle sector, designed to showcase new collections, connect with leading brands, and anticipate the trends that will shape the season. <strong class="text-white font-bold">From July 2 to 4, 2027</strong>, Yashobhoomi (IICC), New Delhi brings together companies, creators, and buyers in an environment designed to boost business, open up opportunities, and enhance the visibility of the sector.
                     </p>
 
                     <p class="text-blue-100 text-sm lg:text-base leading-relaxed">

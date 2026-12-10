@@ -33,7 +33,7 @@
                     WHY VISIT • EXHIBITOR & VISITOR PROFILE
                 </span>
                 <span class="text-xs font-semibold uppercase tracking-widest text-neutral-400 lg:text-[#0A0A0A]">
-                    05 – 07 MARCH 2027 • YASHOBHOOMI (IICC), DWARKA, NEW DELHI
+                    02 – 04 July 2027 • YASHOBHOOMI (IICC), DWARKA, NEW DELHI
                 </span>
             </div>
 
@@ -257,7 +257,7 @@
     <!-- 4. Bottom Action Banner -->
     <div class="p-8 sm:p-12 lg:px-16 bg-[#161616] flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
         <div>
-            <span class="text-xs font-semibold uppercase tracking-widest text-[#FF5500]">05 – 07 MARCH 2027 • YASHOBHOOMI (IICC), NEW DELHI</span>
+            <span class="text-xs font-semibold uppercase tracking-widest text-[#FF5500]">02 – 04 JULY 2027 • YASHOBHOOMI (IICC), NEW DELHI</span>
             <h3 class="text-xl sm:text-2xl font-medium mt-1">
                 Ready To Join India’s Largest Destination Wedding Marketplace?
             </h3>
@@ -376,7 +376,7 @@
                                 <span class="relative z-10 px-3 py-1 bg-[#FF5500] text-white text-[10px] font-bold uppercase tracking-wider rounded-full">
                                     02 • EXHIBITION PLATFORM
                                 </span>
-                                <span class="relative z-10 text-xs font-mono text-neutral-300">MARCH 5–7, 2027</span>
+                                <span class="relative z-10 text-xs font-mono text-neutral-300">July 2–4, 2027</span>
                             </div>
                             <div class="p-6">
                                 <h4 class="text-xl font-semibold tracking-tight">Annual Mega Exhibition Access</h4>

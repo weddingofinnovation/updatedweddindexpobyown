@@ -332,7 +332,7 @@
                 <!-- Submit Button -->
                 <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                     <p class="text-xs text-neutral-500">
-                        Wedding India Expo • Yashobhoomi (IICC), New Delhi • March 5–7, 2027
+                        Wedding India Expo • Yashobhoomi (IICC), New Delhi • July 2–4, 2027
                     </p>
                     <button type="submit" class="inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer">
                         <span>Submit Global Profile & 3 Nominations</span>

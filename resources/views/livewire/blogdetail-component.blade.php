@@ -66,7 +66,7 @@
                 </div>
                 <div>
                     <p class="text-sm font-semibold text-white">Editorial Desk • Wedding India TV</p>
-                    <p class="text-xs text-neutral-400 mt-0.5">New Delhi • Pre-Expo Industry Briefing (March 5–7, 2027 • Yashobhoomi, IICC)</p>
+                    <p class="text-xs text-neutral-400 mt-0.5">New Delhi • Pre-Expo Industry Briefing (July 2–4, 2027 • Yashobhoomi, IICC)</p>
                 </div>
             </div>
 
@@ -262,7 +262,7 @@
                     Inside Wedding India Expo 2027 at Yashobhoomi (IICC), New Delhi
                 </h2>
                 <p>
-                    Scheduled for <strong class="text-white">March 5–7, 2027</strong> at Yashobhoomi in Dwarka, New Delhi, the exhibition brings 250+ verified exhibitors, 28 state chapters, and international buyer delegations from the UAE, UK, USA, Thailand, and Europe under one roof.
+                    Scheduled for <strong class="text-white">July 2–4, 2027</strong> at Yashobhoomi in Dwarka, New Delhi, the exhibition brings 250+ verified exhibitors, 28 state chapters, and international buyer delegations from the UAE, UK, USA, Thailand, and Europe under one roof.
                 </p>
             </div>
 
@@ -321,7 +321,7 @@
                         Exhibit At Wedding India Expo & Saree Expo
                     </h4>
                     <p class="text-xs text-neutral-400 mt-2 leading-relaxed">
-                        Reserve a shell-scheme or bare-space booth at Yashobhoomi (March 5–7, 2027). Packages starting from <strong class="text-white">₹65,000</strong>.
+                        Reserve a shell-scheme or bare-space booth at Yashobhoomi (July 2–4, 2027). Packages starting from <strong class="text-white">₹65,000</strong>.
                     </p>
                     <button
                         type="button"

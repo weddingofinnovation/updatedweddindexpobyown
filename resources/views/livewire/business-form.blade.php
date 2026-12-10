@@ -60,9 +60,9 @@
                         </h3>
                         <p class="text-xs sm:text-sm text-neutral-700 mt-2 leading-relaxed">
                             @if ($intent === 'exhibit')
-                                Our exhibitor advisor has received your inquiry and will share stall layouts, brochure tariffs, and Founding Partner options for <strong>05 – 07 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
+                                Our exhibitor advisor has received your inquiry and will share stall layouts, brochure tariffs, and Founding Partner options for <strong>02 – 04 July 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong>.
                             @else
-                                Our visitor desk has logged your registration interest for <strong>05 – 07 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong> and will send pass &amp; Hosted Buyer details shortly.
+                                Our visitor desk has logged your registration interest for <strong>02 – 04 July 2027 at Yashobhoomi (IICC), Dwarka, New Delhi</strong> and will send pass &amp; Hosted Buyer details shortly.
                             @endif
                         </p>
                         <p class="text-xs text-neutral-600 mt-3">
@@ -478,7 +478,7 @@
 
                         <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                             <span class="text-[11px] sm:text-xs text-neutral-500 text-center sm:text-left">
-                                March 5–7, 2027 • Yashobhoomi (IICC), Dwarka, New Delhi
+                                July 2–4, 2027 • Yashobhoomi (IICC), Dwarka, New Delhi
                             </span>
                             <button
                                 type="submit"

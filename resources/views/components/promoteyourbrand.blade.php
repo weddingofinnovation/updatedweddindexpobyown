@@ -14,7 +14,7 @@
                     VISITOR TO EXHIBITOR • BRAND ACCELERATOR
                 </span>
                 <span class="text-xs font-semibold uppercase tracking-widest text-neutral-400 lg:text-[#0A0A0A]">
-                    WEDDING INDIA EXPO • MARCH 5–7, 2027 • YASHOBHOOMI, NEW DELHI
+                    WEDDING INDIA EXPO • JULY 2–4, 2027 • YASHOBHOOMI, NEW DELHI
                 </span>
             </div>
 

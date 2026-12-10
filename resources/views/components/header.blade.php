@@ -14,8 +14,8 @@
                 <div class="h-14 w-px bg-black"></div>
                 <div class="flex flex-col">
                     <span class="text-[7px] font-black uppercase tracking-widest text-[#ED8B00]">Save the Date</span>
-                    <span class="text-[22px] font-bold text-black whitespace-nowrap">05 – 07</span>
-                    <span class="text-[14px] font-bold text-black whitespace-nowrap"> MARCH 2027</span>
+                    <span class="text-[22px] font-bold text-black whitespace-nowrap">02 – 04</span>
+                    <span class="text-[14px] font-bold text-black whitespace-nowrap"> July 2027</span>
                 </div>
             </div>
         </div>
@@ -684,7 +684,7 @@
             <div class="bg-[#0A0A0A] text-white px-4 py-3 mb-3 flex items-center justify-between border-l-4 border-[#ED8B00]">
                 <div>
                     <span class="block text-[9px] font-black uppercase tracking-widest text-[#ED8B00]">Save the Date</span>
-                    <span class="text-sm font-bold uppercase tracking-wide">05 – 07 March 2027</span>
+                    <span class="text-sm font-bold uppercase tracking-wide">02 – 04 July 2027</span>
                 </div>
                 <span class="text-[10px] font-semibold uppercase tracking-wider text-neutral-300 text-right">
                     Yashobhoomi, New Delhi

@@ -11,10 +11,10 @@
     
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 
-    <title>Wedding India Expo 2027 | 5-7 March 2027 |IICC, Yashobhoomi, Dwarka, Delhi, India</title>
+    <title>Wedding India Expo 2027 | 2-4 July 2027 |IICC, Yashobhoomi, Dwarka, Delhi, India</title>
         
     <meta name="description"
-        content="Join Wedding India Expo 2027 from 5-7 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi. Meet wedding planners, bridal designers, jewellery brands, decorators, venues, caterers, photographers, makeup artists and luxury wedding suppliers.">
+        content="Join Wedding India Expo 2027 from 2-4 July 2027 at Yashobhoomi (IICC), Dwarka, New Delhi. Meet wedding planners, bridal designers, jewellery brands, decorators, venues, caterers, photographers, makeup artists and luxury wedding suppliers.">
 
     <meta name="keywords"
         content="Wedding India Expo 2027, Wedding Expo Delhi, Wedding Exhibition India, Bridal Expo Delhi, Wedding Planner Expo, Wedding Decor Exhibition, Wedding Vendors India, Wedding Trade Show, Wedding Industry Expo, Yashobhoomi Expo, Wedding Event Delhi, Bridal Fashion Expo, Upcoming Wedding India Expo 2027, luxury wedding India Expo, wedding ethnic expo">
@@ -27,7 +27,7 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Wedding India Expo 2027 | Yashobhoomi, Dwarka, Delhi">
     <meta property="og:description"
-        content="India's Premier Wedding Industry Exhibition | 5-7 March 2027 | Yashobhoomi, Dwarka, New Delhi.">
+        content="India's Premier Wedding Industry Exhibition | 2-4 July 2027 | Yashobhoomi, Dwarka, New Delhi.">
     <meta property="og:url" content="{{ url()->current() }}">
     <meta property="og:image" content="{{ asset('images/wedding-india-expo-2027.jpg') }}">
     <meta property="og:site_name" content="Wedding India Expo 2027">
@@ -42,7 +42,7 @@
     <!-- Open Graph (Facebook, LinkedIn, WhatsApp, Telegram, Instagram) -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Wedding India Expo">
-    <meta property="og:title" content="Wedding India Expo 2027 | 5–7 March 2027">
+    <meta property="og:title" content="Wedding India Expo 2027 | 2–4 July 2027">
     <meta property="og:description"
         content="Join India's Premier Wedding Industry Exhibition at Yashobhoomi, Dwarka, New Delhi. Meet bridal designers, jewellery brands, wedding planners, decorators, caterers, photographers and luxury wedding suppliers.">
     <meta property="og:url" content="{{ url()->current() }}">
@@ -60,7 +60,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@WeddingIndiaExpo">
     <meta name="twitter:creator" content="@WeddingIndiaExpo">
-    <meta name="twitter:title" content="Wedding India Expo 2027 | 5–7 March 2027">
+    <meta name="twitter:title" content="Wedding India Expo 2027 | 2–4 July 2027">
     <meta name="twitter:description"
         content="Join India's Premier Wedding Industry Exhibition at Yashobhoomi, Dwarka, New Delhi.">
     <meta name="twitter:image" content="{{ asset('images/wedding-india-expo-2027.jpg') }}">

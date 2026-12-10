@@ -15,7 +15,7 @@
                             EXHIBITOR PLATFORM • WEDDING INDIA EXPO 2027
                         </span>
                         <span class="text-xs font-semibold uppercase tracking-widest text-neutral-400 lg:text-[#0A0A0A]">
-                            05 – 07 MARCH 2027 • YASHOBHOOMI (IICC), NEW DELHI
+                            02 – 04 July 2027 • YASHOBHOOMI (IICC), NEW DELHI
                         </span>
                     </div>
 
@@ -280,7 +280,7 @@
 
                         <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-black/10">
                             <span class="text-xs text-neutral-600">
-                                March 5–7, 2027 • Yashobhoomi (IICC), New Delhi • team@weddingindiaexpo.com
+                                July 2–4, 2027 • Yashobhoomi (IICC), New Delhi • team@weddingindiaexpo.com
                             </span>
                             <button type="submit" class="inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer">
                                 <span>Submit Request →</span>

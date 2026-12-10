@@ -495,7 +495,7 @@
     'name' => 'What are the dates of Wedding India Expo 2027?',
     'acceptedAnswer' => [
     '@type' => 'Answer',
-    'text' => 'Wedding India Expo 2027 will be held from 5–7 March 2027 at Yashobhoomi (IICC), Dwarka, New Delhi.'
+    'text' => 'Wedding India Expo 2027 will be held from 2–4 July 2027 at Yashobhoomi (IICC), Dwarka, New Delhi.'
     ]
     ],
     [

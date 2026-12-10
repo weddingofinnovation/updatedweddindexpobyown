@@ -20,7 +20,7 @@
             <div class="space-y-6">
                 <div class="border-b border-black/10 pb-4">
                     <span class="block text-[11px] font-semibold uppercase tracking-widest text-neutral-500">Dates & Timing</span>
-                    <p class="text-xl sm:text-2xl font-semibold tracking-tight mt-1">March 5–7, 2027 • 11:30 AM Onwards</p>
+                    <p class="text-xl sm:text-2xl font-semibold tracking-tight mt-1">Jul 2–4, 2027 • 11:30 AM Onwards</p>
                 </div>
                 <div class="border-b border-black/10 pb-4">
                     <span class="block text-[11px] font-semibold uppercase tracking-widest text-neutral-500">Venue Stage</span>
