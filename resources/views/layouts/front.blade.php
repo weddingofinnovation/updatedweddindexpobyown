@@ -10,8 +10,8 @@
     @stack('schema')
 
     @php
-        $metaTitle = $meta['title'] ?? "Wedding India Expo 2027 | India's International Destination Wedding Exhibition | 2–4 July 2027 | Yashobhoomi Delhi, India";
-        $metaDescription = $meta['description'] ?? "Wedding India Expo 2027 is India's first leading international destination wedding exhibition held from 2–4 July 2027 at Yashobhoomi (IICC), New Delhi, India. Meet 500+ wedding brands, planners, luxury venues, bridal designers, decorators, caterers, photographers, and wedding technology providers.";
+        $metaTitle = $meta['title'] ?? "Wedding India Expo 2027 | India's Exclusive & Luxurious International Destination Wedding & Tourism Expo | 2–4 July 2027 | Yashobhoomi Delhi, India";
+        $metaDescription = $meta['description'] ?? "Wedding India Expo 2027 is a flagship wedding expo and India's premier upcoming tourism expo, bringing an exclusive, luxurious international destination wedding exhibition to Yashobhoomi (IICC), New Delhi, India from 2–4 July 2027. Connect with 500+ luxury wedding brands, tourism boards, destination planners, heritage venues, bridal designers, decorators, caterers, photographers, and wedding technology providers.";
         $metaImage = $meta['image'] ?? asset('public/wedding_india.svg');
         $metaUrl = $meta['url'] ?? url()->current();
     @endphp
