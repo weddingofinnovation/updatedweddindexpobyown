@@ -133,13 +133,13 @@
             <ul class="site-footer__link-list">
                 
                     <li class="site-footer__link">
-                        <a href="{{route('policies.service', ['board' => 'privacy_policy'])}}" data-o-event="category:cta|action:click|href:https://help.ft.com/help/legal-privacy/privacy/" data-trackable="footer-link" data-gadl="Footer|Button - Link|https://help.ft.com/help/legal-privacy/privacy/">
+                        <a href="{{route('policies.service', ['board' => 'privacy'])}}" data-o-event="category:cta|action:click|href:https://help.ft.com/help/legal-privacy/privacy/" data-trackable="footer-link" data-gadl="Footer|Button - Link|https://help.ft.com/help/legal-privacy/privacy/">
                             Privacy Policy
                         </a>
                     </li>
                 
                     <li class="site-footer__link">
-                        <a href="{{route('policies.service', ['board' => 'terms_of_use'])}}" data-o-event="category:cta|action:click|href:/terms-and-conditions/" data-trackable="footer-link" data-gadl="Footer|Button - Link|/terms-and-conditions/">
+                        <a href="{{route('policies.service', ['board' => 'terms'])}}" data-o-event="category:cta|action:click|href:/terms-and-conditions/" data-trackable="footer-link" data-gadl="Footer|Button - Link|/terms-and-conditions/">
                             Terms and conditions
                         </a>
                     </li>
