@@ -131,50 +131,50 @@
     <div class="container">
         <nav>
             <ul class="site-footer__link-list">
-                
-                    <li class="site-footer__link">
-                        <a href="https://help.ft.com/help/legal-privacy/privacy/" data-o-event="category:cta|action:click|href:https://help.ft.com/help/legal-privacy/privacy/" data-trackable="footer-link" data-gadl="Footer|Button - Link|https://help.ft.com/help/legal-privacy/privacy/">
-                            Privacy Policy
-                        </a>
-                    </li>
-                
-                    <li class="site-footer__link">
-                        <a href="/terms-and-conditions/" data-o-event="category:cta|action:click|href:/terms-and-conditions/" data-trackable="footer-link" data-gadl="Footer|Button - Link|/terms-and-conditions/">
-                            Terms and conditions
-                        </a>
-                    </li>
-                
-                    <li class="site-footer__link">
-                        <a href="/our-pledge-to-clients/" data-o-event="category:cta|action:click|href:/our-pledge-to-clients/" data-trackable="footer-link" data-gadl="Footer|Button - Link|/our-pledge-to-clients/">
-                            Our Pledge to Clients
-                        </a>
-                    </li>
-                
-                    <li class="site-footer__link">
-                        <a href="https://help.ft.com/legal-privacy/cookies/" data-o-event="category:cta|action:click|href:https://help.ft.com/legal-privacy/cookies/" data-trackable="footer-link" data-gadl="Footer|Button - Link|https://help.ft.com/legal-privacy/cookies/">
-                            Cookies
-                        </a>
-                    </li>
-                
-                    <li class="site-footer__link">
-                        <a href="https://help.ft.com/help/legal/slavery-statement/" data-o-event="category:cta|action:click|href:https://help.ft.com/help/legal/slavery-statement/" data-trackable="footer-link" data-gadl="Footer|Button - Link|https://help.ft.com/help/legal/slavery-statement/">
-                            Slavery statement &amp; policies
-                        </a>
-                    </li>
-                
-                    <li class="site-footer__link">
-                        <a href="https://aboutus.ft.com/company/our-standards" data-o-event="category:cta|action:click|href:https://aboutus.ft.com/company/our-standards" data-trackable="footer-link" data-gadl="Footer|Button - Link|https://aboutus.ft.com/company/our-standards">
-                            Reader Charter
-                        </a>
-                    </li>
-                
+                <li class="site-footer__link">
+                    <a href="{{ route('policies.show', 'privacy') }}" data-trackable="footer-link">
+                        Privacy Policy
+                    </a>
+                </li>
+
+                <li class="site-footer__link">
+                    <a href="{{ route('policies.show', 'terms') }}" data-trackable="footer-link">
+                        Terms and conditions
+                    </a>
+                </li>
+
+                <li class="site-footer__link">
+                    <a href="{{ route('policies.show', 'client_pledge') }}" data-trackable="footer-link">
+                        Our Pledge to Clients
+                    </a>
+                </li>
+
+                <li class="site-footer__link">
+                    <a href="{{ route('policies.show', 'cookie_policy') }}" data-trackable="footer-link">
+                        Cookies
+                    </a>
+                </li>
+
+                <li class="site-footer__link">
+                    <a href="{{ route('policies.show', 'slavery_statement') }}" data-trackable="footer-link">
+                        Slavery statement &amp; policies
+                    </a>
+                </li>
+
+                <li class="site-footer__link">
+                    <a href="{{ route('policies.show', 'reader_charter') }}" data-trackable="footer-link">
+                        Reader Charter
+                    </a>
+                </li>
             </ul>
         </nav>
 
         <div class="site-footer__legal">
-            <div class="rich-text"><p data-block-key="27for">© THE FINANCIAL TIMES LTD 2026. FT and ‘Financial Times’ are trademarks of The Financial Times Ltd. The Financial Times and its journalism are subject to a self-regulation regime under the <a href="https://aboutus.ft.com/company/our-standards/editorial-code" rel="nofollow noopener" target="_blank">FT Editorial Code of Practice</a>.</p></div>
+            <div class="rich-text">
+                <p data-block-key="27for">
+                    © {{ date('Y') }} THE EXHIBITION NETWORK. All rights reserved. Wedding India Expo 2027 (02 – 04 July 2027, Yashobhoomi IICC, Dwarka, New Delhi).
+                </p>
+            </div>
         </div>
-
-        <div class="site-footer__nikkei-logo"></div>
     </div>
 </footer>
