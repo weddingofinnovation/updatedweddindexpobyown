@@ -72,7 +72,7 @@
         }
     }
     .site-footer__nikkei-logo {
-        background-image: url(/static/public/logos/nikkei-logo.svg);
+        background-image: url(/public/logos/wedding_india.svg);
         background-repeat: no-repeat;
         height: 19px;
         margin: 80px 0 75px;
