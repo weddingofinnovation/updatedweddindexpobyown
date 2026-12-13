@@ -389,7 +389,7 @@
             </div>
             
             <div class="flex-1 relative group overflow-hidden min-h-[400px] md:min-h-[450px]">
-                <img alt="Explore our Programme for People and Planet" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" src="National_flags_fluttering_on_pro…_42701c10_1080p.mp4">
+                <img alt="Explore our Programme for People and Planet" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" src="{{ asset('public/national_flags_fluttering.mp4') }}">
                 
                 <video
     autoplay
