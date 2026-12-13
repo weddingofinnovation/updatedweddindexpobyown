@@ -16681,6 +16681,45 @@
   
   @livewireScripts
 
+   <script type="application/ld+json">
+    {
+    "@@context": "https://schema.org",
+    "@@type": "Organization",
+    "name": "Wedding India Expo",
+    "alternateName": "The Exhibition Network",
+    "url": "{{ url('/') }}",
+    "logo": "{{ asset('images/wedding-india-expo-logo.png') }}",
+    "description": "Organizer of Wedding India Expo 2027 (2–4 July 2027 at Yashobhoomi IICC, Dwarka, New Delhi) and India's premier international destination wedding and tourism exhibition.",
+    "email": "team@weddingindiaexpo.com",
+    "telephone": "+91-9991856776",
+    "foundingLocation": {
+        "@@type": "Place",
+        "name": "New Delhi, India"
+    },
+    "address": {
+        "@@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
+    },
+    "contactPoint": [
+        {
+        "@@type": "ContactPoint",
+        "telephone": "+91-9991856776",
+        "email": "team@weddingindiaexpo.com",
+        "contactType": "customer service",
+        "areaServed": "IN",
+        "availableLanguage": ["English", "Hindi"]
+        }
+    ],
+    "sameAs": [
+        "https://www.youtube.com/@WeddingIndiaTV",
+        "https://www.instagram.com/weddingindiaexpo",
+        "https://www.linkedin.com/company/weddingindiaexpo"
+    ]
+    }
+    </script>
+
 </body>
    
    

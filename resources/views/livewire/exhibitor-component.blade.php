@@ -1,6 +1,13 @@
 
 
 <main>
+    @php
+        $metaTitle = $meta['title'] ?? "Wedding Gift Expo 2027 | India's Exclusive & Luxurious International Destination Wedding & Tourism Expo | 2–4 July 2027 | Yashobhoomi Delhi, India";
+        $metaDescription = $meta['description'] ?? "Wedding Gift Expo 2027 at Wedding India Expo 2027 is a flagship wedding expo and India's premier upcoming tourism expo, bringing an exclusive, luxurious international destination wedding exhibition to Yashobhoomi (IICC), New Delhi, India from 2–4 July 2027.";
+        $metaImage = $meta['image'] ?? asset('public/wedding_india.svg');
+        $metaUrl = $meta['url'] ?? url()->current();
+    @endphp
+
     @if($board == 'visitor_profile')
         <section class="py-16 bg-gradient-to-b from-rose-50 to-white">
             <div class="max-w-7xl mx-auto px-6">
@@ -514,8 +521,6 @@
             </div>
 
         </section>
-
-        
 
         <x-promoteyourbrand />
         <section id="register-talk-show" class="w-full max-w-[1280px] mx-auto bg-[#111111] text-white border-t border-white/15">
