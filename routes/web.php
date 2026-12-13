@@ -28,6 +28,7 @@ use App\Livewire\BlogdetailComponent;
 use App\Livewire\TicketComponent;
 Use App\Livewire\ExhibitwithusComponent;
 //use App\Livewire\WikiArticleEditorComponent;
+use App\Livewire\PoliciesComponent;
 
 use App\Models\User;
 
@@ -35,6 +36,8 @@ use App\Models\User;
 Route::get('/', WelcomeComponent::class)->name('welcome.main');
 
 Route::get('/blog', BlogComponent::class)->name('blog.service');
+
+Route::get('/policies/{board}', PoliciesComponent::class)->name('policies.service');
 
 Route::get('/blog/{slug}', BlogdetailComponent::class)->name('blogdetail.service');
 //Route::get('/wiki/{slug?}', WikiArticleEditorComponent::class)->name('wiki.show');

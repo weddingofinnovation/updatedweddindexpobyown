@@ -133,37 +133,37 @@
             <ul class="site-footer__link-list">
                 
                     <li class="site-footer__link">
-                        <a href="#" data-o-event="category:cta|action:click|href:https://help.ft.com/help/legal-privacy/privacy/" data-trackable="footer-link" data-gadl="Footer|Button - Link|https://help.ft.com/help/legal-privacy/privacy/">
+                        <a href="{{route('policies.service', ['board' => 'privacy_policy'])}}" data-o-event="category:cta|action:click|href:https://help.ft.com/help/legal-privacy/privacy/" data-trackable="footer-link" data-gadl="Footer|Button - Link|https://help.ft.com/help/legal-privacy/privacy/">
                             Privacy Policy
                         </a>
                     </li>
                 
                     <li class="site-footer__link">
-                        <a href="/terms-and-conditions/" data-o-event="category:cta|action:click|href:/terms-and-conditions/" data-trackable="footer-link" data-gadl="Footer|Button - Link|/terms-and-conditions/">
+                        <a href="{{route('policies.service', ['board' => 'terms_of_use'])}}" data-o-event="category:cta|action:click|href:/terms-and-conditions/" data-trackable="footer-link" data-gadl="Footer|Button - Link|/terms-and-conditions/">
                             Terms and conditions
                         </a>
                     </li>
                 
                     <li class="site-footer__link">
-                        <a href="/our-pledge-to-clients/" data-o-event="category:cta|action:click|href:/our-pledge-to-clients/" data-trackable="footer-link" data-gadl="Footer|Button - Link|/our-pledge-to-clients/">
-                            Our Pledge to Clients
+                        <a href="{{route('policies.service', ['board' => 'cookie_policy'])}}" data-o-event="category:cta|action:click|href:/cookie-policy/" data-trackable="footer-link" data-gadl="Footer|Button - Link|/cookie-policy/">
+                            Cookie Policy
                         </a>
                     </li>
                 
                     <li class="site-footer__link">
-                        <a href="#" data-o-event="category:cta|action:click|href:https://help.ft.com/legal-privacy/cookies/" data-trackable="footer-link" data-gadl="Footer|Button - Link|https://help.ft.com/legal-privacy/cookies/">
+                        <a href="{{route('policies.service', ['board' => 'cookie_policy'])}}" data-o-event="category:cta|action:click|href:https://help.ft.com/legal-privacy/cookies/" data-trackable="footer-link" data-gadl="Footer|Button - Link|https://help.ft.com/legal-privacy/cookies/">
                             Cookies
                         </a>
                     </li>
                 
                     <li class="site-footer__link">
-                        <a href="#" data-o-event="category:cta|action:click|href:https://help.ft.com/help/legal/slavery-statement/" data-trackable="footer-link" data-gadl="Footer|Button - Link|https://help.ft.com/help/legal/slavery-statement/">
+                        <a href="{{route('policies.service', ['board' => 'slavery_statement'])}}" data-o-event="category:cta|action:click|href:https://help.ft.com/help/legal/slavery-statement/" data-trackable="footer-link" data-gadl="Footer|Button - Link|https://help.ft.com/help/legal/slavery-statement/">
                             Slavery statement &amp; policies
                         </a>
                     </li>
                 
                     <li class="site-footer__link">
-                        <a href="#" data-o-event="category:cta|action:click|href:https://aboutus.ft.com/company/our-standards" data-trackable="footer-link" data-gadl="Footer|Button - Link|https://aboutus.ft.com/company/our-standards">
+                        <a href="{{route('policies.service', ['board' => 'reader_charter'])}}" data-o-event="category:cta|action:click|href:https://aboutus.ft.com/company/our-standards" data-trackable="footer-link" data-gadl="Footer|Button - Link|https://aboutus.ft.com/company/our-standards">
                             Reader Charter
                         </a>
                     </li>
