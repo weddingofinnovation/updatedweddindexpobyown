@@ -15,7 +15,7 @@ class PoliciesComponent extends Component
     
     public function render()
     {
-        return view('livewire.policies-component');
+        return view('livewire.policies-component')->layout('layouts.front');
     }
 }
 
