@@ -1,7 +1,7 @@
 <main>
-    @if ($board == 'privacy_policy')
+    @if ($board == 'privacy')
     <x-privacy-policy />
-    @elseif ($board == 'terms_of_use')
+    @elseif ($board == 'terms')
     <x-terms />
     @elseif ($board == 'cookie_policy') 
     <x-cookie-policy />
