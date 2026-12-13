@@ -55,6 +55,7 @@ Route::get('/{board}/{location}/{title}', DestinationComponent::class)->name('de
 Route::get('/visitor/{board}', VisitorComponent::class)->name('visitor.details');
 
 Route::get('/exhibitor/{board}', ExhibitorComponent::class)->name('exhibitor.service');
+
 Route::get('/key_highlights/{board}', HighlightComponent::class)->name('hightlights.promo');
 
 Route::get('/wedding-venues-planners/{board}', CommunityComponent::class)->name('community.promo');

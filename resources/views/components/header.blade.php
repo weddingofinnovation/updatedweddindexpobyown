@@ -107,8 +107,6 @@
                                 <a href="{{ route('event.intro', ['board' => 'about']) }}" class="block text-gray-700 hover:text-red-600">
                                     About WIE 2027
                                 </a>
-
-                              
                             </div>
                         </div>
 
@@ -121,7 +119,7 @@
                             <div class="space-y-4 border-top">
 
 
-                                <a href="{{route('weddingindiatv.intro', ['board' => 'exhibitor_list'])}}" class="block text-gray-700 hover:text-red-600">
+                                <a href="{{route('event.intro', ['board' => 'exhibitor_list'])}}" class="block text-gray-700 hover:text-red-600">
                                 Weddding India TV
                                 </a>
 
@@ -675,7 +673,7 @@
         </button>
     </div>
 
-    <!-- Mobile Menu -->
+   <!-- Mobile Menu -->
    <!-- Mobile Menu -->
     <div id="mobile-menu" class="hidden lg:hidden fixed left-0 top-[64px] w-full bg-white z-[95] overflow-y-auto border-t border-black/15 shadow-2xl max-h-[calc(100vh-64px)] pb-24">
         <div class="flex flex-col p-5 gap-1">
