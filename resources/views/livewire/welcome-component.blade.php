@@ -398,7 +398,7 @@
     playsinline
     class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
 >
-    <source src="{{ asset('videos/National_flags_fluttering_on_programme.mp4') }}" type="video/mp4">
+    <source src="{{ asset('public/national_flags_fluttering.mp4') }}" type="video/mp4">
 </video>
                 <div class="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-colors duration-300"></div>
                 <div class="absolute inset-0 flex flex-col items-center justify-center p-10 md:p-12 text-center text-white">
