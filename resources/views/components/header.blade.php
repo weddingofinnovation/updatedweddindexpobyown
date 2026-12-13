@@ -119,11 +119,11 @@
                             <div class="space-y-4 border-top">
 
 
-                                <a href="{{route('event.intro', ['board' => 'exhibitor_list'])}}" class="block text-gray-700 hover:text-red-600">
+                                <a href="{{route('event.intro', ['board' => 'wedding_india_tv'])}}" class="block text-gray-700 hover:text-red-600">
                                 Weddding India TV
                                 </a>
 
-                                <a href="{{route('event.intro', ['board' => 'exhibitor_list'])}}" class="block text-gray-700 hover:text-red-600">
+                                <a href="{{route('event.intro', ['board' => 'wedding_insider_talk'])}}" class="block text-gray-700 hover:text-red-600">
                                 Wedding Insider Talk
                                 </a>
 
