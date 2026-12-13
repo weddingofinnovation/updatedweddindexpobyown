@@ -447,7 +447,7 @@
         @elseif($board == 'faq')
            @livewire('faq-component')
         @elseif($board == 'contact')
-           <x-contact />
+            <x-contact />
         @elseif($board == 'wedding_india_tv')
             <section id="wedding-india-tv-page" class="w-full max-w-[1280px] mx-auto bg-[#111111] text-white border-t border-white/15">
 
@@ -811,6 +811,363 @@
 
             </section>
         @elseif($board == 'wedding_insider_talk')
+            <section id="wedding-insider-talk-page" class="w-full max-w-[1280px] mx-auto bg-[#111111] text-white border-t border-white/15">
+
+                <!-- 1. Split-Horizon Hero Banner: Wedding Insider Talk (Podcast, Executive Roundtables & Industry Panels) -->
+                <div class="relative bg-[#111111] border-b border-white/15 overflow-hidden">
+                    <!-- Top White Horizon Band -->
+                    <div class="hidden lg:block absolute top-0 inset-x-0 h-[112px] bg-white z-0"></div>
+
+                    <!-- Subtle Warm Amber-Orange Radial Glow -->
+                    <div class="absolute top-24 right-10 w-[540px] h-[360px] rounded-full bg-gradient-to-tr from-[#FF5500]/25 via-amber-500/10 to-transparent blur-[120px] pointer-events-none z-0"></div>
+
+                    <div class="relative z-10 p-8 sm:p-12 lg:pt-7 lg:px-16 lg:pb-14">
+                        <!-- Top Broadcast & Expo Strip -->
+                        <div class="flex flex-wrap items-center justify-between gap-4 mb-8 lg:mb-12">
+                            <div class="flex flex-wrap items-center gap-2.5">
+                                <span class="bg-[#FF5500] text-white text-[11px] font-semibold tracking-widest uppercase px-5 py-2 rounded-full shadow-md">
+                                    WEDDING INSIDER TALK • B2B PODCAST & EXECUTIVE DIALOGUES
+                                </span>
+                                <span class="bg-[#161616] lg:bg-neutral-100 text-white lg:text-[#0A0A0A] border border-white/15 lg:border-black/15 text-[10px] font-bold tracking-widest uppercase px-3.5 py-2 rounded-full">
+                                    ● POWERED BY WEDDING INDIA TV & EXPO 2027
+                                </span>
+                            </div>
+                            <span class="text-xs font-semibold uppercase tracking-widest text-neutral-400 lg:text-[#0A0A0A]">
+                                2–4 JULY 2027 • YASHOBHOOMI (IICC), NEW DELHI
+                            </span>
+                        </div>
+
+                        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+                            <div class="lg:col-span-8">
+                                <h1 class="text-4xl sm:text-6xl font-medium tracking-[-0.035em] leading-[1.04]">
+                                    <span class="block text-white lg:text-[#0A0A0A]">Wedding Insider</span>
+                                    <span class="block text-white mt-1">Talk & Founder Podcast.</span>
+                                </h1>
+                                <p class="text-sm sm:text-base text-neutral-300 mt-6 max-w-2xl leading-relaxed">
+                                    Unfiltered B2B conversations with India’s top <strong class="text-white">Destination Wedding Planners, Palace Hoteliers, Royal Caterers, Bridal Couturiers, and Tourism Board Leaders</strong>—decoding the deals, budgets, and strategies behind ₹100 Cr weddings leading up to <strong class="text-white">Wedding India Expo 2027</strong> at <strong class="text-white">Yashobhoomi, Dwarka, New Delhi</strong>.
+                                </p>
+                            </div>
+
+                            <!-- High-Contrast Podcast Guest & Speaker Card -->
+                            <div class="lg:col-span-4 bg-white text-[#0A0A0A] border-t-4 border-[#FF5500] overflow-hidden">
+                                <div class="relative h-40 overflow-hidden bg-neutral-900">
+                                    <img
+                                        src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=900&q=80"
+                                        alt="Wedding Insider Talk Studio Podcast Microphone"
+                                        class="w-full h-full object-cover object-center"
+                                    />
+                                    <div class="absolute inset-0 bg-black/35 flex items-center justify-center">
+                                        <span class="w-12 h-12 rounded-full bg-[#FF5500] text-white flex items-center justify-center shadow-lg">
+                                            <svg class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor">
+                                                <path d="M8 5v14l11-7z"/>
+                                            </svg>
+                                        </span>
+                                    </div>
+                                    <span class="absolute bottom-3 left-3 bg-[#111111]/90 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">
+                                        STUDIO + LIVE STAGE SESSIONS
+                                    </span>
+                                </div>
+
+                                <div class="p-6 sm:p-7">
+                                    <span class="text-[10px] font-bold uppercase tracking-widest text-[#FF5500]">
+                                        JOIN AS PODCAST GUEST OR PANELIST
+                                    </span>
+                                    <h2 class="text-xl font-bold tracking-tight mt-1">
+                                        Share Your Industry Playbook
+                                    </h2>
+                                    <p class="text-xs text-neutral-600 mt-2 leading-relaxed">
+                                        Featured across <strong class="text-[#0A0A0A]">Wedding India TV (YouTube)</strong>, <strong class="text-[#0A0A0A]">Wedding India Magazine</strong>, and live conference stages at Yashobhoomi 2027.
+                                    </p>
+                                    <div class="mt-5 space-y-2.5">
+                                        <a href="#insider-talk-apply-form" class="group flex items-center justify-between w-full bg-[#111111] hover:bg-[#FF5500] text-white px-5 py-3 transition-colors duration-300">
+                                            <span class="text-xs font-bold uppercase tracking-wider">Apply For Podcast / Talk Show</span>
+                                            <span class="text-[#FF5500] group-hover:text-white font-bold">→</span>
+                                        </a>
+                                        <a href="#insider-episodes-grid" class="group flex items-center justify-between w-full border border-black/20 hover:border-[#FF5500] text-[#0A0A0A] px-5 py-3 transition-colors duration-300">
+                                            <span class="text-xs font-bold uppercase tracking-wider">Explore Talk Formats & Topics</span>
+                                            <span class="text-[#FF5500] font-bold">↓</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Featured Roundtable Spotlight -->
+                <div class="p-8 sm:p-12 lg:p-16 border-b border-white/15 bg-[#141414]">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <!-- Left 7 Columns: Widescreen Studio Preview -->
+                        <div class="lg:col-span-7">
+                            <div class="relative aspect-video bg-black border border-white/15 overflow-hidden group">
+                                <img
+                                    src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1200&q=80"
+                                    alt="Wedding Insider Talk Executive Roundtable"
+                                    class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-500"
+                                />
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent"></div>
+
+                                <div class="absolute top-4 left-4 right-4 flex items-center justify-between">
+                                    <span class="px-3.5 py-1 rounded-full bg-[#FF5500] text-white text-[10px] font-bold uppercase tracking-widest">
+                                        SEASON 01 • INSIDER ROUNDTABLE
+                                    </span>
+                                    <span class="px-3 py-1 bg-black/80 text-neutral-300 text-[10px] font-mono uppercase">
+                                        4K MULTI-CAM • B2B SERIES
+                                    </span>
+                                </div>
+
+                                <a href="#insider-talk-apply-form" aria-label="Book Your Seat on Wedding Insider Talk" class="absolute inset-0 flex items-center justify-center">
+                                    <span class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-[#FF5500] hover:bg-white text-white hover:text-[#0A0A0A] flex items-center justify-center shadow-2xl transition-colors duration-300">
+                                        <svg class="w-7 h-7 ml-1" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M8 5v14l11-7z"/>
+                                        </svg>
+                                    </span>
+                                </a>
+
+                                <div class="absolute bottom-4 left-5 right-5">
+                                    <p class="text-xs font-mono text-[#FF5500] uppercase tracking-wider">THE BUSINESS OF DESTINATION WEDDINGS</p>
+                                    <h2 class="text-lg sm:text-2xl font-semibold text-white mt-0.5">
+                                        How Planners, Hotels & Caterers Scale For ₹100 Cr Destination Weddings
+                                    </h2>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right 5 Columns: Why Leaders Join Wedding Insider Talk -->
+                        <div class="lg:col-span-5 space-y-5">
+                            <span class="text-xs font-semibold uppercase tracking-widest text-[#FF5500]">
+                                AUTHORITY • VISIBILITY • B2B TRUST
+                            </span>
+                            <h3 class="text-2xl sm:text-3xl font-medium tracking-tight leading-snug">
+                                Real Numbers, Venue Logistics & Partnership Playbooks—No Fluff
+                            </h3>
+                            <p class="text-sm text-neutral-300 leading-relaxed">
+                                <strong class="text-white">Wedding Insider Talk</strong> puts founders, hospitality GMs, master chefs, and bridal couturiers in front of 3,000+ wedding planners, 2,000+ caterers, and international buyer delegations from 20+ countries.
+                            </p>
+
+                            <ul class="space-y-2.5 pt-2 border-t border-white/10 text-xs sm:text-sm text-neutral-300">
+                                <li class="flex items-center gap-2.5">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-[#FF5500]"></span>
+                                    <span>Full 4K studio episode on <strong class="text-white">Wedding India TV</strong> + short-form reels</span>
+                                </li>
+                                <li class="flex items-center gap-2.5">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-[#FF5500]"></span>
+                                    <span>Print & digital editorial feature in <strong class="text-white">Wedding India Magazine</strong></span>
+                                </li>
+                                <li class="flex items-center gap-2.5">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-[#FF5500]"></span>
+                                    <span>Priority speaker & panelist slot at <strong class="text-white">Yashobhoomi (2–4 July 2027)</strong></span>
+                                </li>
+                            </ul>
+
+                            <div class="pt-2">
+                                <a href="#insider-talk-apply-form" class="inline-flex items-center gap-3 bg-white text-[#0A0A0A] hover:bg-[#FF5500] hover:text-white px-6 py-3.5 text-xs font-bold uppercase tracking-wider transition-colors duration-300">
+                                    <span>Nominate Yourself As Guest →</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Four Insider Talk Tracks & Discussion Themes -->
+                <div id="insider-episodes-grid" class="p-8 sm:p-12 lg:p-16 border-b border-white/15">
+                    <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+                        <div>
+                            <span class="text-xs font-semibold uppercase tracking-widest text-[#FF5500]">Curated Talk Formats</span>
+                            <h2 class="text-2xl sm:text-4xl font-medium tracking-tight mt-1">Four Tracks On Wedding Insider Talk</h2>
+                        </div>
+                        <span class="text-xs uppercase tracking-widest text-neutral-400">Studio Podcasts • Expo Keynotes • Regional Roadshows</span>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                        <!-- Track 1 -->
+                        <div class="bg-[#161616] border border-white/15 hover:border-[#FF5500] transition-colors flex flex-col justify-between overflow-hidden">
+                            <div>
+                                <div class="relative h-44 overflow-hidden">
+                                    <img
+                                        src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=80"
+                                        alt="Palace Buyouts & Destination Hospitality Track"
+                                        class="w-full h-full object-cover"
+                                    />
+                                    <span class="absolute top-3 left-3 px-3 py-1 bg-[#FF5500] text-white text-[10px] font-bold uppercase tracking-wider rounded-full">
+                                        TRACK 01 • VENUES & TOURISM
+                                    </span>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-lg font-semibold leading-snug">Palace Buyouts & Global Wedding Tourism</h3>
+                                    <p class="text-xs sm:text-sm text-neutral-400 mt-3 leading-relaxed">
+                                        Conversations with luxury hotel chains, heritage palace owners, and tourism boards on attracting international NRI and outbound weddings to India.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="px-6 py-3.5 bg-[#111111] border-t border-white/10 text-[11px] font-mono text-neutral-400">
+                                HOTEL GMs • TOURISM BOARDS
+                            </div>
+                        </div>
+
+                        <!-- Track 2 -->
+                        <div class="bg-[#161616] border border-white/15 hover:border-[#FF5500] transition-colors flex flex-col justify-between overflow-hidden">
+                            <div>
+                                <div class="relative h-44 overflow-hidden">
+                                    <img
+                                        src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=800&q=80"
+                                        alt="₹100 Cr Catering, Mithai & Bar Mixology Track"
+                                        class="w-full h-full object-cover"
+                                    />
+                                    <span class="absolute top-3 left-3 px-3 py-1 bg-[#FF5500] text-white text-[10px] font-bold uppercase tracking-wider rounded-full">
+                                        TRACK 02 • ₹100 CR CULINARY
+                                    </span>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-lg font-semibold leading-snug">Royal Catering, Mithai & Craft Bar Economics</h3>
+                                    <p class="text-xs sm:text-sm text-neutral-400 mt-3 leading-relaxed">
+                                        Master chefs, heritage mithai houses, and bar mixologists break down multi-day menu engineering, guest logistics, and high-margin F&B experiences.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="px-6 py-3.5 bg-[#111111] border-t border-white/10 text-[11px] font-mono text-neutral-400">
+                                CATERERS • CHEFS • MIXOLOGISTS
+                            </div>
+                        </div>
+
+                        <!-- Track 3 -->
+                        <div class="bg-[#161616] border border-white/15 hover:border-[#FF5500] transition-colors flex flex-col justify-between overflow-hidden">
+                            <div>
+                                <div class="relative h-44 overflow-hidden">
+                                    <img
+                                        src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80"
+                                        alt="Bridal Couture, Sarees & Trousseau Track"
+                                        class="w-full h-full object-cover"
+                                    />
+                                    <span class="absolute top-3 left-3 px-3 py-1 bg-white text-[#0A0A0A] text-[10px] font-bold uppercase tracking-wider rounded-full">
+                                        TRACK 03 • COUTURE & GIFTING
+                                    </span>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-lg font-semibold leading-snug">Bridal Couture, Handlooms & Luxury Trousseau</h3>
+                                    <p class="text-xs sm:text-sm text-neutral-400 mt-3 leading-relaxed">
+                                        Insights from saree houses, bridal couturiers, jewelers, and bespoke gifting creators on wholesale expansion and international bridal buyers.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="px-6 py-3.5 bg-[#111111] border-t border-white/10 text-[11px] font-mono text-neutral-400">
+                                DESIGNERS • WEAVERS • GIFTING
+                            </div>
+                        </div>
+
+                        <!-- Track 4 -->
+                        <div class="bg-[#161616] border border-white/15 hover:border-[#FF5500] transition-colors flex flex-col justify-between overflow-hidden">
+                            <div>
+                                <div class="relative h-44 overflow-hidden">
+                                    <img
+                                        src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80"
+                                        alt="Women in Wedding Business & Planner Scale Track"
+                                        class="w-full h-full object-cover"
+                                    />
+                                    <span class="absolute top-3 left-3 px-3 py-1 bg-white text-[#0A0A0A] text-[10px] font-bold uppercase tracking-wider rounded-full">
+                                        TRACK 04 • FOUNDER LEADERSHIP
+                                    </span>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-lg font-semibold leading-snug">Women In Wedding Business & Agency Scale</h3>
+                                    <p class="text-xs sm:text-sm text-neutral-400 mt-3 leading-relaxed">
+                                        Candid founder stories on building multi-city wedding planning agencies, production technology, cross-border vendor teams, and brand recognition.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="px-6 py-3.5 bg-[#111111] border-t border-white/10 text-[11px] font-mono text-neutral-400">
+                                PLANNERS • PRODUCERS • FOUNDERS
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- 4. Apply For Wedding Insider Talk (Podcast / Keynote Speaker / Panelist Form) -->
+                <div id="insider-talk-apply-form" class="p-8 sm:p-12 lg:p-16">
+                    <div class="max-w-5xl mx-auto bg-white text-[#0A0A0A] border-t-4 border-[#FF5500] p-8 sm:p-12">
+                        <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-black/10">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-widest text-[#FF5500]">WEDDING INSIDER TALK • SPEAKER & GUEST DESK</span>
+                                <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mt-1">
+                                    Apply To Join Wedding Insider Talk As Guest Or Speaker
+                                </h2>
+                                <p class="text-xs sm:text-sm text-neutral-600 mt-1">
+                                    Pitch your podcast episode, conference keynote topic, or brand interview for Wedding India TV & Wedding India Expo 2027 (2–4 July, Yashobhoomi, New Delhi).
+                                </p>
+                            </div>
+                            <span class="bg-[#111111] text-white text-xs font-bold px-4 py-2 rounded-full">
+                                Help Center: 999-185-6776
+                            </span>
+                        </div>
+
+                        <form method="POST" action="#" class="mt-8 space-y-6">
+                            @csrf
+                            <input type="hidden" name="source_page" value="wedding_insider_talk" />
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Speaker / Founder Name *</label>
+                                    <input type="text" name="name" placeholder="Enter your full name" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Company / Brand / Hotel Name *</label>
+                                    <input type="text" name="company" placeholder="Your organization name" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Phone / WhatsApp *</label>
+                                    <input type="tel" name="phone" placeholder="+91 999-185-6776" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Business Email *</label>
+                                    <input type="email" name="email" placeholder="you@brand.com" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]" required />
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Talk Track / Domain *</label>
+                                    <select name="category" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm font-medium focus:outline-none focus:border-[#FF5500]">
+                                        <option value="Palace Buyouts, Resorts & Wedding Tourism">Palace Buyouts, Resorts & Wedding Tourism</option>
+                                        <option value="Destination Wedding Planning & Production">Destination Wedding Planning & Production</option>
+                                        <option value="₹100 Cr Catering, Mithai & Craft Bar Mixology">₹100 Cr Catering, Mithai & Craft Bar Mixology</option>
+                                        <option value="Bridal Couture, Sarees & Luxury Gifting">Bridal Couture, Sarees & Luxury Gifting</option>
+                                        <option value="Women In Wedding Business & Leadership">Women In Wedding Business & Leadership</option>
+                                        <option value="Photography, Cinema & Wedding Technology">Photography, Cinema & Wedding Technology</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">Preferred Format *</label>
+                                    <select name="format" class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm font-medium focus:outline-none focus:border-[#FF5500]">
+                                        <option value="1-on-1 Studio Podcast (Wedding India TV)">1-on-1 Studio Podcast (Wedding India TV)</option>
+                                        <option value="Live Panelist / Speaker At Yashobhoomi 2027">Live Panelist / Speaker At Yashobhoomi 2027</option>
+                                        <option value="Podcast + Magazine Feature + Expo Stall">Podcast + Magazine Feature + Expo Stall</option>
+                                        <option value="Founding Partner (36 sqm + Full Media Suite)">Founding Partner (36 sqm + Full Media Suite)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-neutral-700 mb-2">
+                                    Proposed Talk Topic, Key Insights Or Website / Instagram Link
+                                </label>
+                                <textarea rows="3" name="notes" placeholder="Share your proposed discussion topic, notable luxury weddings/projects, and your website or social handle..." class="w-full bg-neutral-100 border border-black/15 px-4 py-3 text-sm focus:outline-none focus:border-[#FF5500]"></textarea>
+                            </div>
+
+                            <div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-black/10">
+                                <span class="text-xs text-neutral-600">
+                                    Wedding India Expo 2027 • 2–4 July 2027 • Yashobhoomi (IICC), Dwarka, New Delhi • team@weddingindiaexpo.com
+                                </span>
+                                <button type="submit" class="inline-flex items-center justify-center gap-3 bg-[#111111] hover:bg-[#FF5500] text-white px-8 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors duration-300 cursor-pointer">
+                                    <span>Submit Insider Talk Application →</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </section>
         @else
         @endif
     </div>
