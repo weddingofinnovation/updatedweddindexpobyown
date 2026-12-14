@@ -16722,14 +16722,14 @@
 
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
+      "@@context": "https://schema.org",
+      "@@type": "FAQPage",
       "mainEntity": [
         {
-          "@type": "Question",
+          "@@type": "Question",
           "name": "What is Wedding India Expo 2027?",
           "acceptedAnswer": {
-            "@type": "Answer",
+            "@@type": "Answer",
             "text": "Wedding India Expo 2027 is India's premier international B2B and B2C destination wedding and wedding tourism exhibition, uniting wedding planners, caterers, luxury venues, tourism boards, and industry suppliers under one roof."
           }
         }
