@@ -1,12 +1,64 @@
-
-
 <main>
     @php
-        $metaTitle = $meta['title'] ?? "Wedding Gift Expo 2027 | India's Exclusive & Luxurious International Destination Wedding & Tourism Expo | 2–4 July 2027 | Yashobhoomi Delhi, India";
-        $metaDescription = $meta['description'] ?? "Wedding Gift Expo 2027 at Wedding India Expo 2027 is a flagship wedding expo and India's premier upcoming tourism expo, bringing an exclusive, luxurious international destination wedding exhibition to Yashobhoomi (IICC), New Delhi, India from 2–4 July 2027.";
-        $metaImage = $meta['image'] ?? asset('public/wedding_india.svg');
+        $defaultTitle = "Wedding Gift Expo 2027 | India's Exclusive & Luxurious International Destination Wedding & Tourism Expo | 2–4 July 2027 | Yashobhoomi Delhi, India";
+        $defaultDescription = "Wedding Gift Expo 2027 at Wedding India Expo 2027 is a flagship wedding expo and India's premier upcoming tourism expo, bringing an exclusive, luxurious international destination wedding exhibition to Yashobhoomi (IICC), New Delhi, India from 2–4 July 2027.";
+        $defaultImage = asset('public/wedding_india.svg');
+        $defaultKeywords = 'wedding india expo 2027, wedding gift expo, yashobhoomi dwarka new delhi, destination wedding expo india, luxury wedding gifting';
+
+        switch ($board ?? null) {
+            case 'saree-india-expo':
+                $pageTitle = 'Saree India Expo 2027 | Bridal Silks, Handlooms & Trousseau | Yashobhoomi Delhi';
+                $metaDescription = 'Exhibit silk weaves, handloom clusters, bridal sarees, and trousseau collections at Saree India Expo 2027 at Yashobhoomi (IICC), New Delhi.';
+                $metaImage = asset('public/saree_india_expo.svg');
+                $metaKeywords = 'saree india expo 2027, banarasi silk saree expo, kanjivaram handloom trade show, bridal trousseau delhi, wedding india expo';
+                break;
+
+            case 'photography-videography-india-expo':
+                $pageTitle = 'Photography & Videography India Expo 2027 | Cinema Gear & Studios | Yashobhoomi Delhi';
+                $metaDescription = 'Showcase cameras, lenses, drones, lighting, wedding studios, and fine-art album labs at Photography & Videography India Expo 2027 at Yashobhoomi, New Delhi.';
+                $metaImage = asset('public/photography_videography_expo.svg');
+                $metaKeywords = 'photography videography india expo 2027, cinema gear expo india, wedding photography studios delhi, camera lens exhibition yashobhoomi';
+                break;
+
+            case 'sweets-catering-india-expo':
+                $pageTitle = 'Sweets & Catering India Expo 2027 | Wedding Food & Mithai Pavilion | Yashobhoomi Delhi';
+                $metaDescription = 'Connect with wedding planners, hoteliers, and HNI families for wedding catering, artisanal mithai, and luxury food showcases at Yashobhoomi, New Delhi.';
+                $metaImage = asset('public/sweets_catering_expo.svg');
+                $metaKeywords = 'sweets catering india expo 2027, wedding catering expo india, luxury mithai hampers delhi, banquet food exhibition yashobhoomi';
+                break;
+
+            case 'bartender-india-expo':
+                $pageTitle = 'Bartender India Expo 2027 | Wedding Wine & Mixology Experience | Yashobhoomi Delhi';
+                $metaDescription = 'Exhibit luxury mobile bars, craft mixology, wines, zero-proof beverages, and barware at Bartender India Expo 2027 at Yashobhoomi, New Delhi.';
+                $metaImage = asset('public/bartender_india_expo.svg');
+                $metaKeywords = 'bartender india expo 2027, wedding cocktail bar expo, wine mixology exhibition india, luxury bar setup delhi';
+                break;
+
+            case 'customize-india-expo':
+                $pageTitle = 'Customize India Expo 2027 | Bespoke Invitations, Hampers & Decor | Yashobhoomi Delhi';
+                $metaDescription = 'Showcase bespoke wedding invitations, luxury hampers, trousseau trunks, and custom event fabrication at Customize India Expo 2027 at Yashobhoomi, New Delhi.';
+                $metaImage = asset('public/customize_india_expo.svg');
+                $metaKeywords = 'customize india expo 2027, bespoke wedding invitations india, custom wedding hampers delhi, event fabrication expo yashobhoomi';
+                break;
+
+            case 'wedding-gift-expo':
+                $pageTitle = $meta['title'] ?? $defaultTitle;
+                $metaDescription = $meta['description'] ?? $defaultDescription;
+                $metaImage = $meta['image'] ?? $defaultImage;
+                $metaKeywords = $meta['keywords'] ?? $defaultKeywords;
+                break;
+
+            default:
+                $pageTitle = $meta['title'] ?? $defaultTitle;
+                $metaDescription = $meta['description'] ?? $defaultDescription;
+                $metaImage = $meta['image'] ?? $defaultImage;
+                $metaKeywords = $meta['keywords'] ?? $defaultKeywords;
+                break;
+        }
+
         $metaUrl = $meta['url'] ?? url()->current();
     @endphp
+
 
     @if($board == 'visitor_profile')
         <section class="py-16 bg-gradient-to-b from-rose-50 to-white">
@@ -1259,7 +1311,7 @@
                 </div>
                 <div class="p-8">
                     <span class="text-xs font-mono font-bold text-[#FF5500]">04 / SHOW DATES</span>
-                    <p class="text-3xl sm:text-4xl font-semibold mt-2">5–7 Mar</p>
+                    <p class="text-3xl sm:text-4xl font-semibold mt-2">2-4 Jul</p>
                     <p class="text-xs text-neutral-400 mt-1 uppercase tracking-wider">2027 • Peak Bridal Sourcing Window</p>
                 </div>
             </div>
@@ -1731,7 +1783,7 @@
                 </div>
                 <div class="p-8">
                     <span class="text-xs font-mono font-bold text-[#FF5500]">04 / SHOW DATES</span>
-                    <p class="text-3xl sm:text-4xl font-semibold mt-2">5–7 Mar</p>
+                    <p class="text-3xl sm:text-4xl font-semibold mt-2">2-4 Jul</p>
                     <p class="text-xs text-neutral-400 mt-1 uppercase tracking-wider">2027 • Yashobhoomi (IICC), New Delhi</p>
                 </div>
             </div>
@@ -2220,7 +2272,7 @@
                 </div>
                 <div class="p-8">
                     <span class="text-xs font-mono font-bold text-[#FF5500]">04 / SHOW DATES</span>
-                    <p class="text-3xl sm:text-4xl font-semibold mt-2">5–7 Mar</p>
+                    <p class="text-3xl sm:text-4xl font-semibold mt-2">2-4 Jul</p>
                     <p class="text-xs text-neutral-400 mt-1 uppercase tracking-wider">2027 • Yashobhoomi (IICC), New Delhi</p>
                 </div>
             </div>
@@ -2690,7 +2742,7 @@
                 </div>
                 <div class="p-8">
                     <span class="text-xs font-mono font-bold text-[#FF5500]">04 / SHOW DATES</span>
-                    <p class="text-3xl sm:text-4xl font-semibold mt-2">5–7 Mar</p>
+                    <p class="text-3xl sm:text-4xl font-semibold mt-2">2-4 Jul</p>
                     <p class="text-xs text-neutral-400 mt-1 uppercase tracking-wider">2027 • Yashobhoomi (IICC), New Delhi</p>
                 </div>
             </div>
@@ -3159,7 +3211,7 @@
                 </div>
                 <div class="p-8">
                     <span class="text-xs font-mono font-bold text-[#FF5500]">04 / SHOW DATES</span>
-                    <p class="text-3xl sm:text-4xl font-semibold mt-2">5–7 Mar</p>
+                    <p class="text-3xl sm:text-4xl font-semibold mt-2">2-4 Jul</p>
                     <p class="text-xs text-neutral-400 mt-1 uppercase tracking-wider">2027 • Yashobhoomi (IICC), New Delhi</p>
                 </div>
             </div>
@@ -3637,7 +3689,7 @@
                 </div>
                 <div class="p-8">
                     <span class="text-xs font-mono font-bold text-[#FF5500]">04 / SHOW DATES</span>
-                    <p class="text-3xl sm:text-4xl font-semibold mt-2">5–7 Mar</p>
+                    <p class="text-3xl sm:text-4xl font-semibold mt-2">2-4 Jul</p>
                     <p class="text-xs text-neutral-400 mt-1 uppercase tracking-wider">2027 • Yashobhoomi (IICC), New Delhi</p>
                 </div>
             </div>
