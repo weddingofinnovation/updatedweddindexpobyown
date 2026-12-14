@@ -511,10 +511,419 @@
     @endphp
 
     @push('schema')
-    <script type="application/ld+json">
+        <script type="application/ld+json">
+            {
+                !!json_encode($faqSchema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) !!
+            }
+        </script>
+
+        <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
         {
-            !!json_encode($faqSchema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) !!
+          "@type": "Question",
+          "name": "What is Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wedding India Expo 2027 is India's premier international B2B and B2C destination wedding and wedding tourism exhibition, uniting wedding planners, caterers, luxury venues, tourism boards, and industry suppliers under one roof."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When will Wedding India Expo 2027 take place?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wedding India Expo 2027 is scheduled for 2–4 July 2027 (Friday to Sunday)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is the venue for Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The exhibition will be held at Yashobhoomi (India International Convention & Expo Centre – IICC), Sector 25, Dwarka, New Delhi, India."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who organizes Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wedding India Expo 2027 is organized by The Exhibition Network (exhibition.org.in), an Indian B2B trade show organizer and exhibition platform."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the central theme of Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The overarching theme is 'The Future of Weddings' with a strategic spotlight on 'How India Is Becoming The World’s #1 Destination For ₹100 Cr Weddings.'"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How large is the exhibition floor area at Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The show spans approximately 6,500 square meters of curated exhibition space across premium halls at Yashobhoomi (IICC), New Delhi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many exhibitors and visitors are expected at Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The expo expects 120+ domestic and international exhibitors alongside 10,000+ trade and luxury consumer visitors over the three-day showcase."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many wedding planners are projected to attend Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Approximately 3,000 wedding planners, wedding designers, and event management founders from across India and overseas are projected to attend."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many caterers and culinary leaders are expected at Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Around 2,000 luxury wedding caterers, culinary directors, hospitality F&B heads, and artisanal mithai brands are expected to participate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many countries are represented at Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Exhibitors, tourism boards, destination management companies (DMCs), and hosted buyers from 20+ countries are expected to participate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why should wedding planners attend Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wedding planners gain direct access to 120+ vetted luxury venues, international tourism boards, bespoke decor fabricators, artisanal caterers, and hosted B2B matchmaking sessions in a single venue."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What exclusive privileges are offered to wedding planners at Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Registered wedding planners and designers qualify for dedicated Wedding Planner Privileges, VIP lounge access, pre-scheduled B2B buyer-seller meetings, and priority conference seating."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the Wedding Planner Founding Membership at Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Founding Membership (₹35,000 tier) offers wedding planners and caterers exclusive executive branding, a dedicated podcast feature on Wedding India TV, a 2-year verified directory listing, and VIP expo privileges."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can wedding planners nominate their agency for industry awards at the expo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, planners can enter the Wedding India Expo 2027 Global Excellence & Innovation Awards (starting at ₹1,500 per nominee pass) to gain national recognition in front of luxury hospitality and media leaders."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can destination wedding planners source new international venues at the expo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Planners can meet official country pavilions, international hotel chains, palace properties, and overseas DMCs directly inside the Destination Wedding, Hotels & Hospitality Pavilion."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are boutique wedding designers and floral stylists welcome at Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, boutique wedding designers, set fabricators, floral artists, and lighting specialists can both exhibit their installations and network with large-scale wedding planners."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Wedding India Expo 2027 support B2B matchmaking for wedding planners?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The organizer runs a structured Hosted Buyer & B2B Matchmaking Program that pre-schedules one-on-one meetings between qualified wedding planners and hospitality or service exhibitors."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can wedding planners feature in the pre-expo magazine and digital media?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, participating planners and partners can be featured in the official Wedding India Expo Pre-Expo Magazine, Wedding Insider Talk, and Wedding India TV video interviews."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What kind of wedding budgets do buyers at Wedding India Expo 2027 handle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Attending planners and families manage mid-to-ultra-luxury destination weddings ranging from ₹1 Cr boutique celebrations to ₹100 Cr+ multi-day royal and international weddings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do regional roadshows connect wedding planners ahead of July 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Exhibition Network hosts pre-expo regional roadshows across key Indian wedding hubs to onboard top planners, caterers, and venues ahead of the main Yashobhoomi showcase."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What opportunities exist for caterers at Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Caterers can showcase signature wedding menus, live culinary stations, and luxury banquet capabilities directly to 3,000+ wedding planners, HNI families, and venue directors."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a dedicated pavilion for wedding catering and sweets at Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, the co-located Sweets & Catering India Expo and the Wedding Cuisines, Catering, Sweets & Gifts Pavilion are specifically dedicated to culinary, mithai, and F&B brands."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the Dining & Catering Experience at Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Dining & Catering Experience is a curated gastronomic showcase where premier wedding caterers present tasting menus, thematic food styling, and VIP hospitality dining."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can artisanal mithai, dry fruit, and luxury wedding hamper brands exhibit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, artisanal sweet makers, gourmet hamper curators, and customized wedding invitation box suppliers are core exhibitors in the Sweets & Catering India Expo and Wedding Gift Expo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the Bartender India Expo co-located show benefit wedding caterers and beverage brands?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bartender India Expo spotlights mixology teams, mobile luxury wedding bars, craft beverage brands, and Haldi/Mehendi bar concepts for high-volume wedding hospitality."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can caterers book live tasting counters at Yashobhoomi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, F&B exhibitors can opt for customized booth spaces designed for live culinary demonstrations, plated tastings, and beverage pairings subject to Yashobhoomi venue guidelines."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can catering companies become Founding Partners at Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Leading catering houses can join as Founding Members or Official Culinary Partners to receive VIP buyer introductions, directory placement, and prominent branding across event collateral."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do international destination venues partner with Indian wedding caterers at the expo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, overseas hotels and resorts actively meet Indian specialty caterers at the expo to form cross-border culinary partnerships for Indian destination weddings abroad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What kitchen equipment and F&B supply brands attend Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Commercial banquetware, luxury buffet display manufacturers, tableware brands, and hospitality equipment suppliers participate alongside catering service providers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are there awards specifically for wedding caterers and culinary innovation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, the Global Excellence & Innovation Awards feature dedicated categories recognizing luxury wedding catering, thematic food presentation, and heritage mithai craftsmanship."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Indian destination wedding segments are highlighted at Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The expo showcases royal palaces, heritage forts, five-star luxury resorts, beachfront properties, mountain retreats, luxury farmhouses, and spiritual wedding destinations across India."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which popular Indian destination wedding hubs are represented?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Key domestic hubs include Udaipur, Jaipur, Jodhpur, Jaisalmer, Goa, Kerala, Rishikesh, Mussoorie, Jim Corbett, Agra, Delhi NCR, Mumbai, and Hyderabad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are international destination wedding venues featured at Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, international resorts, convention bureaus, and tourism boards from destinations such as the UAE, Thailand, Oman, Bahrain, Vietnam, Indonesia, Turkey, Italy, and Switzerland are targeted participants."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do state tourism boards and diplomatic councils participate in Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "State tourism boards, export promotion councils such as TEXPROCIL, and diplomatic trade bodies such as GTTCI collaborate as strategic and international partners to promote wedding tourism."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is India positioned as the world's #1 destination for ₹100 Cr weddings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "India combines centuries-old royal palace architecture, world-class luxury hospitality, unmatched artisanal textiles and craftsmanship, large-scale culinary mastery, and modern convention infrastructure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What co-located expos run alongside Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Co-located spotlights include Saree & Ethnic India Expo, Photography & Videography India Expo, Bartender India Expo, Sweets & Catering India Expo, Customize India Expo, and Wedding Gift Expo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is showcased at Saree & Ethnic India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Saree & Ethnic India Expo presents bridal couture, handloom Banarasi and Kanjeevaram weaves, groom sherwanis, and luxury textile houses for wedding trousseaus."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is showcased at Photography & Videography India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This pavilion brings together luxury wedding filmmakers, pre-wedding photographers, drone cinematography studios, album printers, and AI guest photo-sharing platforms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the booth sizes and exhibitor rates for Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standard booth options include 12 SQM Shell Scheme at ₹13,500/SQM, 21+ SQM Shell Scheme at ₹14,000/SQM, and 36+ SQM Bare Space at ₹12,500/SQM (plus 18% GST)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does The Exhibition Network provide custom stall design and fabrication?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, The Exhibition Network offers end-to-end 3D stall design, custom fabrication, fascia branding, and on-site execution for bare-space exhibitors at Yashobhoomi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What sponsorship packages are available at Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sponsorship tiers range from Title Sponsorship (₹50 Lakh) and Platinum/Gold Partnerships to Lanyard, VIP Lounge, Conference, and Thematic Bar sponsorships."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the Wedding India Conference & Wedding Insider Talk?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a high-level knowledge forum featuring keynote panels with celebrity wedding planners, hoteliers, tourism officials, and luxury brand founders on wedding industry growth."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can engaged couples and HNI families visit Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, Wedding India Expo 2027 welcomes both B2B trade buyers and B2C couples and families planning luxury destination weddings in India or overseas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can international visitors and buyers reach Yashobhoomi (IICC), New Delhi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yashobhoomi in Sector 25, Dwarka is minutes from Indira Gandhi International Airport (DEL) and is directly connected via the Delhi Metro Airport Express Line (Yashobhoomi Dwarka Sector-25 station)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the daily visiting hours for Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The exhibition is typically open from 10:00 AM to 7:00 PM across all three show days from 2–4 July 2027."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Wedding India Expo 2027 offer travel and hotel assistance for visiting buyers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, the Visitor Services team assists domestic and international delegates with partner hotel rates near Dwarka and Aerocity, airport transfers, and visa invitation letters."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can brands promote their products through bulk campaigns with the organizer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Exhibitors can leverage The Exhibition Network's targeted bulk email, WhatsApp marketing campaigns, and verified wedding industry database outreach."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Customize India Expo & Wedding Gift Expo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "These co-located pavilions showcase bespoke wedding favors, silver gifts, luxury trousseau trunks, personalized stationery, and guest room hampers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I register as an exhibitor, speaker, or visitor for Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Professionals and visitors can register online, download the event brochure, or submit exhibitor and speaker inquiries directly at https://www.weddingindiaexpo.com/."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the official website for Wedding India Expo 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The official portal for booth bookings, visitor passes, conference schedules, and award nominations is https://www.weddingindiaexpo.com/."
+          }
         }
+      ]
+    }
     </script>
     @endpush
 
