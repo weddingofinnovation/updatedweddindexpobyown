@@ -17131,6 +17131,7 @@
 </body>
    
    @php
+    $showdetails = DB::table('events')->where('slug', 'wedding-india-expo-2027')->first();
     $startDateIso = !empty($showdetails?->start_date)
         ? $showdetails->start_date->toIso8601String()
         : '2027-07-02T09:00:00+05:30';
