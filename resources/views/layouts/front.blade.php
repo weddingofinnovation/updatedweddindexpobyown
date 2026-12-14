@@ -17131,6 +17131,8 @@
 </body>
    
    @php
+
+    use Carbon\Carbon;
     $showdetails = DB::table('events')->where('slug', 'wedding-india-expo-2027')->first();
     $startDateIso = !empty($showdetails?->start_date)
         ? $showdetails->start_date->toIso8601String()
