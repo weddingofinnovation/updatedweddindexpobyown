@@ -482,42 +482,6 @@
     <div class="relative z-10 p-8 sm:p-12 lg:pt-7 lg:px-16 lg:pb-14 bg-black">
         <x-advertisethought />
     </div>
-    
-
-
-    @php
-    $faqSchema = [
-    '@context' => 'https://schema.org',
-    '@type' => 'FAQPage',
-    'mainEntity' => [
-    [
-    '@type' => 'Question',
-    'name' => 'What are the dates of Wedding India Expo 2027?',
-    'acceptedAnswer' => [
-    '@type' => 'Answer',
-    'text' => 'Wedding India Expo 2027 will be held from 2–4 July 2027 at Yashobhoomi (IICC), Dwarka, New Delhi.'
-    ]
-    ],
-    [
-    '@type' => 'Question',
-    'name' => 'Who should exhibit?',
-    'acceptedAnswer' => [
-    '@type' => 'Answer',
-    'text' => 'Wedding planners, jewellery brands, bridal designers, decorators, photographers, caterers, destination venues and hospitality companies.'
-    ]
-    ]
-    ]
-    ];
-    @endphp
-
-    @push('schema')
-        <script type="application/ld+json">
-            {
-                !!json_encode($faqSchema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) !!
-            }
-        </script>
-        
-    @endpush
 
 </main>
 
