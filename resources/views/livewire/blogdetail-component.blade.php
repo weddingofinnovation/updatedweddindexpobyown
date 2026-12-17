@@ -97,7 +97,7 @@
         <div class="lg:col-span-8 p-6 sm:p-10 lg:p-16 lg:border-r border-white/15 space-y-10 text-neutral-300 leading-relaxed text-base sm:text-[17px]">
 
             <p class="text-lg sm:text-xl text-white font-normal leading-relaxed">
-                {{ $articles->title }}
+                {{ $articles->title ?? 'no title available' }}
             </p>
 
             <!-- Section 1 -->
