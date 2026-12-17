@@ -205,7 +205,7 @@
                                     <svg class="w-4 h-4 text-gray-500 shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
                                     </svg>
-                                    <span>From 05/03/27 to 07/03/27</span>
+                                    <span>From 02/07/2027 to 04/07/2027</span>
                                 </div>
                             </td>
                             <!-- Hour Column -->
@@ -238,7 +238,7 @@
             <div>
                 <h3 class="font-bold text-gray-900 text-base mb-2">Pavilions</h3>
                 <p class="text-sm text-gray-700 leading-relaxed">
-                    Hall 1, Hall 2, Hall 3, Hall 5, Grand Concourse & Custom Luxury Fashion Pavilions
+                    Hall 2, Saree & ethnic Customize Luxury Fashion Pavilion, Bartender innovation Pavilion, Wedding Brand Activation Pavilion, and more. 
                 </p>
             </div>
 
