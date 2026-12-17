@@ -103,8 +103,8 @@
             <!-- Section 1 -->
             <div id="section-1" class="space-y-4 pt-2">
                 <span class="text-xs font-mono font-bold text-[#FF5500] uppercase tracking-widest">01 / STATE TOURISM & VENUE INFRASTRUCTURE</span>
-                <h2 class="text-2xl sm:text-3xl font-medium text-white tracking-tight">{{ $articles->excerpt }}</h2>
-                <p>{{ $articles->content }}</p>
+                <h2 class="text-2xl sm:text-3xl font-medium text-white tracking-tight">{{ $articles->excerpt ?? 'no excerpt available' }}</h2>
+                <p>{{ $articles->content ?? 'no content available' }}</p>
             </div>
 
             <!-- Inline Dual-Image Visual Grid with Gradient Overlays -->
